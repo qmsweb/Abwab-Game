@@ -8,7 +8,7 @@ window.JEEM_DOORS = window.JEEM_DOORS || [];
 
 window.JEEM_DOORS.push({
   id: 'arabic',
-  name: 'أسئلة اللغة العربية',
+  name: 'اللغة العربية',
   desc: 'نحو وصرف وبلاغة',
   icon: 'arabic',
   levels: [100, 200, 300],

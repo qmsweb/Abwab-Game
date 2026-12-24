@@ -258,7 +258,15 @@
         </button>
       </header>
       <div class="dialog__body setup">
-        <p class="setup__hint">اكتب اسم كل فريق، واختر أيقونته، ثم اختر أبواب اللعبة.</p>
+        <p class="setup__hint">اختر أبواب اللعبة، ثم اكتب اسم كل فريق واختر أيقونته.</p>
+        <div class="setup__doors-wrap">
+          <div class="setup__doors-head">
+            <span class="setup__doors-title">الأبواب في هذه اللعبة</span>
+            <span class="setup__doors-count" id="setupDoorsCount">6 من 9</span>
+          </div>
+          <div class="setup__doors" id="setupDoors" role="group" aria-label="الأبواب في هذه اللعبة"></div>
+          <p class="setup__doors-note">اختر من 3 إلى 6 أبواب.</p>
+        </div>
         <div class="setup__teams">
           <article class="setup-team" data-team="1">
             <div class="setup-team__head">
@@ -279,14 +287,6 @@
             <input class="setup-team__input" id="setupName2" type="text" value="الفريق الثاني" maxlength="20" autocomplete="off" spellcheck="false" />
             <div class="setup-team__icons" id="setupIcons2" role="group" aria-label="أيقونة الفريق الثاني"></div>
           </article>
-        </div>
-        <div class="setup__doors-wrap">
-          <div class="setup__doors-head">
-            <span class="setup__doors-title">الأبواب في هذه اللعبة</span>
-            <span class="setup__doors-count" id="setupDoorsCount">6 من 9</span>
-          </div>
-          <div class="setup__doors" id="setupDoors" role="group" aria-label="الأبواب في هذه اللعبة"></div>
-          <p class="setup__doors-note">اختر من 3 إلى 6 أبواب.</p>
         </div>
         <label class="setup__restart" id="setupRestartWrap" hidden>
           <input type="checkbox" id="setupRestart" />
