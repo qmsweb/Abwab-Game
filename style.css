@@ -1176,6 +1176,7 @@ h1, h2, h3, p { margin: 0; }
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 130px), 1fr));
   gap: 10px;
+  width: 100%;
 }
 
 .q-media:empty { display: none; }
@@ -1221,6 +1222,41 @@ h1, h2, h3, p { margin: 0; }
   padding: 12px;
   text-align: center;
   transition: opacity var(--ease);
+}
+
+/* لوحة الإيموجي */
+.q-media:has(.media--emoji) {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));
+  justify-content: center;
+  max-width: 450px;
+  margin-inline: auto;
+}
+
+.q-media[data-count="1"]:has(.media--emoji) {
+  max-width: 220px;
+}
+
+.media.media--emoji {
+  width: 100%;
+  max-width: 220px;
+  min-height: 150px;
+  max-height: 220px;
+  aspect-ratio: 1 / 1;
+  justify-self: center;
+  border: 1px solid var(--line-2);
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.media__emoji {
+  display: block;
+  max-width: 100%;
+  font-size: clamp(2.4rem, 9vw, 4.4rem);
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  direction: ltr;
+  text-align: center;
+  overflow: hidden;
 }
 .media__placeholder .icon { width: 26px; height: 26px; color: var(--muted-2); }
 .media__hint {

@@ -1225,19 +1225,20 @@
     if (Array.isArray(q.images) && q.images.length) {
       q.images.forEach(function (raw) {
         if (typeof raw === 'string') {
-          items.push({ src: raw, alt: q.imageAlt || '', hint: q.hint || '' });
+          items.push({ src: raw, alt: q.imageAlt || '', hint: q.hint || '', emoji: '' });
         } else if (raw && typeof raw === 'object') {
           items.push({
             src: raw.src || raw.image || '',
             alt: raw.alt || q.imageAlt || '',
-            hint: raw.hint || q.hint || ''
+            hint: raw.hint || q.hint || '',
+            emoji: raw.emoji || ''
           });
         }
       });
     } else if (q.image) {
-      items.push({ src: q.image, alt: q.imageAlt || '', hint: q.hint || '' });
+      items.push({ src: q.image, alt: q.imageAlt || '', hint: q.hint || '', emoji: q.emoji || '' });
     } else if (q.type === 'image' || q.type === 'images') {
-      items.push({ src: '', alt: q.imageAlt || '', hint: q.hint || '' });
+      items.push({ src: '', alt: q.imageAlt || '', hint: q.hint || '', emoji: q.emoji || '' });
     }
 
     return items;
@@ -1269,6 +1270,15 @@
   }
 
   function buildImageTile(item) {
+    if (item.emoji) {
+      const emojiTile = el('div', 'media media--emoji');
+      const emoji = el('span', 'media__emoji', item.emoji);
+      emoji.setAttribute('aria-hidden', 'true');
+      emojiTile.appendChild(emoji);
+      emojiTile.appendChild(el('span', 'sr-only', item.alt || ''));
+      return emojiTile;
+    }
+
     const tile = el('div', 'media');
     const placeholder = el('div', 'media__placeholder');
     placeholder.appendChild(makeIcon('image'));
