@@ -139,6 +139,90 @@
     if (window.innerWidth > 980 && isMenuOpen()) closeMenu(false);
   });
 
+  /* ===== الأبواب (تُرسم ديناميكيًا من مكتبة البيانات) ===== */
+  var doorsGrid = doc.getElementById('doorsGrid') || doc.querySelector('.doors');
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+
+  function buildDoorCard(door, index) {
+    var item = doc.createElement('div');
+    item.className = 'door-item';
+    item.setAttribute('data-reveal', '');
+    item.style.setProperty('--d', (index * 80) + 'ms');
+
+    var card = doc.createElement('article');
+    card.className = 'door-card';
+
+    var no = doc.createElement('span');
+    no.className = 'door-card__no';
+    no.textContent = (index + 1 < 10 ? '0' : '') + (index + 1);
+
+    var iconWrap = doc.createElement('span');
+    iconWrap.className = 'door-card__icon';
+    var svg = doc.createElementNS(SVG_NS, 'svg');
+    svg.setAttribute('class', 'icon');
+    svg.setAttribute('aria-hidden', 'true');
+    var use = doc.createElementNS(SVG_NS, 'use');
+    use.setAttribute('href', '#i-' + (door.icon || 'general'));
+    svg.appendChild(use);
+    iconWrap.appendChild(svg);
+
+    var title = doc.createElement('h3');
+    title.className = 'door-card__title';
+    title.textContent = door.name || '';
+
+    var desc = doc.createElement('p');
+    desc.className = 'door-card__desc';
+    desc.textContent = door.desc || '';
+
+    var foot = doc.createElement('div');
+    foot.className = 'door-card__foot';
+
+    var count = doc.createElement('span');
+    count.className = 'door-card__count';
+    count.textContent = '6 أسئلة';
+
+    var pts = doc.createElement('span');
+    pts.className = 'pts';
+    pts.setAttribute('aria-label', 'قيم النقاط');
+    var levels = Array.isArray(door.levels) && door.levels.length ? door.levels : [100, 200, 300];
+    levels.forEach(function (points) {
+      var b = doc.createElement('b');
+      b.textContent = String(points);
+      pts.appendChild(b);
+    });
+
+    foot.appendChild(count);
+    foot.appendChild(pts);
+    card.appendChild(no);
+    card.appendChild(iconWrap);
+    card.appendChild(title);
+    card.appendChild(desc);
+    card.appendChild(foot);
+    item.appendChild(card);
+    return item;
+  }
+
+  function renderDoors() {
+    if (!doorsGrid) return;
+    var doors = Array.isArray(window.JEEM_DOORS) ? window.JEEM_DOORS : [];
+    if (!doors.length) {
+      var fallback = doc.createElement('p');
+      fallback.className = 'doors__fallback';
+      fallback.textContent = 'تعذّر تحميل بيانات الأبواب الآن.';
+      doorsGrid.replaceChildren(fallback);
+      return;
+    }
+
+    var fragment = doc.createDocumentFragment();
+    doors.forEach(function (door, index) {
+      if (!door || !door.name) return;
+      fragment.appendChild(buildDoorCard(door, index));
+    });
+    doorsGrid.replaceChildren(fragment);
+  }
+
+  renderDoors();
+
   /* ===== الظهور عند التمرير ===== */
   var revealItems = Array.prototype.slice.call(doc.querySelectorAll('[data-reveal]'));
 

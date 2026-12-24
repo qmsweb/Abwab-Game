@@ -107,6 +107,50 @@ window.JEEM_DOORS.push({
       ],
       answer: 'العلم نور'
     },
+    {
+      id: 'images-e9',
+      difficulty: 1,
+      type: 'images',
+      question: 'ما القول المأثور الذي تدل عليه الصورتان؟',
+      images: [
+        { src: 'images/puzzles/e9-1.jpg', alt: 'شخص يمرّ بضيق', hint: 'شدة' },
+        { src: 'images/puzzles/e9-2.jpg', alt: 'صديق يمد يد العون', hint: 'عون' }
+      ],
+      answer: 'الصديق وقت الضيق'
+    },
+    {
+      id: 'images-e10',
+      difficulty: 1,
+      type: 'images',
+      question: 'ما المثل الشعبي الذي تدل عليه الصورتان؟',
+      images: [
+        { src: 'images/puzzles/e10-1.jpg', alt: 'شخص يفكر', hint: 'عقل' },
+        { src: 'images/puzzles/e10-2.jpg', alt: 'إصبع يشير', hint: 'إشارة' }
+      ],
+      answer: 'اللبيب بالإشارة يفهم'
+    },
+    {
+      id: 'images-e11',
+      difficulty: 1,
+      type: 'images',
+      question: 'ما الحكمة التي تجمعها الصورتان؟',
+      images: [
+        { src: 'images/puzzles/e11-1.jpg', alt: 'عائلة', hint: 'أهل' },
+        { src: 'images/puzzles/e11-2.jpg', alt: 'يد تقدم المعروف لقريب', hint: 'قريب' }
+      ],
+      answer: 'الأقربون أولى بالمعروف'
+    },
+    {
+      id: 'images-e12',
+      difficulty: 1,
+      type: 'images',
+      question: 'ما المثل الذي تدل عليه الصورتان؟',
+      images: [
+        { src: 'images/puzzles/e12-1.jpg', alt: 'فم يتكلم', hint: 'كلام' },
+        { src: 'images/puzzles/e12-2.jpg', alt: 'سطران قصيران', hint: 'قليل' }
+      ],
+      answer: 'خير الكلام ما قلّ ودلّ'
+    },
 
     /* ===== المستوى الثاني: متوسط (200) ===== */
     {
@@ -198,6 +242,50 @@ window.JEEM_DOORS.push({
       ],
       answer: 'إذا لم تستحِ فاصنع ما شئت'
     },
+    {
+      id: 'images-m9',
+      difficulty: 2,
+      type: 'images',
+      question: 'ما القول المأثور الذي تجمعه الصورتان؟',
+      images: [
+        { src: 'images/puzzles/m9-1.jpg', alt: 'بريق', hint: 'لمعان' },
+        { src: 'images/puzzles/m9-2.jpg', alt: 'حجر رمادي', hint: 'حجر' }
+      ],
+      answer: 'ليس كل ما يلمع ذهبًا'
+    },
+    {
+      id: 'images-m10',
+      difficulty: 2,
+      type: 'images',
+      question: 'ما المثل الشعبي الذي تدل عليه الصورتان؟',
+      images: [
+        { src: 'images/puzzles/m10-1.jpg', alt: 'طفل يقلّد أباه', hint: 'طفل' },
+        { src: 'images/puzzles/m10-2.jpg', alt: 'رجل عجوز يفعل الشيء نفسه', hint: 'عجوز' }
+      ],
+      answer: 'من شبّ على شيء شاب عليه'
+    },
+    {
+      id: 'images-m11',
+      difficulty: 2,
+      type: 'images',
+      question: 'ما الحكمة التي تدل عليها الصورتان؟',
+      images: [
+        { src: 'images/puzzles/m11-1.jpg', alt: 'جحر', hint: 'جحر' },
+        { src: 'images/puzzles/m11-2.jpg', alt: 'أفعى', hint: 'أفعى' }
+      ],
+      answer: 'لا يُلدغ المؤمن من جحر مرتين'
+    },
+    {
+      id: 'images-m12',
+      difficulty: 2,
+      type: 'images',
+      question: 'ما القول المأثور الذي تدل عليه الصورتان؟',
+      images: [
+        { src: 'images/puzzles/m12-1.jpg', alt: 'حصان يجري', hint: 'جواد' },
+        { src: 'images/puzzles/m12-2.jpg', alt: 'حصان يتعثر', hint: 'كبوة' }
+      ],
+      answer: 'لكل جواد كبوة'
+    },
 
     /* ===== المستوى الثالث: صعب (300) ===== */
     {
@@ -287,6 +375,50 @@ window.JEEM_DOORS.push({
         { src: 'images/puzzles/h8-2.jpg', alt: 'شخص نادم', hint: 'ندم' }
       ],
       answer: 'في العجلة الندامة'
+    },
+    {
+      id: 'images-h9',
+      difficulty: 3,
+      type: 'images',
+      question: 'ما الحكمة التي تجمعها الصورتان؟',
+      images: [
+        { src: 'images/puzzles/h9-1.jpg', alt: 'وجوه كثيرة', hint: 'ناس' },
+        { src: 'images/puzzles/h9-2.jpg', alt: 'شخص مهموم', hint: 'همّ' }
+      ],
+      answer: 'رضا الناس غاية لا تُدرك'
+    },
+    {
+      id: 'images-h10',
+      difficulty: 3,
+      type: 'images',
+      question: 'ما القول المأثور الذي تدل عليه الصورتان؟',
+      images: [
+        { src: 'images/puzzles/h10-1.jpg', alt: 'شخص ينظر إلى نجمة', hint: 'أمنية' },
+        { src: 'images/puzzles/h10-2.jpg', alt: 'يد تمدّ إلى بعيد', hint: 'لا ينال' }
+      ],
+      answer: 'ما كل ما يتمنى المرء يدركه'
+    },
+    {
+      id: 'images-h11',
+      difficulty: 3,
+      type: 'images',
+      question: 'ما المثل الشعبي الذي تدل عليه الصورتان؟',
+      images: [
+        { src: 'images/puzzles/h11-1.jpg', alt: 'شخص يراقب من خلف باب', hint: 'مراقبة' },
+        { src: 'images/puzzles/h11-2.jpg', alt: 'وجه مهموم', hint: 'همّ' }
+      ],
+      answer: 'من راقب الناس مات همًّا'
+    },
+    {
+      id: 'images-h12',
+      difficulty: 3,
+      type: 'images',
+      question: 'ما الحكمة التي تدل عليها الصورتان؟',
+      images: [
+        { src: 'images/puzzles/h12-1.jpg', alt: 'شخص ينصح آخر', hint: 'نهي' },
+        { src: 'images/puzzles/h12-2.jpg', alt: 'شخص يفعل ما نُهي عنه', hint: 'مخالفة' }
+      ],
+      answer: 'لا تنهَ عن خلق وتأتي مثله'
     }
   ]
 });

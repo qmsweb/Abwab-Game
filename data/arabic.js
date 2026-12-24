@@ -70,6 +70,34 @@ window.JEEM_DOORS.push({
       question: 'ما نوع كلمة «الكتاب» من حيث التنكير والتعريف؟',
       answer: 'اسم معرفة'
     },
+    {
+      id: 'arabic-e9',
+      difficulty: 1,
+      type: 'text',
+      question: 'ما اسم الفاعل من الفعل «علِم»؟',
+      answer: 'عالم'
+    },
+    {
+      id: 'arabic-e10',
+      difficulty: 1,
+      type: 'text',
+      question: 'ما مفرد كلمة «كتب»؟',
+      answer: 'كتاب'
+    },
+    {
+      id: 'arabic-e11',
+      difficulty: 1,
+      type: 'text',
+      question: 'ما نوع الضمير في جملة «هو طالبٌ مجتهد»؟',
+      answer: 'ضمير منفصل'
+    },
+    {
+      id: 'arabic-e12',
+      difficulty: 1,
+      type: 'text',
+      question: 'ما الفعل في جملة «يقرأ الطالبُ الدرسَ»؟',
+      answer: 'يقرأ'
+    },
 
     /* ===== المستوى الثاني: متوسط (200) ===== */
     {
@@ -128,6 +156,34 @@ window.JEEM_DOORS.push({
       question: 'ما نوع «لا» في جملة: «لا تكذب»؟',
       answer: 'لا الناهية'
     },
+    {
+      id: 'arabic-m9',
+      difficulty: 2,
+      type: 'text',
+      question: 'ما إعراب كلمة «الطالبُ» في جملة «نجح الطالبُ»؟',
+      answer: 'فاعل مرفوع وعلامة رفعه الضمة الظاهرة على آخره'
+    },
+    {
+      id: 'arabic-m10',
+      difficulty: 2,
+      type: 'text',
+      question: 'ما مثنى كلمة «كتاب»؟',
+      answer: 'كتابان'
+    },
+    {
+      id: 'arabic-m11',
+      difficulty: 2,
+      type: 'text',
+      question: 'ما اسم المكان من الفعل «جلس»؟',
+      answer: 'مجلس'
+    },
+    {
+      id: 'arabic-m12',
+      difficulty: 2,
+      type: 'text',
+      question: 'ما إعراب كلمة «مسرعًا» في جملة «جاء الطالبُ مسرعًا»؟',
+      answer: 'حال منصوبة'
+    },
 
     /* ===== المستوى الثالث: صعب (300) ===== */
     {
@@ -185,6 +241,34 @@ window.JEEM_DOORS.push({
       type: 'text',
       question: 'ما جمع كلمة «مصطفى»؟',
       answer: 'مصطفون'
+    },
+    {
+      id: 'arabic-h9',
+      difficulty: 3,
+      type: 'text',
+      question: 'ما الميزان الصرفي لكلمة «منطلق»؟',
+      answer: 'مُنْفَعِل'
+    },
+    {
+      id: 'arabic-h10',
+      difficulty: 3,
+      type: 'text',
+      question: 'ما اسم المفعول من الفعل «اختار»؟',
+      answer: 'مُختار'
+    },
+    {
+      id: 'arabic-h11',
+      difficulty: 3,
+      type: 'text',
+      question: 'ما إعراب كلمة «العلمَ» في جملة «إن العلمَ نورٌ»؟',
+      answer: 'اسم إن منصوب'
+    },
+    {
+      id: 'arabic-h12',
+      difficulty: 3,
+      type: 'text',
+      question: 'كم عدد حروف الزيادة في اللغة العربية؟',
+      answer: 'عشرة حروف'
     }
   ]
 });

@@ -78,6 +78,34 @@ window.JEEM_DOORS.push({
       question: 'في أي قارة تقع دولة مصر؟',
       answer: 'قارة أفريقيا'
     },
+    {
+      id: 'general-e9',
+      difficulty: 1,
+      type: 'text',
+      question: 'ما عاصمة دولة الإمارات العربية المتحدة؟',
+      answer: 'أبوظبي'
+    },
+    {
+      id: 'general-e10',
+      difficulty: 1,
+      type: 'text',
+      question: 'كم عدد ألوان قوس قزح؟',
+      answer: 'سبعة ألوان'
+    },
+    {
+      id: 'general-e11',
+      difficulty: 1,
+      type: 'text',
+      question: 'ما الحيوان الذي يُلقّب بسفينة الصحراء؟',
+      answer: 'الجمل'
+    },
+    {
+      id: 'general-e12',
+      difficulty: 1,
+      type: 'text',
+      question: 'ما الجهاز الذي يُستخدم لقياس درجة الحرارة؟',
+      answer: 'ميزان الحرارة (الترمومتر)'
+    },
 
     /* ===== المستوى الثاني: متوسط (200) ===== */
     {
@@ -149,6 +177,34 @@ window.JEEM_DOORS.push({
       question: 'استمع إلى اللحن، ما المناسبة التي تُعزف لها هذه الأغنية عادةً؟',
       answer: 'عيد ميلاد سعيد (Happy Birthday)'
     },
+    {
+      id: 'general-m10',
+      difficulty: 2,
+      type: 'text',
+      question: 'ما أكبر دولة في العالم من حيث المساحة؟',
+      answer: 'روسيا'
+    },
+    {
+      id: 'general-m11',
+      difficulty: 2,
+      type: 'text',
+      question: 'كم عدد القارات في العالم؟',
+      answer: 'سبع قارات'
+    },
+    {
+      id: 'general-m12',
+      difficulty: 2,
+      type: 'text',
+      question: 'في أي مدينة يقع مقر الأمم المتحدة؟',
+      answer: 'نيويورك'
+    },
+    {
+      id: 'general-m13',
+      difficulty: 2,
+      type: 'text',
+      question: 'كم عدد العظام في جسم الإنسان البالغ؟',
+      answer: '206 عظمة'
+    },
 
     /* ===== المستوى الثالث: صعب (300) ===== */
     {
@@ -206,6 +262,34 @@ window.JEEM_DOORS.push({
       type: 'text',
       question: 'ما الدولة الوحيدة التي تشغل قارة كاملة؟',
       answer: 'أستراليا'
+    },
+    {
+      id: 'general-h9',
+      difficulty: 3,
+      type: 'text',
+      question: 'ما أعمق بحيرة في العالم؟',
+      answer: 'بحيرة بايكال'
+    },
+    {
+      id: 'general-h10',
+      difficulty: 3,
+      type: 'text',
+      question: 'ما أكبر عضو داخلي في جسم الإنسان؟',
+      answer: 'الكبد'
+    },
+    {
+      id: 'general-h11',
+      difficulty: 3,
+      type: 'text',
+      question: 'من أول إنسان صعد إلى الفضاء ودور حول الأرض؟',
+      answer: 'يوري غاغارين'
+    },
+    {
+      id: 'general-h12',
+      difficulty: 3,
+      type: 'text',
+      question: 'في أي سنة أعلنت الولايات المتحدة الأمريكية استقلالها؟',
+      answer: 'عام 1776'
     }
   ]
 });

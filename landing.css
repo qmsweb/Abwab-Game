@@ -768,8 +768,16 @@ ul { padding: 0; list-style: none; }
 /* ===== الأبواب ===== */
 .doors {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 14px;
+}
+.doors__fallback {
+  grid-column: 1 / -1;
+  padding: 28px 18px;
+  border: 1px dashed var(--line-2);
+  border-radius: 18px;
+  color: var(--muted);
+  text-align: center;
 }
 .door-item { display: flex; }
 .door-card {
@@ -960,9 +968,9 @@ ul { padding: 0; list-style: none; }
 .preview__scroll { overflow-x: auto; scrollbar-width: thin; }
 .preview__board {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 6px;
-  min-width: 330px;
+  min-width: 360px;
   padding-top: 10px;
 }
 .preview__door {

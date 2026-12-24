@@ -7,8 +7,17 @@
 
   /* ===== ١) البيانات ===== */
   const STORAGE_KEY = 'jeem.quiz.state.v1';
-  const STATE_VERSION = 4;
+  const STATE_VERSION = 5;
   const DOORS = Array.isArray(window.JEEM_DOORS) ? window.JEEM_DOORS.slice() : [];
+  const MIN_BOARD_DOORS = 3;
+  const MAX_BOARD_DOORS = 6;
+  const BOARD_DOORS = 6;
+
+  /* اختيار الأبواب الافتراضي: أول ستة أبواب من المكتبة */
+  function defaultSelection() {
+    return DOORS.slice(0, BOARD_DOORS).map(function (door) { return door.id; });
+  }
+
   const TEAM_KEYS = [1, 2];
   const SLOT_OWNERS = [1, 2];
   const DEFAULT_NAMES = { 1: 'الفريق الأول', 2: 'الفريق الثاني' };
@@ -165,7 +174,7 @@
       return !usedIds.has(q.id) && !usedKeys.has(questionKey(q));
     }
 
-    DOORS.forEach(function (door) {
+    activeDoors().forEach(function (door) {
       door.levels.forEach(function (points) {
         const levelIndex = door.levels.indexOf(points);
         const own = (pools.get(door.id + '|' + points) || []).filter(eligible);
@@ -211,7 +220,7 @@
     slotMap.clear();
     doorQuestions.clear();
 
-    DOORS.forEach(function (door) {
+    activeDoors().forEach(function (door) {
       const active = [];
 
       door.levels.forEach(function (points) {
@@ -248,9 +257,10 @@
 
     const result = {};
     const used = new Set();
+    const doors = activeDoors();
 
-    for (let d = 0; d < DOORS.length; d += 1) {
-      const door = DOORS[d];
+    for (let d = 0; d < doors.length; d += 1) {
+      const door = doors[d];
       for (let l = 0; l < door.levels.length; l += 1) {
         const points = door.levels[l];
         for (let o = 0; o < SLOT_OWNERS.length; o += 1) {
@@ -266,6 +276,14 @@
       }
     }
 
+    /* وجود مفاتيح لأبواب غير مختارة يعني أن التوزيع المحفوظ لم يعد صالحًا */
+    for (const key in raw) {
+      if (Object.prototype.hasOwnProperty.call(raw, key) &&
+          !Object.prototype.hasOwnProperty.call(result, key)) {
+        return null;
+      }
+    }
+
     return result;
   }
 
@@ -276,6 +294,7 @@
       v: STATE_VERSION,
       names: Object.assign({}, DEFAULT_NAMES),
       icons: Object.assign({}, DEFAULT_ICONS),
+      selectedDoors: defaultSelection(),
       scores: { 1: 0, 2: 0 },
       played: [],
       turn: 1,
@@ -290,6 +309,20 @@
 
   function cleanIcon(value, fallback) {
     return TEAM_ICONS.indexOf(value) > -1 ? value : fallback;
+  }
+
+  /* تنظيف اختيار الأبواب المحفوظ: معرّفات صالحة، بلا تكرار، وبترتيب المكتبة */
+  function cleanDoorSelection(raw) {
+    const known = new Set(DOORS.map(function (door) { return door.id; }));
+    const chosen = new Set((Array.isArray(raw) ? raw : []).filter(function (id) {
+      return typeof id === 'string' && known.has(id);
+    }));
+    const ordered = DOORS.filter(function (door) { return chosen.has(door.id); })
+      .map(function (door) { return door.id; });
+    if (ordered.length < MIN_BOARD_DOORS || ordered.length > MAX_BOARD_DOORS) {
+      return defaultSelection();
+    }
+    return ordered;
   }
 
   function readSavedState() {
@@ -310,6 +343,7 @@
       }
       next.scores[1] = Math.max(0, Math.floor(Number(parsed.scores && parsed.scores[1]) || 0));
       next.scores[2] = Math.max(0, Math.floor(Number(parsed.scores && parsed.scores[2]) || 0));
+      next.selectedDoors = cleanDoorSelection(parsed.selectedDoors);
       next.turn = Number(parsed.turn) === 2 ? 2 : 1;
       next.assignments = parsed.assignments && typeof parsed.assignments === 'object'
         ? parsed.assignments
@@ -326,6 +360,13 @@
   const savedState = readSavedState();
   let state = savedState || defaultState();
   let migrated = false;
+
+  /* أبواب اللوحة الحالية بحسب اختيار المذيع */
+  function activeDoors() {
+    return DOORS.filter(function (door) {
+      return state.selectedDoors.indexOf(door.id) > -1;
+    });
+  }
 
   let assignments = savedState ? validateAssignments(savedState.assignments) : null;
   if (!assignments) {
@@ -413,7 +454,7 @@
     }).length;
   }
 
-  /* فريق أنهى كل أسئلته الخمسة عشر وكان متأخرًا: يحق له اللحاق */
+  /* فريق أنهى كل أسئلته الثمانية عشر وكان متأخرًا: يحق له اللحاق */
   function isCatchupActive(team) {
     return ownRemaining(team) === 0 &&
       state.scores[team] < state.scores[other(team)] &&
@@ -518,6 +559,8 @@
   const setupIcons2 = $('#setupIcons2');
   const setupBadge1 = $('#setupBadge1');
   const setupBadge2 = $('#setupBadge2');
+  const setupDoors = $('#setupDoors');
+  const setupDoorsCount = $('#setupDoorsCount');
   const setupRestartWrap = $('#setupRestartWrap');
   const setupRestartChk = $('#setupRestart');
 
@@ -547,6 +590,7 @@
   let endTimer = null;
   let confirmResolve = null;
   let setupDraftIcons = Object.assign({}, DEFAULT_ICONS);
+  let setupDraftDoors = defaultSelection();
   let counterStart = 0;
   let counterTimer = null;
   const openOverlays = new Set();
@@ -906,7 +950,7 @@
     const status = gameStatus();
     const fragment = document.createDocumentFragment();
 
-    DOORS.forEach(function (door) {
+    activeDoors().forEach(function (door) {
       const questions = doorQuestions.get(door.id) || [];
       const playedCount = questions.filter(isPlayed).length;
 
@@ -1051,18 +1095,85 @@
     renderSetupIcons();
   }
 
+  /* أزرار اختيار الأبواب داخل نافذة الإعداد */
+  function renderDoorChips() {
+    if (!setupDoors) return;
+    const atMax = setupDraftDoors.length >= MAX_BOARD_DOORS;
+    const fragment = document.createDocumentFragment();
+
+    DOORS.forEach(function (door) {
+      const selected = setupDraftDoors.indexOf(door.id) > -1;
+      const locked = !selected && atMax;
+      const btn = el('button', 'door-chip');
+      btn.type = 'button';
+      btn.dataset.door = door.id;
+      btn.setAttribute('aria-pressed', selected ? 'true' : 'false');
+      if (selected) btn.classList.add('is-selected');
+      if (locked) {
+        btn.disabled = true;
+        btn.classList.add('is-disabled');
+        btn.title = 'الحد الأقصى ' + MAX_BOARD_DOORS + ' أبواب — أزل بابًا أولًا';
+        btn.setAttribute('aria-label', door.name + ' — ' + btn.title);
+      } else {
+        btn.setAttribute('aria-label', door.name + (selected ? ' — مختار' : ' — غير مختار'));
+      }
+      btn.appendChild(makeIcon(door.icon || 'general'));
+      btn.appendChild(el('span', 'door-chip__name', door.name));
+      fragment.appendChild(btn);
+    });
+
+    setupDoors.replaceChildren(fragment);
+    if (setupDoorsCount) {
+      setupDoorsCount.textContent = setupDraftDoors.length + ' من ' + DOORS.length;
+    }
+  }
+
+  function toggleSetupDoor(id) {
+    const index = setupDraftDoors.indexOf(id);
+    if (index > -1) {
+      if (setupDraftDoors.length <= MIN_BOARD_DOORS) {
+        toastOpen('يجب اختيار ' + MIN_BOARD_DOORS + ' أبواب على الأقل.');
+        return;
+      }
+      setupDraftDoors.splice(index, 1);
+    } else {
+      if (setupDraftDoors.length >= MAX_BOARD_DOORS) {
+        toastOpen('يمكن اختيار ' + MAX_BOARD_DOORS + ' أبواب كحد أقصى.');
+        return;
+      }
+      setupDraftDoors.push(id);
+    }
+    setupDraftDoors = DOORS.filter(function (door) {
+      return setupDraftDoors.indexOf(door.id) > -1;
+    }).map(function (door) { return door.id; });
+    renderDoorChips();
+  }
+
   function openSetup() {
     setupDraftIcons = { 1: state.icons[1], 2: state.icons[2] };
+    setupDraftDoors = state.selectedDoors.slice();
     setupName1.value = state.names[1];
     setupName2.value = state.names[2];
     setupRestartWrap.hidden = !hasProgress();
     setupRestartChk.checked = false;
     renderSetupIcons();
+    renderDoorChips();
     openOverlay(setupOverlay, setupName1);
   }
 
-  function startGameFromSetup() {
+  async function startGameFromSetup() {
     const restart = !setupRestartWrap.hidden && setupRestartChk.checked;
+    const nextDoors = cleanDoorSelection(setupDraftDoors);
+    const doorsChanged = nextDoors.join('|') !== state.selectedDoors.join('|');
+
+    if (doorsChanged && hasProgress()) {
+      const confirmed = await askConfirm({
+        title: 'تغيير الأبواب',
+        text: 'سيتم اعتماد الأبواب الجديدة وصفّر النقاط وفتح كل الأبواب من جديد. أسماء الفريقين وأيقوناتهما ستبقى كما هي.',
+        confirmLabel: 'ابدأ من جديد'
+      });
+      if (!confirmed) return;
+    }
 
     state.names = {
       1: cleanName(setupName1.value, 1),
@@ -1070,7 +1181,11 @@
     };
     state.icons = { 1: setupDraftIcons[1], 2: setupDraftIcons[2] };
 
-    if (restart) {
+    if (doorsChanged) {
+      state.selectedDoors = nextDoors;
+      resetProgress({ save: false });
+      drawNewBoard();
+    } else if (restart) {
       resetProgress({ save: false });
       drawNewBoard();
     }
@@ -1079,12 +1194,17 @@
     teamName1.value = state.names[1];
     teamName2.value = state.names[2];
     syncTeamNameLabels();
+    if (doorsChanged || restart) ensureValidTurn();
     renderAll();
 
     closeOverlay(setupOverlay);
     setRoute(ROUTES.board);
     showScreen('game');
-    toastOpen(restart ? 'لعبة جديدة بتوزيع جديد — بالتوفيق للفريقين!' : 'بدأت اللعبة — بالتوفيق للفريقين!');
+
+    let message = 'بدأت اللعبة — بالتوفيق للفريقين!';
+    if (doorsChanged) message = 'تم اعتماد الأبواب الجديدة وبدأت لعبة جديدة — بالتوفيق للفريقين!';
+    else if (restart) message = 'لعبة جديدة بتوزيع جديد — بالتوفيق للفريقين!';
+    toastOpen(message);
   }
 
   /* ===== ١١) صفحة السؤال ===== */
@@ -1624,6 +1744,14 @@
       });
     });
 
+    if (setupDoors) {
+      setupDoors.addEventListener('click', function (event) {
+        const btn = event.target.closest('.door-chip');
+        if (!btn || btn.disabled) return;
+        toggleSetupDoor(btn.dataset.door);
+      });
+    }
+
     $('#btnSetupStart').addEventListener('click', startGameFromSetup);
     [setupName1, setupName2].forEach(function (input) {
       input.addEventListener('keydown', function (event) {
@@ -1790,14 +1918,16 @@
       }
     });
 
-    DOORS.forEach(function (door) {
+    activeDoors().forEach(function (door) {
       const expected = door.levels.length * SLOT_OWNERS.length;
       const list = doorQuestions.get(door.id) || [];
       if (list.length !== expected) {
         console.warn('[جيم] الباب «' + door.name + '» يحتوي ' + list.length +
           ' سؤالًا على اللوحة بدلًا من ' + expected + '.');
       }
+    });
 
+    DOORS.forEach(function (door) {
       door.levels.forEach(function (points) {
         const pool = pools.get(door.id + '|' + points) || [];
         if (pool.length < SLOT_OWNERS.length) {
@@ -1807,8 +1937,9 @@
       });
     });
 
-    console.info('[جيم] بنك الأسئلة: ' + bankQuestions.length + ' سؤالًا موزعة على ' +
-      DOORS.length + ' أبواب، واللوحة تعرض ' + allQuestions.length + ' سؤالًا.');
+    console.info('[جيم] بنك الأسئلة: ' + bankQuestions.length + ' سؤالًا في ' +
+      DOORS.length + ' أبواب، واللوحة تعرض ' + allQuestions.length + ' سؤالًا من ' +
+      activeDoors().length + ' أبواب.');
   }
 
   function init() {
@@ -1826,8 +1957,10 @@
     setupName1.value = state.names[1];
     setupName2.value = state.names[2];
     setupDraftIcons = { 1: state.icons[1], 2: state.icons[2] };
+    setupDraftDoors = state.selectedDoors.slice();
     syncTeamNameLabels();
     renderSetupIcons();
+    renderDoorChips();
 
     score1El.dataset.value = String(state.scores[1]);
     score2El.dataset.value = String(state.scores[2]);

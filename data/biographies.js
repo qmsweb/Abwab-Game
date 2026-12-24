@@ -99,6 +99,46 @@ window.JEEM_DOORS.push({
       question: 'من هي هذه الشخصية؟',
       answer: 'جمال عبد الناصر'
     },
+    {
+      id: 'bio-e9',
+      difficulty: 1,
+      type: 'image',
+      image: 'images/biographies/mahmoud-darwish.jpg',
+      imageAlt: 'صورة الشخصية المطلوبة',
+      hint: 'شاعر فلسطيني وُلد في قرية البروة بالجليل، من دواوينه «عاشق من فلسطين»، وكتب قصيدة «بطاقة هوية» التي مطلعها «سجّل أنا عربي».',
+      question: 'من هي هذه الشخصية؟',
+      answer: 'محمود درويش'
+    },
+    {
+      id: 'bio-e10',
+      difficulty: 1,
+      type: 'image',
+      image: 'images/biographies/isaac-newton.jpg',
+      imageAlt: 'صورة الشخصية المطلوبة',
+      hint: 'عالم إنجليزي وضع قوانين الحركة وقانون الجذب العام، وكتابه «المبادئ» أساس الميكانيكا الكلاسيكية.',
+      question: 'من هي هذه الشخصية؟',
+      answer: 'إسحاق نيوتن'
+    },
+    {
+      id: 'bio-e11',
+      difficulty: 1,
+      type: 'image',
+      image: 'images/biographies/ahmad-shawqi.jpg',
+      imageAlt: 'صورة الشخصية المطلوبة',
+      hint: 'شاعر مصري يُلقّب بأمير الشعراء، ومن أشهر أعماله مسرحية «مصرع كليوباترا».',
+      question: 'من هي هذه الشخصية؟',
+      answer: 'أحمد شوقي'
+    },
+    {
+      id: 'bio-e12',
+      difficulty: 1,
+      type: 'image',
+      image: 'images/biographies/mahatma-gandhi.jpg',
+      imageAlt: 'صورة الشخصية المطلوبة',
+      hint: 'زعيم هندي قاد حركة مقاومة سلمية ضد الاستعمار البريطاني، ولُقّب بالمهاتما.',
+      question: 'من هي هذه الشخصية؟',
+      answer: 'مهاتما غاندي'
+    },
 
     /* ===== المستوى الثاني: متوسط (200) ===== */
     {
@@ -193,6 +233,46 @@ window.JEEM_DOORS.push({
       question: 'استمع إلى المقطع، من الموسيقار صاحب هذه المقطوعة؟',
       answer: 'لودفيغ فان بيتهوفن'
     },
+    {
+      id: 'bio-m10',
+      difficulty: 2,
+      type: 'image',
+      image: 'images/biographies/gibran-khalil-gibran.jpg',
+      imageAlt: 'صورة الشخصية المطلوبة',
+      hint: 'أديب وشاعر لبناني مهجري، صاحب كتاب «النبي»، ويُعدّ من أبرز أدباء المهجر.',
+      question: 'من هي هذه الشخصية؟',
+      answer: 'جبران خليل جبران'
+    },
+    {
+      id: 'bio-m11',
+      difficulty: 2,
+      type: 'image',
+      image: 'images/biographies/christopher-columbus.jpg',
+      imageAlt: 'صورة الشخصية المطلوبة',
+      hint: 'بحّار إيطالي وصل إلى جزر الكاريبي عام 1492م في رحلة ممولة من إسبانيا.',
+      question: 'من هي هذه الشخصية؟',
+      answer: 'كريستوفر كولومبوس'
+    },
+    {
+      id: 'bio-m12',
+      difficulty: 2,
+      type: 'image',
+      image: 'images/biographies/ibn-al-nafis.jpg',
+      imageAlt: 'صورة الشخصية المطلوبة',
+      hint: 'طبيب دمشقي عمل في القاهرة، ويُعدّ أول من وصف الدورة الدموية الصغرى.',
+      question: 'من هي هذه الشخصية؟',
+      answer: 'ابن النفيس'
+    },
+    {
+      id: 'bio-m13',
+      difficulty: 2,
+      type: 'image',
+      image: 'images/biographies/plato.jpg',
+      imageAlt: 'صورة الشخصية المطلوبة',
+      hint: 'فيلسوف يوناني أسّس أكاديمية في أثينا، ومن أشهر مؤلفاته «الجمهورية».',
+      question: 'من هي هذه الشخصية؟',
+      answer: 'أفلاطون'
+    },
 
     /* ===== المستوى الثالث: صعب (300) ===== */
     {
@@ -274,6 +354,46 @@ window.JEEM_DOORS.push({
       hint: 'فنان إيطالي من عصر النهضة، نحت تمثال «داود» ورسم سقف كنيسة سيستين.',
       question: 'من هي هذه الشخصية؟',
       answer: 'مايكل أنجلو'
+    },
+    {
+      id: 'bio-h9',
+      difficulty: 3,
+      type: 'image',
+      image: 'images/biographies/ibn-rushd.jpg',
+      imageAlt: 'صورة الشخصية المطلوبة',
+      hint: 'فيلسوف وطبيب أندلسي عاش في قرطبة، شرح فلسفة أرسطو، وله كتاب «فصل المقال».',
+      question: 'من هي هذه الشخصية؟',
+      answer: 'ابن رشد'
+    },
+    {
+      id: 'bio-h10',
+      difficulty: 3,
+      type: 'image',
+      image: 'images/biographies/al-razi.jpg',
+      imageAlt: 'صورة الشخصية المطلوبة',
+      hint: 'طبيب وفيلسوف فارسي من أشهر كتبه «الحاوي في الطب»، وأول من فرّق بين الجدري والحصبة.',
+      question: 'من هي هذه الشخصية؟',
+      answer: 'الرازي'
+    },
+    {
+      id: 'bio-h11',
+      difficulty: 3,
+      type: 'image',
+      image: 'images/biographies/leo-tolstoy.jpg',
+      imageAlt: 'صورة الشخصية المطلوبة',
+      hint: 'أديب روسي، صاحب روايتي «الحرب والسلام» و«أنا كارنينا».',
+      question: 'من هي هذه الشخصية؟',
+      answer: 'ليو تولستوي'
+    },
+    {
+      id: 'bio-h12',
+      difficulty: 3,
+      type: 'image',
+      image: 'images/biographies/florence-nightingale.jpg',
+      imageAlt: 'صورة الشخصية المطلوبة',
+      hint: 'ممرضة إنجليزية اشتهرت في حرب القرم، ولُقّبت بـ«سيدة المصباح».',
+      question: 'من هي هذه الشخصية؟',
+      answer: 'فلورنس نايتنجيل'
     }
   ]
 });

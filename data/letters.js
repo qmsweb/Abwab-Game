@@ -70,6 +70,34 @@ window.JEEM_DOORS.push({
       question: 'ما مفرد كلمة «حروف»؟',
       answer: 'حرف'
     },
+    {
+      id: 'letters-e9',
+      difficulty: 1,
+      type: 'text',
+      question: 'ما الحرف الذي يسبق حرف الشين في ترتيب الحروف الهجائية؟',
+      answer: 'السين'
+    },
+    {
+      id: 'letters-e10',
+      difficulty: 1,
+      type: 'text',
+      question: 'كم عدد حروف كلمة «كراسة»؟',
+      answer: 'خمسة حروف'
+    },
+    {
+      id: 'letters-e11',
+      difficulty: 1,
+      type: 'text',
+      question: 'ما أول حرف في كلمة «مصباح»؟',
+      answer: 'الميم'
+    },
+    {
+      id: 'letters-e12',
+      difficulty: 1,
+      type: 'text',
+      question: 'ما آخر حرف في كلمة «كتاب»؟',
+      answer: 'الباء'
+    },
 
     /* ===== المستوى الثاني: متوسط (200) ===== */
     {
@@ -128,6 +156,34 @@ window.JEEM_DOORS.push({
       question: 'ما الحرف الذي يلي حرف الميم في ترتيب «أبجد هوز»؟',
       answer: 'النون'
     },
+    {
+      id: 'letters-m9',
+      difficulty: 2,
+      type: 'text',
+      question: 'ما الحرف الذي يتوسط حروف كلمة «عصفور»؟',
+      answer: 'الفاء'
+    },
+    {
+      id: 'letters-m10',
+      difficulty: 2,
+      type: 'text',
+      question: 'ما الكلمة المكوّنة من الحروف (ش - ج - ر - ة) وتعني نباتًا له جذع وفروع؟',
+      answer: 'شجرة'
+    },
+    {
+      id: 'letters-m11',
+      difficulty: 2,
+      type: 'text',
+      question: 'كم عدد حروف كلمة «الاستقلال»؟',
+      answer: 'تسعة حروف'
+    },
+    {
+      id: 'letters-m12',
+      difficulty: 2,
+      type: 'text',
+      question: 'ما جمع كلمة «شارع»؟',
+      answer: 'شوارع'
+    },
 
     /* ===== المستوى الثالث: صعب (300) ===== */
     {
@@ -185,6 +241,34 @@ window.JEEM_DOORS.push({
       type: 'text',
       question: 'كم عدد الحروف المنقوطة في كلمة «مستشفى»؟',
       answer: 'حرفان: التاء والشين'
+    },
+    {
+      id: 'letters-h9',
+      difficulty: 3,
+      type: 'text',
+      question: 'كم مرة يتكرر حرف الباء في جملة «باب البيت مفتوح»؟',
+      answer: 'ثلاث مرات'
+    },
+    {
+      id: 'letters-h10',
+      difficulty: 3,
+      type: 'text',
+      question: 'كم عدد الحروف المنقوطة في كلمة «الطالب»؟',
+      answer: 'حرفان: الطاء والباء'
+    },
+    {
+      id: 'letters-h11',
+      difficulty: 3,
+      type: 'text',
+      question: 'ما الكلمة المكوّنة من الحروف (س - ي - ن - م - ا) وتعني المكان الذي تُعرض فيه الأفلام؟',
+      answer: 'سينما'
+    },
+    {
+      id: 'letters-h12',
+      difficulty: 3,
+      type: 'text',
+      question: 'ما الحروف المقطّعة التي افتُتحت بها سورة مريم؟',
+      answer: 'خمسة حروف: كاف، هاء، ياء، عين، صاد'
     }
   ]
 });
