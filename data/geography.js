@@ -89,6 +89,34 @@ window.JEEM_DOORS.push({
       question: 'في أي دولة تقع مدينة البندقية (فينيسيا)؟',
       answer: 'إيطاليا'
     },
+    {
+      id: 'geography-e11',
+      difficulty: 1,
+      type: 'text',
+      question: 'ما عاصمة النرويج؟',
+      answer: 'أوسلو'
+    },
+    {
+      id: 'geography-e12',
+      difficulty: 1,
+      type: 'text',
+      question: 'ما الدولة التي يتوسط علمها شجرة أرز خضراء؟',
+      answer: 'لبنان'
+    },
+    {
+      id: 'geography-e13',
+      difficulty: 1,
+      type: 'text',
+      question: 'ما المحيط الذي يفصل بين سواحل أفريقيا الغربية وسواحل أمريكا الجنوبية؟',
+      answer: 'المحيط الأطلسي'
+    },
+    {
+      id: 'geography-e14',
+      difficulty: 1,
+      type: 'text',
+      question: 'ما البحر الذي يفصل بين أوروبا وأفريقيا؟',
+      answer: 'البحر المتوسط'
+    },
 
     /* ===== المستوى الثاني: متوسط (200) ===== */
     {
@@ -160,6 +188,36 @@ window.JEEM_DOORS.push({
       type: 'text',
       question: 'ما اسم الرياح الحارة الجافة التي تهب على مصر في فصل الربيع؟',
       answer: 'رياح الخماسين'
+    },
+    {
+      id: 'geography-m11',
+      difficulty: 2,
+      type: 'text',
+      question: 'ما عاصمة تركيا؟',
+      answer: 'أنقرة'
+    },
+    {
+      id: 'geography-m12',
+      difficulty: 2,
+      type: 'text',
+      question: 'ما النهر الذي يمر بمدينة روما عاصمة إيطاليا؟',
+      answer: 'نهر التيبر'
+    },
+    {
+      id: 'geography-m13',
+      difficulty: 2,
+      type: 'text',
+      question: 'ما السلسلة الجبلية التي تُعدّ الحد التقليدي الفاصل بين أوروبا وآسيا؟',
+      hint: 'تمتد من شمال روسيا نحو كازاخستان.',
+      answer: 'جبال الأورال'
+    },
+    {
+      id: 'geography-m14',
+      difficulty: 2,
+      type: 'text',
+      question: 'ما ثاني أكبر جزيرة في العالم من حيث المساحة؟',
+      hint: 'تقع شمال أستراليا وتتقاسمها إندونيسيا وبابوا غينيا الجديدة.',
+      answer: 'جزيرة غينيا الجديدة'
     },
 
     /* ===== المستوى الثالث: صعب (300) ===== */
@@ -233,6 +291,36 @@ window.JEEM_DOORS.push({
       type: 'text',
       question: 'ما اسم الجزيرة اليمنية الواقعة في المحيط الهندي قبالة القرن الأفريقي؟',
       answer: 'سقطرى'
+    },
+    {
+      id: 'geography-h11',
+      difficulty: 3,
+      type: 'text',
+      question: 'ما اسم المضيق الذي يفصل جزيرة سومطرة عن شبه الجزيرة الماليزية؟',
+      hint: 'أحد أهم الممرات الملاحية في جنوب شرق آسيا.',
+      answer: 'مضيق ملقا'
+    },
+    {
+      id: 'geography-h12',
+      difficulty: 3,
+      type: 'text',
+      question: 'ما عاصمة مملكة بوتان؟',
+      hint: 'دولة جبلية صغيرة في الهمالايا بين الصين والهند.',
+      answer: 'تيمفو'
+    },
+    {
+      id: 'geography-h13',
+      difficulty: 3,
+      type: 'text',
+      question: 'ما اسم الصحراء الممتدة بين شمال الصين ومنغوليا؟',
+      answer: 'صحراء غوبي'
+    },
+    {
+      id: 'geography-h14',
+      difficulty: 3,
+      type: 'text',
+      question: 'ما النهر الذي يمر بمدينة فيينا عاصمة النمسا؟',
+      answer: 'نهر الدانوب'
     }
   ]
 });

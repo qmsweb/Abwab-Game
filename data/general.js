@@ -106,6 +106,20 @@ window.JEEM_DOORS.push({
       question: 'ما الجهاز الذي يُستخدم لقياس درجة الحرارة؟',
       answer: 'ميزان الحرارة (الترمومتر)'
     },
+    {
+      id: 'general-e13',
+      difficulty: 1,
+      type: 'text',
+      question: 'كم عدد لاعبي الفريق الواحد داخل الملعب في مباراة كرة القدم؟',
+      answer: 'أحد عشر لاعبًا'
+    },
+    {
+      id: 'general-e14',
+      difficulty: 1,
+      type: 'text',
+      question: 'ما أسرع حيوان بري في العالم؟',
+      answer: 'الفهد (الشيتا)'
+    },
 
     /* ===== المستوى الثاني: متوسط (200) ===== */
     {
@@ -205,6 +219,13 @@ window.JEEM_DOORS.push({
       question: 'كم عدد العظام في جسم الإنسان البالغ؟',
       answer: '206 عظمة'
     },
+    {
+      id: 'general-m14',
+      difficulty: 2,
+      type: 'text',
+      question: 'من مؤلف رواية «البؤساء»؟',
+      answer: 'فيكتور هوغو'
+    },
 
     /* ===== المستوى الثالث: صعب (300) ===== */
     {
@@ -290,6 +311,20 @@ window.JEEM_DOORS.push({
       type: 'text',
       question: 'في أي سنة أعلنت الولايات المتحدة الأمريكية استقلالها؟',
       answer: 'عام 1776'
+    },
+    {
+      id: 'general-h13',
+      difficulty: 3,
+      type: 'text',
+      question: 'من الرسام الإسباني صاحب لوحة «غرنيكا»؟',
+      answer: 'بابلو بيكاسو'
+    },
+    {
+      id: 'general-h14',
+      difficulty: 3,
+      type: 'text',
+      question: 'ما الكوكب الذي تزيد مدة دورانه حول نفسه على مدة دورانه حول الشمس؟',
+      answer: 'كوكب الزهرة'
     }
   ]
 });

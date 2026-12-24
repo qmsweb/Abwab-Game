@@ -98,6 +98,20 @@ window.JEEM_DOORS.push({
       question: 'ما آخر حرف في كلمة «كتاب»؟',
       answer: 'الباء'
     },
+    {
+      id: 'letters-e13',
+      difficulty: 1,
+      type: 'text',
+      question: 'كم عدد حروف كلمة «المفاتيح»؟',
+      answer: 'ثمانية حروف'
+    },
+    {
+      id: 'letters-e14',
+      difficulty: 1,
+      type: 'text',
+      question: 'ما آخر حرف في كلمة «بحر»؟',
+      answer: 'الراء'
+    },
 
     /* ===== المستوى الثاني: متوسط (200) ===== */
     {
@@ -184,6 +198,20 @@ window.JEEM_DOORS.push({
       question: 'ما جمع كلمة «شارع»؟',
       answer: 'شوارع'
     },
+    {
+      id: 'letters-m13',
+      difficulty: 2,
+      type: 'text',
+      question: 'كم عدد الحروف المنقوطة في كلمة «نافذة»؟',
+      answer: 'ثلاثة حروف: النون والفاء والذال'
+    },
+    {
+      id: 'letters-m14',
+      difficulty: 2,
+      type: 'text',
+      question: 'رتّب الحروف (ف - ن - ج - ا - ن) لتكوّن اسم وعاء يُشرب فيه.',
+      answer: 'فنجان'
+    },
 
     /* ===== المستوى الثالث: صعب (300) ===== */
     {
@@ -269,6 +297,20 @@ window.JEEM_DOORS.push({
       type: 'text',
       question: 'ما الحروف المقطّعة التي افتُتحت بها سورة مريم؟',
       answer: 'خمسة حروف: كاف، هاء، ياء، عين، صاد'
+    },
+    {
+      id: 'letters-h13',
+      difficulty: 3,
+      type: 'text',
+      question: 'كم عدد الحروف المنقوطة في كلمة «مسرور»؟',
+      answer: 'لا حرف منقوط'
+    },
+    {
+      id: 'letters-h14',
+      difficulty: 3,
+      type: 'text',
+      question: 'ما أول حرف من آخر كلمة في جملة «الكتابُ خيرُ جليس»؟',
+      answer: 'الجيم'
     }
   ]
 });

@@ -148,6 +148,29 @@ window.JEEM_DOORS.push({
       ],
       answer: "خير الكلام ما قلّ ودلّ"
     },
+    {
+      id: "images-e13",
+      difficulty: 1,
+      type: 'images',
+      question: "ما القول المأثور الذي تجمعه الصور الثلاث؟",
+      images: [
+        { emoji: "👁️", alt: "عين" },
+        { emoji: "🦷", alt: "سنّ" },
+        { emoji: "⚖️", alt: "ميزان العدل" }
+      ],
+      answer: "العين بالعين والسن بالسن"
+    },
+    {
+      id: "images-e14",
+      difficulty: 1,
+      type: 'images',
+      question: "ما النصيحة التي تدل عليها الصورتان؟",
+      images: [
+        { emoji: "🛡️", alt: "درع يحمي" },
+        { emoji: "💊", alt: "دواء" }
+      ],
+      answer: "الوقاية خير من العلاج"
+    },
     /* ===== المستوى الثاني: متوسط (200) ===== */
     {
       id: "images-m1",
@@ -282,6 +305,29 @@ window.JEEM_DOORS.push({
       ],
       answer: "لكل جواد كبوة"
     },
+    {
+      id: "images-m13",
+      difficulty: 2,
+      type: 'images',
+      question: "ما الحكمة التي تجمعها الصور الثلاث؟",
+      images: [
+        { emoji: "🧒", alt: "طفل صغير" },
+        { emoji: "✍️", alt: "يد تنقش" },
+        { emoji: "🪨", alt: "حجر" }
+      ],
+      answer: "العلم في الصغر كالنقش على الحجر"
+    },
+    {
+      id: "images-m14",
+      difficulty: 2,
+      type: 'images',
+      question: "ما المثل الشعبي الذي يربط بين الصورتين؟",
+      images: [
+        { emoji: "🦵", alt: "ساق ممدودة" },
+        { emoji: "🛏️", alt: "لحاف على سرير" }
+      ],
+      answer: "لا تمدن رجلك إلا على قدر لحافك"
+    },
     /* ===== المستوى الثالث: صعب (300) ===== */
     {
       id: "images-h1",
@@ -414,6 +460,28 @@ window.JEEM_DOORS.push({
         { emoji: "🙊", alt: "شخص يفعل ما نُهي عنه" }
       ],
       answer: "لا تنهَ عن خلق وتأتي مثله"
+    },
+    {
+      id: "images-h13",
+      difficulty: 3,
+      type: 'images',
+      question: "ما الحكمة التي يرمز إليها المعدنان؟",
+      images: [
+        { emoji: "🗣️🥈", alt: "كلام بقيمة الفضة" },
+        { emoji: "🤐🥇", alt: "سكوت بقيمة الذهب" }
+      ],
+      answer: "إذا كان الكلام من فضة فالسكوت من ذهب"
+    },
+    {
+      id: "images-h14",
+      difficulty: 3,
+      type: 'images',
+      question: "ما الحكمة التي تدل عليها الصورتان؟",
+      images: [
+        { emoji: "🧗", alt: "شخص يتسلق جبلاً" },
+        { emoji: "🕳️", alt: "حفرة في الأرض" }
+      ],
+      answer: "ومن يتهيب صعود الجبال يعش أبد الدهر بين الحفر"
     }
   ]
 });
