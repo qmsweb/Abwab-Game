@@ -44,7 +44,7 @@ window.JEEM_DOORS.push({
       type: 'images',
       question: "ما القول المأثور الذي تدل عليه الصورتان؟",
       images: [
-        { emoji: "🧍‍♂️", alt: "بيت" },
+        { emoji: "🧍", alt: "بيت" },
         { emoji: "🏘️", alt: "جار بجانب البيت" }
       ],
       answer: "الجار قبل الدار"
@@ -67,7 +67,7 @@ window.JEEM_DOORS.push({
       question: "ما المثل الشعبي الذي تجمعه الصورتان؟",
       images: [
         { emoji: "🐦🤲", alt: "عصفور في اليد" },
-        { emoji: "🌳🐦🐦🐦🐦🐦🐦🐦🐦🐦", alt: "شجرة عليها عصافير" }
+        { emoji: "🌳🐦🐦", alt: "شجرة عليها عصافير" }
       ],
       answer: "عصفور في اليد خير من عشرة على الشجرة"
     },
@@ -132,7 +132,7 @@ window.JEEM_DOORS.push({
       type: 'images',
       question: "ما الحكمة التي تجمعها الصورتان؟",
       images: [
-        { emoji: "👨‍👩‍👧‍👦", alt: "عائلة" },
+        { emoji: "👪", alt: "عائلة" },
         { emoji: "🤲❤️", alt: "يد تقدم المعروف لقريب" }
       ],
       answer: "الأقربون أولى بالمعروف"

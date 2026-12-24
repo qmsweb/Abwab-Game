@@ -1272,6 +1272,10 @@
   function buildImageTile(item) {
     if (item.emoji) {
       const emojiTile = el('div', 'media media--emoji');
+      const graphemeCount = (typeof Intl !== 'undefined' && typeof Intl.Segmenter === 'function')
+        ? Array.from(new Intl.Segmenter('ar', { granularity: 'grapheme' }).segment(item.emoji)).length
+        : Array.from(item.emoji).length;
+      emojiTile.dataset.len = Math.min(graphemeCount, 4);
       const emoji = el('span', 'media__emoji', item.emoji);
       emoji.setAttribute('aria-hidden', 'true');
       emojiTile.appendChild(emoji);
