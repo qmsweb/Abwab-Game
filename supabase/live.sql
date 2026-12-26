@@ -300,7 +300,7 @@ begin
   end if;
 
   update public.abwab_board
-  set state = 'open', opened_at = now(), deadline = now() + interval '30 seconds'
+  set state = 'open', opened_at = now(), deadline = now() + interval '20 seconds'
   where id = p_slot
   returning * into v_slot;
 
@@ -309,7 +309,7 @@ end;
 $$;
 
 -- ============================================================
--- RPC: كشف الإجابة (لصاحب السؤال وحده، وبعد انتهاء الثلاثين ثانية)
+-- RPC: كشف الإجابة (لصاحب السؤال وحده، وبعد انتهاء العشرين ثانية)
 -- ============================================================
 
 create or replace function public.abwab_reveal_slot(p_slot uuid)

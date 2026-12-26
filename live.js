@@ -1368,7 +1368,7 @@
     joinRow.appendChild(joinBtn);
     card.appendChild(joinRow);
 
-    card.appendChild(el('p', 'live-note', 'اختر 8 أبواب للوحة، وعدّاد 30 ثانية لكل سؤال، وتصويت بقية اللاعبين على الإجابة.'));
+    card.appendChild(el('p', 'live-note', 'اختر 8 أبواب للوحة، وعدّاد 20 ثانية لكل سؤال، وتصويت بقية اللاعبين على الإجابة.'));
     wrap.appendChild(card);
 
     const foot = el('p', 'live-login__foot', 'اللعب فردي — الأدوار والمقاعد ثابتة من الخادم ولا يمكن تبديلها.');
@@ -1557,7 +1557,7 @@
     boardTimer.id = 'liveBoardTimer';
     boardTimer.hidden = true;
     boardTimer.appendChild(makeIcon('clock'));
-    const timerLabel = el('span', 'live-turn-timer__label', '00:30');
+    const timerLabel = el('span', 'live-turn-timer__label', '00:20');
     timerLabel.id = 'liveBoardTimerText';
     timerLabel.dir = 'ltr';
     boardTimer.appendChild(timerLabel);
@@ -1754,7 +1754,7 @@
     const timerBody = el('span', 'live-timer__body');
     const timerLabel = el('span', 'live-timer__label', 'الوقت المتبقي');
     timerLabel.id = 'liveTimerLabel';
-    const timerValue = el('strong', 'live-timer__value', '00:30');
+    const timerValue = el('strong', 'live-timer__value', '00:20');
     timerValue.id = 'liveTimer';
     timerValue.dir = 'ltr';
     timerBody.appendChild(timerLabel);
