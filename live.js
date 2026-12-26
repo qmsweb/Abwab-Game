@@ -35,7 +35,6 @@
     NOT_OPEN: 'السؤال غير مفتوح.',
     TOO_EARLY: 'انتظر انتهاء العدّاد أولًا.',
     NOT_REVEALED: 'لم تُكشف الإجابة بعد.',
-    OWNER_CANNOT_VOTE: 'لا يمكنك التصويت على سؤالك.',
     ALREADY_SCORED: 'تم احتساب هذه الجولة بالفعل.',
     NOT_PLAYING: 'اللعبة ليست قيد التشغيل الآن.',
     SLOT_NOT_FOUND: 'الخانة غير موجودة.',
@@ -56,7 +55,6 @@
   let room = null;
   let players = [];
   let board = [];
-  let votes = [];
   let me = null;
 
   let activeChannel = null;
@@ -345,11 +343,6 @@
     return p ? p.name : ('لاعب ' + seat);
   }
 
-  function slotHolderSeat(slot) {
-    if (!slot) return 0;
-    return Number(slot.holder_seat) || Number(slot.seat) || 0;
-  }
-
   function doorMeta(id) {
     const found = doorsList().find(function (door) { return door.id === id; });
     return found || { id: id, name: id || 'باب', desc: '', icon: 'general', levels: [100, 200, 300, 400] };
@@ -400,7 +393,6 @@
     room = null;
     players = [];
     board = [];
-    votes = [];
     me = null;
     loginNotice = message || 'انتهت الغرفة أو لم تعد عضوًا فيها.';
     if (inLive) renderApp();
@@ -412,22 +404,18 @@
     const results = await Promise.all([
       client.from('abwab_rooms').select('*').eq('id', roomId).maybeSingle(),
       client.from('abwab_players').select('*').eq('room_id', roomId).order('seat', { ascending: true }),
-      client.from('abwab_board').select('*').eq('room_id', roomId).order('created_at', { ascending: true }),
-      client.from('abwab_votes').select('*').eq('room_id', roomId).order('created_at', { ascending: true })
+      client.from('abwab_board').select('*').eq('room_id', roomId).order('created_at', { ascending: true })
     ]);
     const roomRes = results[0];
     const playersRes = results[1];
     const boardRes = results[2];
-    const votesRes = results[3];
     if (roomRes.error) throw roomRes.error;
     if (playersRes.error) throw playersRes.error;
     if (boardRes.error) throw boardRes.error;
-    if (votesRes.error) throw votesRes.error;
     return {
       room: roomRes.data || null,
       players: playersRes.data || [],
-      board: boardRes.data || [],
-      votes: votesRes.data || []
+      board: boardRes.data || []
     };
   }
 
@@ -437,7 +425,7 @@
     reloadTimer = window.setTimeout(function () {
       reloadTimer = null;
       reloadRoom(true);
-    }, 160);
+    }, 400);
   }
 
   function unsubscribeRoom() {
@@ -462,7 +450,6 @@
     ch.on('postgres_changes', { event: '*', schema: 'public', table: 'abwab_rooms', filter: 'id=eq.' + roomId }, onChange)
       .on('postgres_changes', { event: '*', schema: 'public', table: 'abwab_players', filter: roomFilter }, onChange)
       .on('postgres_changes', { event: '*', schema: 'public', table: 'abwab_board', filter: roomFilter }, onChange)
-      .on('postgres_changes', { event: '*', schema: 'public', table: 'abwab_votes', filter: roomFilter }, onChange)
       .subscribe(function (status) {
         if (status !== 'CHANNEL_ERROR' && status !== 'TIMED_OUT') return;
         if (!session || session.roomId !== roomId || !inLive) return;
@@ -580,7 +567,6 @@
     room = data.room;
     players = data.players.slice().sort(function (a, b) { return a.seat - b.seat; });
     board = data.board;
-    votes = data.votes;
     me = nextMe;
     loginNotice = '';
 
@@ -658,7 +644,6 @@
     room = null;
     players = [];
     board = [];
-    votes = [];
     me = null;
     loginNotice = '';
   }
@@ -680,7 +665,6 @@
     me = playerRow;
     players = [playerRow];
     board = [];
-    votes = [];
     subscribeRoom(roomRow.id);
     renderApp();
   }
@@ -858,7 +842,7 @@
     const slot = board.find(function (s) { return s.id === slotId; });
     if (!slot || !room || !me) return;
     if (room.status !== 'playing' || slot.state !== 'idle') return;
-    if (slotHolderSeat(slot) !== me.seat || room.current_seat !== slot.seat) return;
+    if (slot.seat !== me.seat || room.current_seat !== slot.seat) return;
 
     rpcBusy = true;
     try {
@@ -887,7 +871,7 @@
   async function revealActiveSlot() {
     if (rpcBusy || !client || !activeSlotId) return;
     const slot = board.find(function (s) { return s.id === activeSlotId; });
-    if (!slot || slot.state !== 'open' || !me || slotHolderSeat(slot) !== me.seat) return;
+    if (!slot || slot.state !== 'open' || !me || slot.seat !== me.seat) return;
 
     rpcBusy = true;
     renderApp();
@@ -907,7 +891,7 @@
   async function skipActiveSlot() {
     if (rpcBusy || !client || !activeSlotId) return;
     const slot = board.find(function (s) { return s.id === activeSlotId; });
-    if (!slot || slot.state !== 'open' || !me || slotHolderSeat(slot) !== me.seat) return;
+    if (!slot || slot.state !== 'open' || !me || slot.seat !== me.seat) return;
 
     rpcBusy = true;
     renderApp();
@@ -924,22 +908,20 @@
     }
   }
 
-  async function castVoteActive(verdict) {
+  async function judgeActiveSlot(correct) {
     if (rpcBusy || !client || !activeSlotId) return;
     const slot = board.find(function (s) { return s.id === activeSlotId; });
-    if (!slot || slot.state !== 'revealed' || !me || slotHolderSeat(slot) === me.seat) return;
+    if (!slot || slot.state !== 'revealed' || !me || slot.seat !== me.seat) return;
 
     rpcBusy = true;
     renderApp();
     try {
-      const result = await client.rpc('abwab_cast_vote', {
+      const result = await client.rpc('abwab_judge', {
         p_slot: slot.id,
-        p_verdict: verdict
+        p_correct: correct
       });
       if (result.error) throw result.error;
-      if (result.data && result.data.passed) {
-        votes = votes.filter(function (vote) { return vote.slot_id !== slot.id; });
-      } else if (result.data && result.data.decided) {
+      if (result.data && result.data.decided) {
         pendingResultSlotId = slot.id;
       }
       await reloadRoom();
@@ -1096,9 +1078,9 @@
     }
 
     const ended = remainingMs <= 0;
-    const holderSeat = slotHolderSeat(slot);
-    const ownerName = playerNameBySeat(holderSeat);
-    const isOwner = !!(me && me.seat === holderSeat);
+    const ownerSeat = Number(slot.seat) || 0;
+    const ownerName = playerNameBySeat(ownerSeat);
+    const isOwner = !!(me && me.seat === ownerSeat);
     const waitingText = $('#liveWaitingText');
     const revealBtn = $('#liveRevealBtn');
     const skipBtn = $('#liveSkipBtn');
@@ -1403,7 +1385,7 @@
     joinRow.appendChild(joinBtn);
     card.appendChild(joinRow);
 
-    card.appendChild(el('p', 'live-note', 'اختر 8 أبواب للوحة، وعدّاد 20 ثانية لكل سؤال، وتصويت بقية اللاعبين على الإجابة.'));
+    card.appendChild(el('p', 'live-note', 'اختر 8 أبواب للوحة، وعدّاد 20 ثانية لكل سؤال، وصاحب السؤال يحتسب إجابته بعد الكشف.'));
     wrap.appendChild(card);
 
     const foot = el('p', 'live-login__foot', 'اللعب فردي — الأدوار والمقاعد ثابتة من الخادم ولا يمكن تبديلها.');
@@ -1690,7 +1672,7 @@
           if (actionable) btn.classList.add('is-actionable');
           btn.disabled = !actionable;
 
-          const ownerName = playerNameBySeat(slotHolderSeat(slot));
+          const ownerName = playerNameBySeat(slot.seat);
           btn.appendChild(el('span', 'lslot__pts', formatNumber(slot.points)));
           btn.appendChild(el('span', 'lslot__owner', ownerName));
           const stateText = slotStateLabel(slot);
@@ -1754,14 +1736,16 @@
         hideOverlay(true);
         return;
       }
-      const key = 'slot:' + slot.id;
+      const key = 'slot:' + slot.id + ':' + slot.state + ':' + slot.seat + ':' + (slot.deadline || '');
       const q = getQuestionSafe(slot.question_id);
       if (overlayViewKey !== key) {
         overlayViewKey = key;
         buildQuestionOverlay(slot, q);
+        syncQuestionOverlay(slot, q);
+      } else {
+        syncQuestionButtons(liveModal);
       }
       liveOverlay.hidden = false;
-      syncQuestionOverlay(slot, q);
       updateTick();
       return;
     }
@@ -1769,17 +1753,10 @@
     hideOverlay(false);
   }
 
-  function passBadgeText(slot) {
-    const passes = Number(slot.passes) || 0;
-    if (passes <= 0) return '';
-    const holderName = playerNameBySeat(slotHolderSeat(slot));
-    return 'انتقل السؤال إلى ' + holderName + ' · المحاولة ' + (passes + 1);
-  }
-
   function buildQuestionOverlay(slot, q) {
     const meta = doorMeta(slot.door_id);
-    const holderSeat = slotHolderSeat(slot);
-    const ownerName = playerNameBySeat(holderSeat);
+    const ownerSeat = Number(slot.seat) || 0;
+    const ownerName = playerNameBySeat(ownerSeat);
     const modal = liveModal;
     modal.className = 'live-modal live-modal--question';
 
@@ -1789,7 +1766,7 @@
     metaRow.appendChild(el('span', 'q-points', formatNumber(slot.points) + ' نقطة'));
     const ownerChip = el('span', 'q-owner', 'سؤال ' + ownerName);
     ownerChip.id = 'liveOwnerChip';
-    ownerChip.dataset.owner = String(holderSeat);
+    ownerChip.dataset.owner = String(ownerSeat);
     metaRow.appendChild(ownerChip);
     head.appendChild(metaRow);
 
@@ -1807,10 +1784,6 @@
     head.appendChild(timerBox);
 
     const body = el('div', 'live-modal__body');
-    const passBadge = el('p', 'live-pass-badge', passBadgeText(slot));
-    passBadge.id = 'livePassBadge';
-    passBadge.hidden = !passBadge.textContent;
-    body.appendChild(passBadge);
     const qText = el('h2', 'q-text', q.question || '—');
     qText.id = 'liveModalTitle';
     body.appendChild(qText);
@@ -1841,66 +1814,17 @@
     modal.replaceChildren(head, body, foot);
   }
 
-  function buildVotesList(slot) {
-    const slotVotes = votes.filter(function (vote) { return vote.slot_id === slot.id; });
-    const wrap = el('div', 'live-votes-list');
-    wrap.setAttribute('aria-label', 'الأصوات');
-    wrap.appendChild(el('span', 'live-votes-list__title', 'الأصوات'));
-
-    if (!slotVotes.length) {
-      wrap.appendChild(el('p', 'live-votes-list__empty', 'لم يصوّت أحد بعد'));
-      return wrap;
-    }
-
-    const holderSeat = slotHolderSeat(slot);
-    const voterPlayers = players.slice()
-      .sort(function (a, b) { return a.seat - b.seat; })
-      .filter(function (player) { return player.seat !== holderSeat; });
-
-    voterPlayers.forEach(function (player) {
-      const vote = slotVotes.find(function (item) { return item.voter_seat === player.seat; });
-      const row = el('div', 'live-vote-row');
-      row.dataset.seat = String(player.seat);
-
-      const name = player.name || ('لاعب ' + player.seat);
-      row.appendChild(el('span', 'live-vote-row__avatar', String(name || '؟').trim().charAt(0) || '؟'));
-      row.appendChild(el('span', 'live-vote-row__name', name));
-
-      const chip = el('span', 'live-vote-chip');
-      if (!vote) {
-        chip.classList.add('is-pending');
-        chip.textContent = 'لم يصوّت';
-      } else if (vote.verdict) {
-        chip.classList.add('is-correct');
-        chip.textContent = 'صحيحة ✓';
-      } else {
-        chip.classList.add('is-wrong');
-        chip.textContent = 'خاطئة ✗';
-      }
-      row.appendChild(chip);
-      wrap.appendChild(row);
-    });
-
-    return wrap;
-  }
-
   function syncQuestionOverlay(slot, q) {
     const modal = liveModal;
     if (!modal) return;
 
-    const holderSeat = slotHolderSeat(slot);
-    const ownerName = playerNameBySeat(holderSeat);
+    const ownerSeat = Number(slot.seat) || 0;
+    const ownerName = playerNameBySeat(ownerSeat);
 
     const ownerChip = $('#liveOwnerChip', modal);
     if (ownerChip) {
       ownerChip.textContent = 'سؤال ' + ownerName;
-      ownerChip.dataset.owner = String(holderSeat);
-    }
-    const passBadge = $('#livePassBadge', modal);
-    if (passBadge) {
-      const passText = passBadgeText(slot);
-      passBadge.textContent = passText;
-      passBadge.hidden = !passText;
+      ownerChip.dataset.owner = String(ownerSeat);
     }
 
     const answer = $('#liveAnswer', modal);
@@ -1919,9 +1843,15 @@
 
     const foot = $('#liveQFoot', modal);
     if (!foot) return;
-    foot.replaceChildren();
 
-    const isOwner = !!(me && me.seat === holderSeat);
+    const isOwner = !!(me && me.seat === ownerSeat);
+    const footKey = [slot.id, slot.state, ownerSeat, isOwner ? 1 : 0].join('|');
+    if (foot.dataset.key === footKey) {
+      syncQuestionButtons(modal);
+      return;
+    }
+    foot.dataset.key = footKey;
+    foot.replaceChildren();
 
     if (slot.state === 'open') {
       const row = el('div', 'live-qfoot__row');
@@ -1952,62 +1882,45 @@
     }
 
     if (slot.state === 'revealed') {
-      const slotVotes = votes.filter(function (vote) { return vote.slot_id === slot.id; });
-      const needed = Math.max(0, players.length - 1);
-      const voted = slotVotes.length;
-
       if (isOwner) {
-        const box = el('div', 'live-votes-status');
-        box.appendChild(el('strong', '', 'بانتظار تصويت الآخرين (' + voted + ' / ' + needed + ')'));
-        box.appendChild(el('p', 'live-msg', 'الأغلبية تمنحك النقاط، والتعادل لا يمنح نقاطًا.'));
+        const box = el('div', 'live-judge');
+        box.appendChild(el('p', 'live-msg', 'أجبت على هذا السؤال — حدّد النتيجة بعد كشف الإجابة.'));
+        const actions = el('div', 'live-judge-actions');
+        const yesBtn = el('button', 'btn btn--primary live-judge-btn');
+        yesBtn.type = 'button';
+        yesBtn.id = 'liveJudgeYes';
+        yesBtn.disabled = rpcBusy;
+        yesBtn.textContent = 'أجبت صحيحًا ✓';
+        const noBtn = el('button', 'btn btn--ghost live-judge-btn');
+        noBtn.type = 'button';
+        noBtn.id = 'liveJudgeNo';
+        noBtn.disabled = rpcBusy;
+        noBtn.textContent = 'أخطأت ✗';
+        actions.appendChild(yesBtn);
+        actions.appendChild(noBtn);
+        box.appendChild(actions);
         foot.appendChild(box);
-        foot.appendChild(buildVotesList(slot));
         return;
       }
-
-      const myVote = slotVotes.find(function (vote) {
-        return (user && vote.voter_user === user.id) || (me && vote.voter_seat === me.seat);
-      });
-
-      if (myVote) {
-        const result = el('div', 'live-vote-result ' + (myVote.verdict ? 'is-yes' : 'is-no'));
-        result.appendChild(el('strong', '', 'تصويتك: ' + (myVote.verdict ? 'صحيحة ✓' : 'خاطئة ✗')));
-        const remain = Math.max(0, needed - voted);
-        result.appendChild(el('p', 'live-msg', remain > 0 ? 'بانتظار بقية اللاعبين…' : 'جارٍ احتساب النتيجة…'));
-        foot.appendChild(result);
-        foot.appendChild(buildVotesList(slot));
-        return;
-      }
-
-      const hint = el('p', 'live-votes-hint', 'هل إجابة ' + ownerName + ' صحيحة؟');
-      foot.appendChild(hint);
-      const actions = el('div', 'live-vote-actions');
-      const yesBtn = el('button', 'btn live-vote-btn live-vote-btn--yes');
-      yesBtn.type = 'button';
-      yesBtn.dataset.vote = 'yes';
-      yesBtn.disabled = rpcBusy;
-      yesBtn.textContent = 'صحيحة ✓';
-      const noBtn = el('button', 'btn live-vote-btn live-vote-btn--no');
-      noBtn.type = 'button';
-      noBtn.dataset.vote = 'no';
-      noBtn.disabled = rpcBusy;
-      noBtn.textContent = 'خاطئة ✗';
-      actions.appendChild(yesBtn);
-      actions.appendChild(noBtn);
-      foot.appendChild(actions);
-      foot.appendChild(buildVotesList(slot));
+      const row = el('div', 'live-qfoot__row');
+      row.appendChild(el('p', 'live-msg', 'بانتظار قرار ' + ownerName + '…'));
+      foot.appendChild(row);
     }
+  }
+
+  function syncQuestionButtons(modal) {
+    ['#liveSkipBtn', '#liveRevealBtn', '#liveJudgeYes', '#liveJudgeNo'].forEach(function (selector) {
+      const btn = $(selector, modal);
+      if (btn) btn.disabled = rpcBusy;
+    });
   }
 
   function buildResultOverlay(slot) {
     const q = getQuestionSafe(slot.question_id);
     const meta = doorMeta(slot.door_id);
-    const holderSeat = slotHolderSeat(slot);
-    const ownerName = playerNameBySeat(holderSeat);
+    const ownerSeat = Number(slot.seat) || 0;
+    const ownerName = playerNameBySeat(ownerSeat);
     const awarded = slot.awarded === true;
-    const slotVotes = votes.filter(function (vote) { return vote.slot_id === slot.id; });
-    const yes = slotVotes.filter(function (vote) { return vote.verdict === true; }).length;
-    const no = slotVotes.length - yes;
 
     const modal = liveModal;
     modal.className = 'live-modal live-modal--result';
@@ -2017,7 +1930,7 @@
     metaRow.appendChild(el('span', 'q-door', meta.name || slot.door_id));
     metaRow.appendChild(el('span', 'q-points', formatNumber(slot.points) + ' نقطة'));
     const ownerChip = el('span', 'q-owner', 'سؤال ' + ownerName);
-    ownerChip.dataset.owner = String(holderSeat);
+    ownerChip.dataset.owner = String(ownerSeat);
     metaRow.appendChild(ownerChip);
     head.appendChild(metaRow);
 
@@ -2025,11 +1938,6 @@
     const title = el('h2', 'live-modal__title', 'نتيجة الجولة');
     title.id = 'liveModalTitle';
     body.appendChild(title);
-    const passText = passBadgeText(slot);
-    if (passText) {
-      const passBadge = el('p', 'live-pass-badge', passText);
-      body.appendChild(passBadge);
-    }
 
     const resultCard = el('div', 'live-result__card ' + (awarded ? 'is-awarded' : 'is-missed'));
     const iconWrap = el('span', 'live-result__icon');
@@ -2040,12 +1948,8 @@
       'live-result__headline',
       awarded
         ? ('أُضيفت ' + formatNumber(slot.points) + ' نقطة إلى ' + ownerName)
-        : ('لم تُمنح النقاط لـ ' + ownerName)
+        : 'لم تُمنح النقاط'
     ));
-    if (slotVotes.length) {
-      resultCard.appendChild(el('p', 'live-result__votes', 'الأصوات: ' + yes + ' صحيحة · ' + no + ' خاطئة'));
-    }
-    resultCard.appendChild(buildVotesList(slot));
     body.appendChild(resultCard);
 
     const qa = el('div', 'live-result__qa');
@@ -2204,8 +2108,12 @@
       revealActiveSlot();
       return;
     }
-    if (target.dataset.vote) {
-      castVoteActive(target.dataset.vote === 'yes');
+    if (target.id === 'liveJudgeYes') {
+      judgeActiveSlot(true);
+      return;
+    }
+    if (target.id === 'liveJudgeNo') {
+      judgeActiveSlot(false);
       return;
     }
     if (target.id === 'liveContinueBtn') {

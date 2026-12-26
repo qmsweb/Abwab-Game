@@ -243,17 +243,15 @@ begin
     raise exception 'BAD_BOARD';
   end if;
 
-  delete from public.abwab_votes where room_id = p_room;
   delete from public.abwab_board where room_id = p_room;
 
   for v_item in select * from jsonb_array_elements(p_board) loop
-    insert into public.abwab_board (room_id, door_id, level, points, seat, holder_seat, question_id)
+    insert into public.abwab_board (room_id, door_id, level, points, seat, question_id)
     values (
       p_room,
       v_item->>'door_id',
       (v_item->>'level')::int,
       (v_item->>'points')::int,
-      (v_item->>'seat')::int,
       (v_item->>'seat')::int,
       v_item->>'question_id'
     );
@@ -336,7 +334,7 @@ begin
   select * into v_me from public.abwab_players
   where room_id = v_slot.room_id and user_id = v_uid;
   if not found then raise exception 'NOT_MEMBER'; end if;
-  if v_me.seat <> coalesce(v_slot.holder_seat, v_slot.seat) then raise exception 'NOT_YOUR_SLOT'; end if;
+  if v_me.seat <> v_slot.seat then raise exception 'NOT_YOUR_SLOT'; end if;
   if v_slot.state <> 'open' then raise exception 'NOT_OPEN'; end if;
   if now() < v_slot.deadline then raise exception 'TOO_EARLY'; end if;
 
@@ -370,7 +368,7 @@ begin
   select * into v_me from public.abwab_players
   where room_id = v_slot.room_id and user_id = v_uid;
   if not found then raise exception 'NOT_MEMBER'; end if;
-  if v_me.seat <> coalesce(v_slot.holder_seat, v_slot.seat) then raise exception 'NOT_YOUR_SLOT'; end if;
+  if v_me.seat <> v_slot.seat then raise exception 'NOT_YOUR_SLOT'; end if;
   if v_slot.state <> 'open' then raise exception 'NOT_OPEN'; end if;
 
   update public.abwab_board
@@ -382,13 +380,15 @@ begin
 end;
 $$;
 
+drop function if exists public.abwab_cast_vote(uuid, boolean);
+
 -- ============================================================
--- RPC: تصويت بقية اللاعبين (صحيح/خطأ) — الأغلبية تحسم النقطة
+-- RPC: حكم صاحب السؤال (صحيح/خطأ) بعد كشف الإجابة
 -- ============================================================
 
-create or replace function public.abwab_cast_vote(
+create or replace function public.abwab_judge(
   p_slot uuid,
-  p_verdict boolean
+  p_correct boolean
 )
 returns jsonb
 language plpgsql
@@ -401,13 +401,7 @@ declare
   v_room public.abwab_rooms;
   v_me public.abwab_players;
   v_players int;
-  v_needed int;
-  v_voted int;
-  v_yes int;
-  v_holder int;
-  v_passes int;
-  v_next_holder int;
-  v_awarded boolean := false;
+  v_awarded boolean := coalesce(p_correct, false);
   v_next int := null;
   v_i int;
   v_s int;
@@ -420,63 +414,22 @@ begin
   select * into v_me from public.abwab_players
   where room_id = v_slot.room_id and user_id = v_uid;
   if not found then raise exception 'NOT_MEMBER'; end if;
-  v_holder := coalesce(v_slot.holder_seat, v_slot.seat);
-  if v_me.seat = v_holder then raise exception 'OWNER_CANNOT_VOTE'; end if;
-  if v_slot.state <> 'revealed' then
-    if v_slot.state = 'scored' then raise exception 'ALREADY_SCORED'; end if;
-    raise exception 'NOT_REVEALED';
-  end if;
+  if v_me.seat <> v_slot.seat then raise exception 'NOT_YOUR_SLOT'; end if;
+  if v_slot.state <> 'revealed' then raise exception 'NOT_REVEALED'; end if;
 
-  insert into public.abwab_votes (room_id, slot_id, voter_user, voter_seat, verdict)
-  values (v_slot.room_id, p_slot, v_uid, v_me.seat, coalesce(p_verdict, false))
-  on conflict (slot_id, voter_user) do update set verdict = excluded.verdict;
-
-  select count(*) into v_players from public.abwab_players where room_id = v_slot.room_id;
-  select count(*) into v_voted from public.abwab_votes where slot_id = p_slot;
-  v_needed := v_players - 1;
-
-  if v_voted < v_needed then
-    return jsonb_build_object(
-      'decided', false, 'voted', v_voted, 'needed', v_needed
-    );
-  end if;
-
-  select count(*) filter (where verdict) into v_yes from public.abwab_votes where slot_id = p_slot;
-
-  if v_yes * 2 > v_needed then
-    v_awarded := true;
+  if v_awarded then
     update public.abwab_players
     set score = score + v_slot.points
-    where room_id = v_slot.room_id and seat = v_holder;
-  else
-    v_passes := coalesce(v_slot.passes, 0);
-    if v_passes < v_players - 1 then
-      delete from public.abwab_votes where slot_id = p_slot;
-      v_next_holder := ((v_holder - 1 + 1) % v_players) + 1;
-      update public.abwab_board
-      set holder_seat = v_next_holder,
-          passes = v_passes + 1,
-          state = 'open',
-          opened_at = now(),
-          deadline = now() + interval '20 seconds',
-          revealed_at = null,
-          awarded = null
-      where id = p_slot;
-      return jsonb_build_object(
-        'decided', true,
-        'awarded', false,
-        'passed', true,
-        'holder_seat', v_next_holder,
-        'room', to_jsonb(v_room)
-      );
-    end if;
+    where room_id = v_slot.room_id and seat = v_slot.seat;
   end if;
 
   update public.abwab_board
   set state = 'scored', awarded = v_awarded
   where id = p_slot;
 
-  -- الدور التالي: أول مقعد بعد مقعد صاحب الخانة الأصلي لديه خانة غير ملعوبة
+  select count(*) into v_players from public.abwab_players where room_id = v_slot.room_id;
+
+  -- الدور التالي: أول مقعد بعد مقعد صاحب الخانة لديه خانة غير ملعوبة
   for v_i in 1..v_players loop
     v_s := ((v_slot.seat - 1 + v_i) % v_players) + 1;
     if exists (
@@ -503,12 +456,6 @@ begin
   return jsonb_build_object(
     'decided', true,
     'awarded', v_awarded,
-    'passed', false,
-    'yes', v_yes,
-    'no', v_needed - v_yes,
-    'voted', v_voted,
-    'needed', v_needed,
-    'holder_seat', v_holder,
     'room', to_jsonb(v_room)
   );
 end;
@@ -566,7 +513,7 @@ revoke all on function public.abwab_start_game(uuid, jsonb) from public, anon;
 revoke all on function public.abwab_open_slot(uuid) from public, anon;
 revoke all on function public.abwab_reveal_slot(uuid) from public, anon;
 revoke all on function public.abwab_skip_timer(uuid) from public, anon;
-revoke all on function public.abwab_cast_vote(uuid, boolean) from public, anon;
+revoke all on function public.abwab_judge(uuid, boolean) from public, anon;
 revoke all on function public.abwab_close_room(uuid) from public, anon;
 
 grant execute on function public.abwab_is_member(uuid) to authenticated;
@@ -576,7 +523,7 @@ grant execute on function public.abwab_start_game(uuid, jsonb) to authenticated;
 grant execute on function public.abwab_open_slot(uuid) to authenticated;
 grant execute on function public.abwab_reveal_slot(uuid) to authenticated;
 grant execute on function public.abwab_skip_timer(uuid) to authenticated;
-grant execute on function public.abwab_cast_vote(uuid, boolean) to authenticated;
+grant execute on function public.abwab_judge(uuid, boolean) to authenticated;
 grant execute on function public.abwab_close_room(uuid) to authenticated;
 
 -- ============================================================
