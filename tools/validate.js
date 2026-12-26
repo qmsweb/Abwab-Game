@@ -13,7 +13,16 @@ const vm = require('vm');
 const root = path.resolve(__dirname, '..');
 const dataDir = path.join(root, 'data');
 const ALLOWED_TYPES = ['text', 'image', 'images', 'audio', 'sound', 'mp3'];
-const DIFFICULTY_ALIASES = { easy: 1, medium: 2, hard: 3, 'سهل': 1, 'متوسط': 2, 'صعب': 3 };
+const DIFFICULTY_ALIASES = {
+  easy: 1,
+  medium: 2,
+  hard: 3,
+  'very hard': 4,
+  'سهل': 1,
+  'متوسط': 2,
+  'صعب': 3,
+  'صعب جدًا': 4
+};
 
 function normalizeText(value) {
   return String(value == null ? '' : value)
@@ -130,10 +139,10 @@ function main() {
       seenDoors.add(doorId);
     }
 
-    const levels = (Array.isArray(door.levels) ? door.levels : [100, 200, 300])
+    const levels = (Array.isArray(door.levels) ? door.levels : [100, 200, 300, 400])
       .map(Number)
       .filter(function (value) { return value > 0; });
-    const doorLevels = Array.from(new Set(levels.length ? levels : [100, 200, 300]));
+    const doorLevels = Array.from(new Set(levels.length ? levels : [100, 200, 300, 400]));
     const counts = {};
     doorLevels.forEach(function (points) { counts[points] = 0; });
 

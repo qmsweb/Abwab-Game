@@ -1,291 +1,1417 @@
 /* ============================================================
    باب: مسلسلات
    ------------------------------------------------------------
-   مسلسلات كويتية فقط (دراما كويتية من السبعينيات حتى الحديثة).
-   difficulty: 1 → المستوى 100 نقطة (سهل)
-   difficulty: 2 → المستوى 200 نقطة (متوسط)
-   difficulty: 3 → المستوى 300 نقطة (صعب)
-   كل سؤال: id فريد، difficulty، type: 'text'، question، answer.
-   المعلومات محققة من ويكيبيديا العربية وقواعد بيانات الدراما
-   وصحف كويتية، ومصدر كل سؤال مثبت في تعليق فوقه.
+   200 سؤال: 50 لكل مستوى (100/200/300/400).
+   دراما كويتية وخليجية.
    ============================================================ */
 window.JEEM_DOORS = window.JEEM_DOORS || [];
 
 window.JEEM_DOORS.push({
   id: 'series',
   name: 'مسلسلات',
-  desc: 'مسلسلات كويتية',
+  desc: 'مسلسلات كويتية وخليجية',
   icon: 'series',
-  levels: [100, 200, 300],
+  levels: [100, 200, 300, 400],
   bank: [
-    /* ===== المستوى الأول: سهل (100) ===== */
     {
       id: 'series-e1',
       difficulty: 1,
       type: 'text',
-      question: 'في أي سنة عُرض مسلسل «درب الزلق» لأول مرة على تلفزيون الكويت؟',
-      answer: '1977'
-      /* ويكيبيديا: درب الزلق (مسلسل) — بث لأول مرة 8 يناير 1977 */
+      question: "في أي سنة عُرض مسلسل «درب الزلق» لأول مرة؟",
+      answer: "1977"
     },
     {
       id: 'series-e2',
       difficulty: 1,
       type: 'text',
-      question: 'من الفنان الذي أدى شخصية «حسينوه» في مسلسل «درب الزلق»؟',
-      answer: 'عبدالحسين عبدالرضا'
-      /* ويكيبيديا: درب الزلق — حسين بن عاقول (عبد الحسين عبد الرضا) */
+      question: "من الفنان الذي أدى شخصية «حسينوه» في مسلسل «درب الزلق»؟",
+      answer: "عبدالحسين عبدالرضا"
     },
     {
       id: 'series-e3',
       difficulty: 1,
       type: 'text',
-      question: 'من الفنان الذي أدى شخصية «قحطة» في مسلسل «درب الزلق»؟',
-      answer: 'علي المفيدي'
-      /* ويكيبيديا: درب الزلق — قحطة (علي المفيدي) */
+      question: "من الفنان الذي أدى شخصية «قحطة» في مسلسل «درب الزلق»؟",
+      answer: "علي المفيدي"
     },
     {
       id: 'series-e4',
       difficulty: 1,
       type: 'text',
-      question: 'ما اسم الأم العجوز التي تُراقب أبناءها وزوجاتهم في مسلسل «خالتي قماشة»؟',
-      answer: 'قماشة',
-      hint: 'أدت دورها حياة الفهد، ووضعت كاميرات مراقبة في غرف أبنائها.'
-      /* ويكيبيديا/الراي/elcinema: خالتي قماشة 1983 — حياة الفهد «قماشة» */
+      question: "من الفنان الذي أدى شخصية «قماشة» في مسلسل «خالتي قماشة»؟",
+      answer: "سعاد عبدالله"
     },
     {
       id: 'series-e5',
       difficulty: 1,
       type: 'text',
-      question: 'من الفنانة التي أدت شخصية «سبيكة» في مسلسل «رقية وسبيكة»؟',
-      answer: 'حياة الفهد',
-      hint: 'شاركتها البطولة سعاد عبدالله في دور «رقية».'
-      /* ويكيبيديا: رقية وسبيكة 1986 — سبيكة (حياة الفهد) ورقية (سعاد عبدالله) */
+      question: "من الفنان الذي أدى شخصية «سبيكة» في مسلسل «رقية وسبيكة»؟",
+      answer: "حياة الفهد"
     },
     {
       id: 'series-e6',
       difficulty: 1,
       type: 'text',
-      question: 'ما اسم المسلسل الكويتي الذي تدور قصته حول ساعي بريد يدّعي الفقر وهو في الحقيقة ثريّ؟',
-      answer: 'قاصد خير',
-      hint: 'شخصيته «بو ردح»، وأداها عبدالحسين عبدالرضا.'
-      /* ويكيبيديا: قاصد خير (مسلسل) 1993 — بو ردح ساعي البريد */
+      question: "ما اسم المسلسل الكويتي الذي تدور أحداثه حول الشقيقتين في «سوق الحريم»؟",
+      answer: "رقية وسبيكة"
     },
     {
       id: 'series-e7',
       difficulty: 1,
       type: 'text',
-      question: 'في أي سنة عُرض مسلسل «زمان الإسكافي»؟',
-      answer: '1998'
-      /* ويكيبيديا: زمان الإسكافي (مسلسل) — إنتاج 1998 */
+      question: "من الفنان الذي أدى بطولة مسلسل «أميمة في دار الأيتام»؟",
+      answer: "هدى حسين"
     },
     {
       id: 'series-e8',
       difficulty: 1,
       type: 'text',
-      question: 'ما اسم المسلسل الكويتي الذي عُرض عام 2016 مقتبسًا من رواية للكاتب سعود السنعوسي؟',
-      answer: 'ساق البامبو',
-      hint: 'الرواية نفسها فازت بالجائزة العالمية للرواية العربية (البوكر) عام 2013.'
-      /* ويكيبيديا: ساق البامبو (مسلسل) — عرض 6 يونيو 2016 */
+      question: "ما اسم المسلسل الكويتي المقتبس من رواية لسعود السنعوسي؟",
+      answer: "ساق البامبو"
     },
     {
       id: 'series-e9',
       difficulty: 1,
       type: 'text',
-      question: 'من الفنانة التي أدت شخصية «طيبة» في مسلسل «سليمان الطيب»؟',
-      answer: 'سعاد عبدالله',
-      hint: 'بطولة المسلسل: محمد المنصور وحياة الفهد.'
-      /* ويكيبيديا: سليمان الطيب (مسلسل) — طيبة (سعاد عبد الله) */
+      question: "من الفنان الذي أدى شخصية «عيسى الطاروف» في مسلسل «ساق البامبو»؟",
+      answer: "وون هو تشونغ"
     },
     {
       id: 'series-e10',
       difficulty: 1,
       type: 'text',
-      question: 'ما اسم المسلسل الكويتي الذي يفرض فيه الأب «عقاب» العزلة على زوجته وبناته الست؟',
-      answer: 'أم البنات',
-      hint: 'أدت الأم «شريفة» سعاد عبدالله.'
-      /* ويكيبيديا: أم البنات (مسلسل) 2009 — عقاب (غانم الصالح) وشريفة (سعاد عبدالله) */
-
+      question: "من الفنان الذي أدى شخصية «بو حمد» في مسلسل «العائلة»؟",
+      answer: "إبراهيم الصلال"
     },
-    /* ===== المستوى الثاني: متوسط (200) ===== */
     {
-      id: 'series-m1',
+      id: 'series-e11',
+      difficulty: 1,
+      type: 'text',
+      question: "من الفنان الذي أدى شخصية «طيبة» في مسلسل «العائلة»؟",
+      answer: "مريم الصالح"
+    },
+    {
+      id: 'series-e12',
+      difficulty: 1,
+      type: 'text',
+      question: "من الفنان الذي أدى شخصية «بشاير» في مسلسل «العائلة»؟",
+      answer: "هدى حسين"
+    },
+    {
+      id: 'series-e13',
+      difficulty: 1,
+      type: 'text',
+      question: "من الفنان الذي أدى شخصية «أحمد بو دلة» في مسلسل «العائلة»؟",
+      answer: "عبدالرحمن العقل"
+    },
+    {
+      id: 'series-e14',
+      difficulty: 1,
+      type: 'text',
+      question: "من الفنان الذي أدى شخصية «شريفة» في مسلسل «العائلة»؟",
+      answer: "مريم الغضبان"
+    },
+    {
+      id: 'series-e15',
+      difficulty: 1,
+      type: 'text',
+      question: "من الفنان الذي أدى شخصية «حمد» في مسلسل «العائلة»؟",
+      answer: "عبد الإمام عبدالله"
+    },
+    {
+      id: 'series-e16',
+      difficulty: 1,
+      type: 'text',
+      question: "من الفنان الذي أدى شخصية «سليمان أبو الريش» في مسلسل «خرج ولم يعد»؟",
+      answer: "غانم الصالح"
+    },
+    {
+      id: 'series-e17',
+      difficulty: 1,
+      type: 'text',
+      question: "من الفنان الذي أدى شخصية «غنيمة» في مسلسل «خرج ولم يعد»؟",
+      answer: "حياة الفهد"
+    },
+    {
+      id: 'series-e18',
+      difficulty: 1,
+      type: 'text',
+      question: "من الفنان الذي أدى شخصية «دلال» في مسلسل «خرج ولم يعد»؟",
+      answer: "سعاد عبدالله"
+    },
+    {
+      id: 'series-e19',
+      difficulty: 1,
+      type: 'text',
+      question: "من الفنان الذي أدى شخصية «أبو محمد» في مسلسل «الخراز»؟",
+      answer: "غانم الصالح"
+    },
+    {
+      id: 'series-e20',
+      difficulty: 1,
+      type: 'text',
+      question: "من الفنان الذي أدى شخصية «فاطمة» في مسلسل «الخراز»؟",
+      answer: "منى شداد"
+    },
+    {
+      id: 'series-e21',
+      difficulty: 1,
+      type: 'text',
+      question: "من الفنان الذي أدى شخصية «محمد» في مسلسل «الخراز»؟",
+      answer: "علي جمعة"
+    },
+    {
+      id: 'series-e22',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «على الدنيا السلام» لأول مرة؟",
+      answer: "1987"
+    },
+    {
+      id: 'series-e23',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «العائلة» لأول مرة؟",
+      answer: "1990"
+    },
+    {
+      id: 'series-e24',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «قاصد خير» لأول مرة؟",
+      answer: "1993"
+    },
+    {
+      id: 'series-e25',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «سوق المقاصيص» لأول مرة؟",
+      answer: "2000"
+    },
+    {
+      id: 'series-e26',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «الحيالة» لأول مرة؟",
+      answer: "2003"
+    },
+    {
+      id: 'series-e27',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «جرح الزمن» لأول مرة؟",
+      answer: "2001"
+    },
+    {
+      id: 'series-e28',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «الخراز» لأول مرة؟",
+      answer: "2007"
+    },
+    {
+      id: 'series-e29',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «الجليب» لأول مرة؟",
+      answer: "2011"
+    },
+    {
+      id: 'series-e30',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «الداية» لأول مرة؟",
+      answer: "2008"
+    },
+    {
+      id: 'series-e31',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «كنة الشام وكناين الشامية» لأول مرة؟",
+      answer: "2012"
+    },
+    {
+      id: 'series-e32',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «أبو الملايين» لأول مرة؟",
+      answer: "2013"
+    },
+    {
+      id: 'series-e33',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «العافور» لأول مرة؟",
+      answer: "2014"
+    },
+    {
+      id: 'series-e34',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «الحب الحلال» لأول مرة؟",
+      answer: "2015"
+    },
+    {
+      id: 'series-e35',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «ساق البامبو» لأول مرة؟",
+      answer: "2016"
+    },
+    {
+      id: 'series-e36',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «الطير والعاصفة» لأول مرة؟",
+      answer: "1997"
+    },
+    {
+      id: 'series-e37',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «يوميات متقاعد» لأول مرة؟",
+      answer: "1995"
+    },
+    {
+      id: 'series-e38',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «مذكرات جحا» لأول مرة؟",
+      answer: "1979"
+    },
+    {
+      id: 'series-e39',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «إلى أبي وأمي مع التحية» لأول مرة؟",
+      answer: "1980"
+    },
+    {
+      id: 'series-e40',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «مذكرات بو عليوي» لأول مرة؟",
+      answer: "1964"
+    },
+    {
+      id: 'series-e41',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «الشريب بزة» لأول مرة؟",
+      answer: "2002"
+    },
+    {
+      id: 'series-e42',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «خالتي قماشة» لأول مرة؟",
+      answer: "1983"
+    },
+    {
+      id: 'series-e43',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «رقية وسبيكة» لأول مرة؟",
+      answer: "1986"
+    },
+    {
+      id: 'series-e44',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «الأقدار» لأول مرة؟",
+      answer: "1978"
+    },
+    {
+      id: 'series-e45',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «خرج ولم يعد» لأول مرة؟",
+      answer: "1982"
+    },
+    {
+      id: 'series-e46',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «زمان الإسكافي» لأول مرة؟",
+      answer: "1998"
+    },
+    {
+      id: 'series-e47',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «أم البنات» لأول مرة؟",
+      answer: "2009"
+    },
+    {
+      id: 'series-e48',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي سنة عُرض مسلسل «زوارة الخميس» لأول مرة؟",
+      answer: "2010"
+    },
+    {
+      id: 'series-e49',
+      difficulty: 1,
+      type: 'text',
+      question: "في أي دولة أُنتج مسلسل «طاش ما طاش»؟",
+      answer: "السعودية"
+    },
+    {
+      id: 'series-e50',
+      difficulty: 1,
+      type: 'text',
+      question: "من الفنانان اللذان بطلا مسلسل «طاش ما طاش»؟",
+      answer: "عبدالله السدحان وناصر القصبي"
+    },
+    {
+      id: 'series-e51',
       difficulty: 2,
       type: 'text',
-      question: 'من مخرج مسلسل «درب الزلق»؟',
-      answer: 'حمدي فريد',
-      hint: 'أخرج أيضًا «خالتي قماشة» و«خرج ولم يعد» و«على الدنيا السلام».'
-      /* ويكيبيديا/الراي: إخراج حمدي فريد */
+      question: "من مخرج مسلسل «درب الزلق»؟",
+      answer: "حمدي فريد"
     },
     {
-      id: 'series-m2',
+      id: 'series-e52',
       difficulty: 2,
       type: 'text',
-      question: 'من مؤلف مسلسل «خالتي قماشة»؟',
-      answer: 'طارق عثمان',
-      hint: 'كتب كذلك «خرج ولم يعد» و«على الدنيا السلام» و«العائلة».'
-      /* ويكيبيديا: خالتي قماشة — تأليف طارق عثمان */
+      question: "من مخرج مسلسل «خالتي قماشة»؟",
+      answer: "حمدي فريد"
     },
     {
-      id: 'series-m3',
+      id: 'series-e53',
       difficulty: 2,
       type: 'text',
-      question: 'ما اسم زوجة «سليمان أبو الريش» الأولى وصاحبة الشركة التي يديرها في مسلسل «خرج ولم يعد»؟',
-      answer: 'غنيمة',
-      hint: 'أدت دورها حياة الفهد، وكانت سعاد عبدالله في دور «دلال».'
-      /* ويكيبيديا: خرج ولم يعد 1982 — غنيمة (حياة الفهد) ودلال (سعاد عبدالله) */
+      question: "من مخرج مسلسل «العائلة»؟",
+      answer: "يوسف حمودة"
     },
     {
-      id: 'series-m4',
+      id: 'series-e54',
       difficulty: 2,
       type: 'text',
-      question: 'ما اسم المسلسل الكويتي الذي يعمل فيه «نوح» مهندسًا و«سعاد» سكرتيرة في الشركة نفسها؟',
-      answer: 'درس خصوصي',
-      hint: 'من بطولة عبدالحسين عبدالرضا وسعاد عبدالله ومريم الصالح.'
-      /* ويكيبيديا: درس خصوصي (مسلسل) 1981 — نوح المهندس وسعاد السكرتيرة */
+      question: "من مخرج مسلسل «الطير والعاصفة»؟",
+      answer: "يوسف حمودة"
     },
     {
-      id: 'series-m5',
+      id: 'series-e55',
       difficulty: 2,
       type: 'text',
-      question: 'في أي سوق تعمل الشقيقتان «رقية» و«سبيكة» في مسلسل «رقية وسبيكة»؟',
-      answer: 'سوق الحريم',
-      hint: 'سوق نسائي شعبي قديم في الكويت.'
-      /* ويكيبيديا: رقية وسبيكة — تعملان في سوق الحريم */
+      question: "من مخرج مسلسل «رقية وسبيكة»؟",
+      answer: "فيصل الضاحي"
     },
     {
-      id: 'series-m6',
+      id: 'series-e56',
       difficulty: 2,
       type: 'text',
-      question: 'من الكاتبة التي ألّفت مسلسلات «أم البنات» و«زوارة الخميس» و«كنة الشام وكناين الشامية»؟',
-      answer: 'هبة مشاري حمادة'
-      /* ويكيبيديا: المقالات الثلاثة — تأليف هبة مشاري حمادة */
+      question: "من مخرج مسلسل «الأقدار»؟",
+      answer: "فيصل الضاحي"
     },
     {
-      id: 'series-m7',
+      id: 'series-e57',
       difficulty: 2,
       type: 'text',
-      question: 'ما اسم الوالي الذي يشبه «معروف الإسكافي» في مسلسل «زمان الإسكافي»؟',
-      answer: 'أبو شجاع',
-      hint: 'يستغل الوزير الشبه بينهما ليحكم المدينة باسم الوالي.'
-      /* ويكيبيديا: زمان الإسكافي — معروف الإسكافي / الوالي أبو شجاع */
+      question: "من مخرج مسلسل «زوارة الخميس»؟",
+      answer: "محمد القفاص"
     },
     {
-      id: 'series-m8',
+      id: 'series-e58',
       difficulty: 2,
       type: 'text',
-      question: 'ما اسم الأم في مسلسل «زوارة الخميس»؟',
-      answer: 'موزة',
-      hint: 'أدت دورها سعاد عبدالله، والجد «ثنيان» أداه محمد المنصور.'
-      /* ويكيبيديا: زوارة الخميس 2010 — موزة الأم (سعاد عبدالله) */
+      question: "من مخرج مسلسل «ساق البامبو»؟",
+      answer: "محمد القفاص"
     },
     {
-      id: 'series-m9',
+      id: 'series-e59',
       difficulty: 2,
       type: 'text',
-      question: 'ما اسم الشخصية التي يؤديها عبدالحسين عبدالرضا في مسلسل «سوق المقاصيص»؟',
-      answer: 'أبو حابس'
-      /* ويكيبيديا: سوق المقاصيص 2000 — عبدالحسين عبدالرضا (أبو حابس) */
+      question: "من مخرج مسلسل «أم البنات»؟",
+      answer: "عارف الطويل"
     },
     {
-      id: 'series-m10',
+      id: 'series-e60',
       difficulty: 2,
       type: 'text',
-      question: 'من صاحب فكرة مسلسل «قاصد خير»؟',
-      answer: 'سمير القلاف',
-      hint: 'كتب عبدالحسين عبدالرضا السيناريو والحوار عن فكرته.'
-      /* ويكيبيديا: قاصد خير — فكرة سمير القلاف وسيناريو عبدالحسين عبدالرضا */
-
-    },
-    /* ===== المستوى الثالث: صعب (300) ===== */
-    {
-      id: 'series-h1',
-      difficulty: 3,
-      type: 'text',
-      question: 'في أي سنة عُرض مسلسل «الأقدار»؟',
-      answer: '1978',
-      hint: 'من تأليف عبدالحسين عبدالرضا وإخراج فيصل الضاحي.'
-      /* ويكيبيديا/الأنباء/elcinema: الأقدار 1978 */
+      question: "من مخرج مسلسل «الخراز»؟",
+      answer: "عارف الطويل"
     },
     {
-      id: 'series-h2',
-      difficulty: 3,
+      id: 'series-e61',
+      difficulty: 2,
       type: 'text',
-      question: 'ما اسم المسلسل الكويتي الذي يدبّر فيه عمّ «محظوظة» و«مبروكة» حيلة الجنون ليستولي على ورثتهما؟',
-      answer: 'على الدنيا السلام',
-      hint: 'من بطولة حياة الفهد وسعاد عبدالله.'
-      /* ويكيبيديا: على الدنيا السلام 1987 — قصة الشقيقتين محظوظة ومبروكة */
+      question: "من مخرج مسلسل «أميمة في دار الأيتام»؟",
+      answer: "منير الزعبي"
     },
     {
-      id: 'series-h3',
-      difficulty: 3,
+      id: 'series-e62',
+      difficulty: 2,
       type: 'text',
-      question: 'كم عدد حلقات مسلسل «رقية وسبيكة»؟',
-      answer: '7',
-      hint: 'أقل من عشر حلقات.'
-      /* ويكيبيديا: رقية وسبيكة — 7 حلقات */
+      question: "من مخرج مسلسل «سليمان الطيب»؟",
+      answer: "محمد السيد عيسى"
     },
     {
-      id: 'series-h4',
-      difficulty: 3,
+      id: 'series-e63',
+      difficulty: 2,
       type: 'text',
-      question: 'من مؤلف مسلسل «أبو الفلوس»؟',
-      answer: 'صلاح المعداوي',
-      hint: 'من بطولة غانم الصالح وحياة الفهد.'
-      /* ويكيبيديا: أبو الفلوس 1987 — تأليف صلاح المعداوي */
+      question: "من مخرج مسلسل «الحيالة»؟",
+      answer: "البيلي أحمد"
     },
     {
-      id: 'series-h5',
-      difficulty: 3,
+      id: 'series-e64',
+      difficulty: 2,
       type: 'text',
-      question: 'ما اسم الشخصية التي يؤديها غانم الصالح في مسلسل «أبو الفلوس»؟',
-      answer: 'راهي',
-      hint: 'صاحب محل عطارة يتعرض لعملية نصب واحتيال.'
-      /* ويكيبيديا: أبو الفلوس — راهي (غانم الصالح) */
+      question: "من مخرج مسلسل «نور عيني»؟",
+      answer: "البيلي أحمد"
     },
     {
-      id: 'series-h6',
-      difficulty: 3,
+      id: 'series-e65',
+      difficulty: 2,
       type: 'text',
-      question: 'من كاتبة مسلسل «الحيالة»؟',
-      answer: 'فجر السعيد',
-      hint: 'كتبت أيضًا «جرح الزمن».'
-      /* ويكيبيديا: الحيالة 2003 — تأليف فجر السعيد */
+      question: "من مخرج مسلسل «جرح الزمن»؟",
+      answer: "عامر الحمود"
     },
     {
-      id: 'series-h7',
-      difficulty: 3,
+      id: 'series-e66',
+      difficulty: 2,
       type: 'text',
-      question: 'ما اسم الشخصية التي أدتها فخرية خميس في مسلسل «الحيالة»؟',
-      answer: 'فتون',
-      hint: 'شقيقة «دواس» و«مانع» في عائلة علف.'
-      /* ويكيبيديا: الحيالة — فتون يوسف علف (فخرية خميس) */
+      question: "من مخرج مسلسل «كنة الشام وكناين الشامية»؟",
+      answer: "جمعان الرويعي"
     },
     {
-      id: 'series-h8',
-      difficulty: 3,
+      id: 'series-e67',
+      difficulty: 2,
       type: 'text',
-      question: 'من مخرج مسلسل «جرح الزمن»؟',
-      answer: 'عامر الحمود',
-      hint: 'مخرج سعودي.'
-      /* ويكيبيديا: جرح الزمن 2001 — إخراج عامر الحمود */
+      question: "من مخرج مسلسل «شارع 90»؟",
+      answer: "جمعان الرويعي"
     },
     {
-      id: 'series-h9',
-      difficulty: 3,
+      id: 'series-e68',
+      difficulty: 2,
       type: 'text',
-      question: 'من مخرج مسلسل «كنة الشام وكناين الشامية»؟',
-      answer: 'جمعان الرويعي',
-      hint: 'المسلسل من تأليف هبة مشاري حمادة وعُرض عام 2012.'
-      /* ويكيبيديا/البيان: إخراج جمعان الرويعي */
+      question: "من مخرج مسلسل «الحريم»؟",
+      answer: "غافل فاضل"
     },
     {
-      id: 'series-h10',
+      id: 'series-e69',
+      difficulty: 2,
+      type: 'text',
+      question: "من مخرج مسلسل «الداية»؟",
+      answer: "إياد الخزوز"
+    },
+    {
+      id: 'series-e70',
+      difficulty: 2,
+      type: 'text',
+      question: "من مخرج مسلسل «أوراق الحب»؟",
+      answer: "إياد الخزوز"
+    },
+    {
+      id: 'series-e71',
+      difficulty: 2,
+      type: 'text',
+      question: "من مخرج مسلسل «الوريث»؟",
+      answer: "حسين المفيدي"
+    },
+    {
+      id: 'series-e72',
+      difficulty: 2,
+      type: 'text',
+      question: "من مخرج مسلسل «زمان الإسكافي»؟",
+      answer: "عبد العزيز المنصور"
+    },
+    {
+      id: 'series-e73',
+      difficulty: 2,
+      type: 'text',
+      question: "من مخرج مسلسل «سوق المقاصيص»؟",
+      answer: "علي حسين البلوشي"
+    },
+    {
+      id: 'series-e74',
+      difficulty: 2,
+      type: 'text',
+      question: "من مخرج مسلسل «يوميات متقاعد»؟",
+      answer: "عبد الأمير مطر"
+    },
+    {
+      id: 'series-e75',
+      difficulty: 2,
+      type: 'text',
+      question: "من مخرج مسلسل «أبو الملايين»؟",
+      answer: "محمد دحام الشمري"
+    },
+    {
+      id: 'series-e76',
+      difficulty: 2,
+      type: 'text',
+      question: "من مخرج مسلسل «الهدامة»؟",
+      answer: "محمد دحام الشمري"
+    },
+    {
+      id: 'series-e77',
+      difficulty: 2,
+      type: 'text',
+      question: "من مخرج مسلسل «العافور»؟",
+      answer: "عباس يوسفي"
+    },
+    {
+      id: 'series-e78',
+      difficulty: 2,
+      type: 'text',
+      question: "من مخرج مسلسل «الجدة لولوة»؟",
+      answer: "محمود الدوايمة"
+    },
+    {
+      id: 'series-e79',
+      difficulty: 2,
+      type: 'text',
+      question: "من مخرج مسلسل «خمس بنات»؟",
+      answer: "محمود دوايمة"
+    },
+    {
+      id: 'series-e80',
+      difficulty: 2,
+      type: 'text',
+      question: "من مخرج مسلسل «ماي عيني»؟",
+      answer: "مناف عبدال"
+    },
+    {
+      id: 'series-e81',
+      difficulty: 2,
+      type: 'text',
+      question: "من مخرج مسلسل «مذكرات عائلية جدًا»؟",
+      answer: "محمد العلمي"
+    },
+    {
+      id: 'series-e82',
+      difficulty: 2,
+      type: 'text',
+      question: "من مخرج مسلسل «الجليب»؟",
+      answer: "سائد بشير هواري"
+    },
+    {
+      id: 'series-e83',
+      difficulty: 2,
+      type: 'text',
+      question: "من مخرج مسلسل «الملافع»؟",
+      answer: "حمد النوري"
+    },
+    {
+      id: 'series-e84',
+      difficulty: 2,
+      type: 'text',
+      question: "من مخرج مسلسل «الملقوف»؟",
+      answer: "عبد الرحمن الشايجي"
+    },
+    {
+      id: 'series-e85',
+      difficulty: 2,
+      type: 'text',
+      question: "من مؤلف مسلسل «خالتي قماشة»؟",
+      answer: "طارق عثمان"
+    },
+    {
+      id: 'series-e86',
+      difficulty: 2,
+      type: 'text',
+      question: "من مؤلف مسلسل «العائلة»؟",
+      answer: "طارق عثمان"
+    },
+    {
+      id: 'series-e87',
+      difficulty: 2,
+      type: 'text',
+      question: "من مؤلف مسلسل «رقية وسبيكة»؟",
+      answer: "مبارك الحشاش"
+    },
+    {
+      id: 'series-e88',
+      difficulty: 2,
+      type: 'text',
+      question: "من مؤلف مسلسل «زوارة الخميس»؟",
+      answer: "هبة مشاري حمادة"
+    },
+    {
+      id: 'series-e89',
+      difficulty: 2,
+      type: 'text',
+      question: "من مؤلف مسلسل «أم البنات»؟",
+      answer: "هبة مشاري حمادة"
+    },
+    {
+      id: 'series-e90',
+      difficulty: 2,
+      type: 'text',
+      question: "من مؤلف مسلسل «الحيالة»؟",
+      answer: "فجر السعيد"
+    },
+    {
+      id: 'series-e91',
+      difficulty: 2,
+      type: 'text',
+      question: "من مؤلف مسلسل «جرح الزمن»؟",
+      answer: "فجر السعيد"
+    },
+    {
+      id: 'series-e92',
+      difficulty: 2,
+      type: 'text',
+      question: "من مؤلف مسلسل «الوريث»؟",
+      answer: "إقبال الأحمد"
+    },
+    {
+      id: 'series-e93',
+      difficulty: 2,
+      type: 'text',
+      question: "من مؤلف مسلسل «الطير والعاصفة»؟",
+      answer: "نادر خليفة"
+    },
+    {
+      id: 'series-e94',
+      difficulty: 2,
+      type: 'text',
+      question: "من مؤلف مسلسل «أوراق الحب»؟",
+      answer: "وائل نجم"
+    },
+    {
+      id: 'series-e95',
+      difficulty: 2,
+      type: 'text',
+      question: "من مؤلف مسلسل «زمان الإسكافي»؟",
+      answer: "زهير الدجيلي"
+    },
+    {
+      id: 'series-e96',
+      difficulty: 2,
+      type: 'text',
+      question: "من مؤلف مسلسل «سوق المقاصيص»؟",
+      answer: "عبدالحسين عبدالرضا"
+    },
+    {
+      id: 'series-e97',
+      difficulty: 2,
+      type: 'text',
+      question: "من مؤلف مسلسل «نور عيني»؟",
+      answer: "عبدالعزيز المسلم"
+    },
+    {
+      id: 'series-e98',
+      difficulty: 2,
+      type: 'text',
+      question: "من مؤلف مسلسل «يوميات متقاعد»؟",
+      answer: "مشاري حمود العميري"
+    },
+    {
+      id: 'series-e99',
+      difficulty: 2,
+      type: 'text',
+      question: "من الفنان الذي أدى بطولة مسلسل «أبلة منيرة»؟",
+      answer: "منى جبر"
+    },
+    {
+      id: 'series-e100',
+      difficulty: 2,
+      type: 'text',
+      question: "من الفنان الذي أدى بطولة مسلسل «الفتين»؟",
+      answer: "أمل العوضي"
+    },
+    {
+      id: 'series-e101',
       difficulty: 3,
       type: 'text',
-      question: 'من مخرج مسلسل «العائلة» (1990)؟',
-      answer: 'يوسف حمودة',
-      hint: 'من بطولة مريم الصالح وإبراهيم الصلال ومريم الغضبان.'
-      /* ويكيبيديا: العائلة (مسلسل كويتي) 1990 — إخراج يوسف حمودة */
+      question: "من مؤلف مسلسل «درب الزلق»؟",
+      answer: "عبد الأمير التركي"
+    },
+    {
+      id: 'series-e102',
+      difficulty: 3,
+      type: 'text',
+      question: "من مؤلف مسلسل «أبو الفلوس»؟",
+      answer: "صلاح المعداوي"
+    },
+    {
+      id: 'series-e103',
+      difficulty: 3,
+      type: 'text',
+      question: "من مؤلف مسلسل «العافور»؟",
+      answer: "طالب الدوس"
+    },
+    {
+      id: 'series-e104',
+      difficulty: 3,
+      type: 'text',
+      question: "من مؤلف مسلسل «أبو الملايين»؟",
+      answer: "خلف الحربي"
+    },
+    {
+      id: 'series-e105',
+      difficulty: 3,
+      type: 'text',
+      question: "من مؤلف مسلسل «الجدة لولوة»؟",
+      answer: "دخيل النبهان"
+    },
+    {
+      id: 'series-e106',
+      difficulty: 3,
+      type: 'text',
+      question: "من مؤلف مسلسل «شارع 90»؟",
+      answer: "عبدالمحسن الروضان"
+    },
+    {
+      id: 'series-e107',
+      difficulty: 3,
+      type: 'text',
+      question: "من مؤلف مسلسل «الهدامة»؟",
+      answer: "هيثم بودي"
+    },
+    {
+      id: 'series-e108',
+      difficulty: 3,
+      type: 'text',
+      question: "من مؤلف مسلسل «خمس بنات»؟",
+      answer: "مصطفى محرم"
+    },
+    {
+      id: 'series-e109',
+      difficulty: 3,
+      type: 'text',
+      question: "من مؤلف مسلسل «المنقسي»؟",
+      answer: "أحمد جوهر"
+    },
+    {
+      id: 'series-e110',
+      difficulty: 3,
+      type: 'text',
+      question: "من مؤلف مسلسل «الملافع»؟",
+      answer: "سلمان الداود السلمان"
+    },
+    {
+      id: 'series-e111',
+      difficulty: 3,
+      type: 'text',
+      question: "من مؤلف مسلسل «مذكرات عائلية جدًا»؟",
+      answer: "فهد العليوة"
+    },
+    {
+      id: 'series-e112',
+      difficulty: 3,
+      type: 'text',
+      question: "من مؤلف مسلسل «أشوفكم على خير»؟",
+      answer: "عبدالعزيز الحشاش"
+    },
+    {
+      id: 'series-e113',
+      difficulty: 3,
+      type: 'text',
+      question: "من مؤلف مسلسل «أبلة منيرة»؟",
+      answer: "شاكر المعتوق ووحيد حامد"
+    },
+    {
+      id: 'series-e114',
+      difficulty: 3,
+      type: 'text',
+      question: "من مؤلف مسلسل «مذكرات جحا»؟",
+      answer: "حمدي عبدالمقصود"
+    },
+    {
+      id: 'series-e115',
+      difficulty: 3,
+      type: 'text',
+      question: "من مؤلف مسلسل «ساق البامبو»؟",
+      answer: "سعود السنعوسي"
+    },
+    {
+      id: 'series-e116',
+      difficulty: 3,
+      type: 'text',
+      question: "كم عدد حلقات مسلسل «درب الزلق»؟",
+      answer: "13"
+    },
+    {
+      id: 'series-e117',
+      difficulty: 3,
+      type: 'text',
+      question: "كم عدد حلقات مسلسل «خالتي قماشة»؟",
+      answer: "15"
+    },
+    {
+      id: 'series-e118',
+      difficulty: 3,
+      type: 'text',
+      question: "كم عدد حلقات مسلسل «رقية وسبيكة»؟",
+      answer: "7"
+    },
+    {
+      id: 'series-e119',
+      difficulty: 3,
+      type: 'text',
+      question: "كم عدد حلقات مسلسل «على الدنيا السلام»؟",
+      answer: "16"
+    },
+    {
+      id: 'series-e120',
+      difficulty: 3,
+      type: 'text',
+      question: "كم عدد حلقات مسلسل «قاصد خير»؟",
+      answer: "14"
+    },
+    {
+      id: 'series-e121',
+      difficulty: 3,
+      type: 'text',
+      question: "كم عدد حلقات مسلسل «سليمان الطيب»؟",
+      answer: "18"
+    },
+    {
+      id: 'series-e122',
+      difficulty: 3,
+      type: 'text',
+      question: "كم عدد حلقات مسلسل «الأقدار»؟",
+      answer: "11"
+    },
+    {
+      id: 'series-e123',
+      difficulty: 3,
+      type: 'text',
+      question: "كم عدد حلقات مسلسل «خرج ولم يعد»؟",
+      answer: "13"
+    },
+    {
+      id: 'series-e124',
+      difficulty: 3,
+      type: 'text',
+      question: "كم عدد حلقات مسلسل «الداية»؟",
+      answer: "32"
+    },
+    {
+      id: 'series-e125',
+      difficulty: 3,
+      type: 'text',
+      question: "كم عدد حلقات مسلسل «نور عيني»؟",
+      answer: "31"
+    },
+    {
+      id: 'series-e126',
+      difficulty: 3,
+      type: 'text',
+      question: "كم عدد حلقات مسلسل «الشريب بزة»؟",
+      answer: "20"
+    },
+    {
+      id: 'series-e127',
+      difficulty: 3,
+      type: 'text',
+      question: "كم عدد حلقات مسلسل «خمس بنات»؟",
+      answer: "45"
+    },
+    {
+      id: 'series-e128',
+      difficulty: 3,
+      type: 'text',
+      question: "كم عدد حلقات مسلسل «شارع 90»؟",
+      answer: "28"
+    },
+    {
+      id: 'series-e129',
+      difficulty: 3,
+      type: 'text',
+      question: "كم عدد حلقات مسلسل «أبو الملايين»؟",
+      answer: "29"
+    },
+    {
+      id: 'series-e130',
+      difficulty: 3,
+      type: 'text',
+      question: "كم عدد حلقات مسلسل «مذكرات بو عليوي»؟",
+      answer: "10"
+    },
+    {
+      id: 'series-e131',
+      difficulty: 3,
+      type: 'text',
+      question: "على أي قناة عُرض مسلسل «درب الزلق» لأول مرة؟",
+      answer: "تلفزيون الكويت"
+    },
+    {
+      id: 'series-e132',
+      difficulty: 3,
+      type: 'text',
+      question: "على أي قناة عُرض مسلسل «خالتي قماشة» لأول مرة؟",
+      answer: "تلفزيون الكويت"
+    },
+    {
+      id: 'series-e133',
+      difficulty: 3,
+      type: 'text',
+      question: "على أي قناة عُرض مسلسل «زوارة الخميس» لأول مرة؟",
+      answer: "قناة الوطن"
+    },
+    {
+      id: 'series-e134',
+      difficulty: 3,
+      type: 'text',
+      question: "على أي قناة عُرض مسلسل «الخراز» لأول مرة؟",
+      answer: "قناة دبي"
+    },
+    {
+      id: 'series-e135',
+      difficulty: 3,
+      type: 'text',
+      question: "على أي قناة عُرض مسلسل «الجليب» لأول مرة؟",
+      answer: "إم بي سي"
+    },
+    {
+      id: 'series-e136',
+      difficulty: 3,
+      type: 'text',
+      question: "على أي قناة عُرض مسلسل «الحب الحلال» لأول مرة؟",
+      answer: "إم بي سي 1"
+    },
+    {
+      id: 'series-e137',
+      difficulty: 3,
+      type: 'text',
+      question: "على أي قناة عُرض مسلسل «مذكرات عائلية جدًا» لأول مرة؟",
+      answer: "إم بي سي دراما"
+    },
+    {
+      id: 'series-e138',
+      difficulty: 3,
+      type: 'text',
+      question: "على أي قناة عُرض مسلسل «أشوفكم على خير» لأول مرة؟",
+      answer: "قناة أبوظبي الأولى"
+    },
+    {
+      id: 'series-e139',
+      difficulty: 3,
+      type: 'text',
+      question: "على أي قناة عُرض مسلسل «أميمة في دار الأيتام» لأول مرة؟",
+      answer: "قناة الراي وسما دبي"
+    },
+    {
+      id: 'series-e140',
+      difficulty: 3,
+      type: 'text',
+      question: "ما اسم الجهة التي أنتجت مسلسل «زوارة الخميس»؟",
+      answer: "التوليب للإنتاج الفني"
+    },
+    {
+      id: 'series-e141',
+      difficulty: 3,
+      type: 'text',
+      question: "ما اسم الجهة التي أنتجت مسلسل «أم البنات»؟",
+      answer: "التوليب للإنتاج الفني"
+    },
+    {
+      id: 'series-e142',
+      difficulty: 3,
+      type: 'text',
+      question: "ما اسم الجهة التي أنتجت مسلسل «ساق البامبو»؟",
+      answer: "صباح بيكتشرز"
+    },
+    {
+      id: 'series-e143',
+      difficulty: 3,
+      type: 'text',
+      question: "ما اسم الجهة التي أنتجت مسلسل «أميمة في دار الأيتام»؟",
+      answer: "قناة الراي"
+    },
+    {
+      id: 'series-e144',
+      difficulty: 3,
+      type: 'text',
+      question: "ما اسم الجهة التي أنتجت مسلسل «العافور»؟",
+      answer: "مركز الفنون للإنتاج الفني"
+    },
+    {
+      id: 'series-e145',
+      difficulty: 3,
+      type: 'text',
+      question: "ما اسم الجهة التي أنتجت مسلسل «الجدة لولوة»؟",
+      answer: "OSN"
+    },
+    {
+      id: 'series-e146',
+      difficulty: 3,
+      type: 'text',
+      question: "من الفنان الذي غنّى شارة مسلسل «الخراز»؟",
+      answer: "نبيل شعيل"
+    },
+    {
+      id: 'series-e147',
+      difficulty: 3,
+      type: 'text',
+      question: "من الفنان الذي غنّى شارة مسلسل «ساق البامبو»؟",
+      answer: "عبادي الجوهر"
+    },
+    {
+      id: 'series-e148',
+      difficulty: 3,
+      type: 'text',
+      question: "من الفنان الذي غنّى شارة مسلسل «الوريث»؟",
+      answer: "عبدالله الرويشد"
+    },
+    {
+      id: 'series-e149',
+      difficulty: 3,
+      type: 'text',
+      question: "من الفنان الذي غنّى شارة مسلسل «الحريم»؟",
+      answer: "رجاء بلمليح"
+    },
+    {
+      id: 'series-e150',
+      difficulty: 3,
+      type: 'text',
+      question: "من الفنان الذي غنّى شارة مسلسل «الجدة لولوة»؟",
+      answer: "بلقيس"
+    },
+    {
+      id: 'series-e151',
+      difficulty: 4,
+      type: 'text',
+      question: "في أي يوم من شهر يناير عُرض مسلسل «درب الزلق» لأول مرة؟",
+      answer: "8"
+    },
+    {
+      id: 'series-e152',
+      difficulty: 4,
+      type: 'text',
+      question: "في أي يوم من شهر يونيو عُرض مسلسل «ساق البامبو» لأول مرة؟",
+      answer: "6"
+    },
+    {
+      id: 'series-e153',
+      difficulty: 4,
+      type: 'text',
+      question: "في أي يوم من شهر ديسمبر عُرض مسلسل «الوريث» لأول مرة؟",
+      answer: "30"
+    },
+    {
+      id: 'series-e154',
+      difficulty: 4,
+      type: 'text',
+      question: "في أي يوم من شهر أكتوبر عُرض مسلسل «الحيالة» لأول مرة؟",
+      answer: "26"
+    },
+    {
+      id: 'series-e155',
+      difficulty: 4,
+      type: 'text',
+      question: "في أي يوم من شهر مارس عُرض مسلسل «العائلة» لأول مرة؟",
+      answer: "27"
+    },
+    {
+      id: 'series-e156',
+      difficulty: 4,
+      type: 'text',
+      question: "في أي يوم من شهر مايو عُرض مسلسل «رقية وسبيكة» لأول مرة؟",
+      answer: "10"
+    },
+    {
+      id: 'series-e157',
+      difficulty: 4,
+      type: 'text',
+      question: "في أي يوم من شهر أغسطس عُرض مسلسل «زوارة الخميس» لأول مرة؟",
+      answer: "11"
+    },
+    {
+      id: 'series-e158',
+      difficulty: 4,
+      type: 'text',
+      question: "في أي يوم من شهر نوفمبر عُرض مسلسل «جرح الزمن» لأول مرة؟",
+      answer: "16"
+    },
+    {
+      id: 'series-e159',
+      difficulty: 4,
+      type: 'text',
+      question: "في أي يوم من شهر يونيو عُرض مسلسل «خالتي قماشة» لأول مرة؟",
+      answer: "27"
+    },
+    {
+      id: 'series-e160',
+      difficulty: 4,
+      type: 'text',
+      question: "في أي يوم من شهر مايو عُرض مسلسل «أوراق الحب» لأول مرة؟",
+      answer: "8"
+    },
+    {
+      id: 'series-e161',
+      difficulty: 4,
+      type: 'text',
+      question: "في أي يوم من شهر أغسطس عُرض مسلسل «أم البنات» لأول مرة؟",
+      answer: "22"
+    },
+    {
+      id: 'series-e162',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي أدى شخصية «هند الطاروف» في مسلسل «ساق البامبو»؟",
+      answer: "فاطمة الصفي"
+    },
+    {
+      id: 'series-e163',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي أدى شخصية «نورية الطاروف» في مسلسل «ساق البامبو»؟",
+      answer: "مرام البلوشي"
+    },
+    {
+      id: 'series-e164',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي أدى شخصية «خولة الطاروف» في مسلسل «ساق البامبو»؟",
+      answer: "فرح الصراف"
+    },
+    {
+      id: 'series-e165',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي أدى شخصية «عواطف الطاروف» في مسلسل «ساق البامبو»؟",
+      answer: "ريم ارحمة"
+    },
+    {
+      id: 'series-e166',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي أدى شخصية «غسان» في مسلسل «ساق البامبو»؟",
+      answer: "فيصل العميري"
+    },
+    {
+      id: 'series-e167',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي أدى شخصية «راشد» في مسلسل «ساق البامبو»؟",
+      answer: "عبدالمحسن النمر"
+    },
+    {
+      id: 'series-e168',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي أدى شخصية «نور» في مسلسل «ساق البامبو»؟",
+      answer: "شجون الهاجري"
+    },
+    {
+      id: 'series-e169',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي أدى شخصية «شاهين» في مسلسل «الفتين»؟",
+      answer: "داود حسين"
+    },
+    {
+      id: 'series-e170',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي أدى شخصية «فتون» في مسلسل «الحيالة»؟",
+      answer: "فخرية خميس"
+    },
+    {
+      id: 'series-e171',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي أدى شخصية «بو صالح» في مسلسل «يوميات متقاعد»؟",
+      answer: "خليل إسماعيل"
+    },
+    {
+      id: 'series-e172',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي أدى بطولة مسلسل «إلى أبي وأمي مع التحية»؟",
+      answer: "خالد النفيسي"
+    },
+    {
+      id: 'series-e173',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي أدى بطولة مسلسل «الوريث»؟",
+      answer: "خالد النفيسي"
+    },
+    {
+      id: 'series-e174',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي أدى بطولة مسلسل «سليمان الطيب»؟",
+      answer: "محمد المنصور"
+    },
+    {
+      id: 'series-e175',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي أدى بطولة مسلسل «نور عيني»؟",
+      answer: "أحمد الصالح"
+    },
+    {
+      id: 'series-e176',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي أدى بطولة مسلسل «أوراق الحب»؟",
+      answer: "ميساء مغربي"
+    },
+    {
+      id: 'series-e177',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي أدى بطولة مسلسل «الحب الحلال»؟",
+      answer: "عبدالله بوشهري"
+    },
+    {
+      id: 'series-e178',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي أدى بطولة مسلسل «الهدامة»؟",
+      answer: "غازي حسين"
+    },
+    {
+      id: 'series-e179',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي أدى بطولة مسلسل «شارع 90»؟",
+      answer: "أسمهان توفيق"
+    },
+    {
+      id: 'series-e180',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي أدى بطولة مسلسل «خمس بنات»؟",
+      answer: "إبراهيم الحربي"
+    },
+    {
+      id: 'series-e181',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي شارك في بطولة مسلسل «أبو الملايين»؟",
+      answer: "ناصر القصبي"
+    },
+    {
+      id: 'series-e182',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي شارك في بطولة مسلسل «على الدنيا السلام»؟",
+      answer: "مريم الغضبان"
+    },
+    {
+      id: 'series-e183',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي شارك في بطولة مسلسل «الحريم»؟",
+      answer: "عبير الجندي"
+    },
+    {
+      id: 'series-e184',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي شارك في بطولة مسلسل «الحب الحلال»؟",
+      answer: "باسمة حمادة"
+    },
+    {
+      id: 'series-e185',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي شارك في بطولة مسلسل «الهدامة»؟",
+      answer: "هيفاء حسين"
+    },
+    {
+      id: 'series-e186',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي شارك في بطولة مسلسل «الشريب بزة»؟",
+      answer: "علي المفيدي"
+    },
+    {
+      id: 'series-e187',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي شارك في بطولة مسلسل «نور عيني»؟",
+      answer: "عبدالعزيز المسلم"
+    },
+    {
+      id: 'series-e188',
+      difficulty: 4,
+      type: 'text',
+      question: "من صاحب فكرة مسلسل «قاصد خير»؟",
+      answer: "سمير القلاف"
+    },
+    {
+      id: 'series-e189',
+      difficulty: 4,
+      type: 'text',
+      question: "من كتب المعالجة الدرامية لمسلسل «أبو الفلوس»؟",
+      answer: "يعقوب الحشاش"
+    },
+    {
+      id: 'series-e190',
+      difficulty: 4,
+      type: 'text',
+      question: "من الفنان الذي أدى بطولة مسلسل «الطابق الثالث»؟",
+      answer: "إبراهيم الصلال"
+    },
+    {
+      id: 'series-e191',
+      difficulty: 4,
+      type: 'text',
+      question: "من مخرج الحلقة الأولى من مسلسل «سوق المقاصيص»؟",
+      answer: "محمد السنعوسي"
+    },
+    {
+      id: 'series-e192',
+      difficulty: 4,
+      type: 'text',
+      question: "من مخرج الأجزاء الأولى من مسلسل «طاش ما طاش»؟",
+      answer: "عامر الحمود"
+    },
+    {
+      id: 'series-e193',
+      difficulty: 4,
+      type: 'text',
+      question: "من مخرج الأجزاء من الثالث إلى الخامس عشر من مسلسل «طاش ما طاش»؟",
+      answer: "عبدالخالق الغانم"
+    },
+    {
+      id: 'series-e194',
+      difficulty: 4,
+      type: 'text',
+      question: "ما اسم المسلسل الكويتي الذي تدور قصته حول «سليمان أبو الريش» وزوجتيه؟",
+      answer: "خرج ولم يعد"
+    },
+    {
+      id: 'series-e195',
+      difficulty: 4,
+      type: 'text',
+      question: "ما اسم المسلسل الكويتي الذي يعالج عقوق الوالدين من خلال عائلة «أبو محمد»؟",
+      answer: "الخراز"
+    },
+    {
+      id: 'series-e196',
+      difficulty: 4,
+      type: 'text',
+      question: "ما اسم المسلسل الذي يعود فيه «عيسى الطاروف» من الفلبين باحثًا عن عائلة والده؟",
+      answer: "ساق البامبو"
+    },
+    {
+      id: 'series-e197',
+      difficulty: 4,
+      type: 'text',
+      question: "ما اسم المسلسل الذي تتولى فيه «لولوة» تربية أحفادها بعد وفاة ابنتيها؟",
+      answer: "الجدة لولوة"
+    },
+    {
+      id: 'series-e198',
+      difficulty: 4,
+      type: 'text',
+      question: "ما اسم المسلسل الكويتي الذي يطالب فيه «فؤاد» بميراث أبيه من زوج والدته؟",
+      answer: "الوريث"
+    },
+    {
+      id: 'series-e199',
+      difficulty: 4,
+      type: 'text',
+      question: "ما اسم المسلسل الكويتي الذي يتقاعد فيه «أبو صالح» ليعمل مع «أبو أحمد»؟",
+      answer: "يوميات متقاعد"
+    },
+    {
+      id: 'series-e200',
+      difficulty: 4,
+      type: 'text',
+      question: "ما اسم المسلسل الكويتي الذي تدور أحداثه حول عائلة «حمد»؟",
+      answer: "العائلة"
     }
   ]
 });

@@ -7,13 +7,15 @@
 
   /* ===== ١) البيانات ===== */
   const STORAGE_KEY = 'jeem.quiz.state.v1';
-  const STATE_VERSION = 5;
+  const HISTORY_KEY = 'jeem.quiz.history.v1';
+  const HISTORY_WINDOW_MS = 86400000;
+  const STATE_VERSION = 6;
   const DOORS = Array.isArray(window.JEEM_DOORS) ? window.JEEM_DOORS.slice() : [];
   const MIN_BOARD_DOORS = 3;
-  const MAX_BOARD_DOORS = 6;
-  const BOARD_DOORS = 6;
+  const MAX_BOARD_DOORS = 8;
+  const BOARD_DOORS = 8;
 
-  /* اختيار الأبواب الافتراضي: أول ستة أبواب من المكتبة */
+  /* اختيار الأبواب الافتراضي: أول ثمانية أبواب من المكتبة */
   function defaultSelection() {
     return DOORS.slice(0, BOARD_DOORS).map(function (door) { return door.id; });
   }
@@ -34,7 +36,16 @@
     heart: 'القلب',
     diamond: 'الجوهرة'
   };
-  const DIFFICULTY_ALIASES = { easy: 1, medium: 2, hard: 3, 'سهل': 1, 'متوسط': 2, 'صعب': 3 };
+  const DIFFICULTY_ALIASES = {
+    easy: 1,
+    medium: 2,
+    hard: 3,
+    'very hard': 4,
+    'سهل': 1,
+    'متوسط': 2,
+    'صعب': 3,
+    'صعب جدًا': 4
+  };
 
   /* بنك الأسئلة الكامل + مجموعات المستويات لكل باب */
   const bankMap = new Map();
@@ -84,10 +95,10 @@
   }
 
   DOORS.forEach(function (door) {
-    const levels = (Array.isArray(door.levels) ? door.levels : [100, 200, 300])
+    const levels = (Array.isArray(door.levels) ? door.levels : [100, 200, 300, 400])
       .map(Number)
       .filter(function (value) { return value > 0; });
-    door.levels = Array.from(new Set(levels.length ? levels : [100, 200, 300]));
+    door.levels = Array.from(new Set(levels.length ? levels : [100, 200, 300, 400]));
 
     door.levels.forEach(function (points) {
       pools.set(door.id + '|' + points, []);
@@ -162,12 +173,92 @@
     return copy;
   }
 
+  /* سجل ظهور الأسئلة خلال آخر 24 ساعة (يُسجَّل عند فتح صفحة السؤال فقط) */
+  function readHistory() {
+    try {
+      const raw = window.localStorage.getItem(HISTORY_KEY);
+      if (!raw) return {};
+      const parsed = JSON.parse(raw);
+      if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return {};
+      const result = {};
+      Object.keys(parsed).forEach(function (id) {
+        const ts = Number(parsed[id]);
+        if (id && Number.isFinite(ts) && ts > 0) result[id] = ts;
+      });
+      return result;
+    } catch (err) {
+      return {};
+    }
+  }
+
+  function writeHistory(history) {
+    try {
+      window.localStorage.setItem(HISTORY_KEY, JSON.stringify(history));
+    } catch (err) {
+      /* التخزين غير متاح: يستمر منع التكرار في الذاكرة فقط */
+    }
+  }
+
+  let questionHistory = readHistory();
+
+  function isRecentQuestion(id, now) {
+    const ts = Number(questionHistory[id]);
+    return Number.isFinite(ts) && ts > 0 && (now - ts) < HISTORY_WINDOW_MS;
+  }
+
+  function recordQuestionShown(q) {
+    if (!q || !q.id) return;
+    questionHistory[q.id] = Date.now();
+    writeHistory(questionHistory);
+  }
+
+  function recordShown(id) {
+    if (id && typeof id === 'object') {
+      recordQuestionShown(id);
+      return;
+    }
+    const key = String(id == null ? '' : id).trim();
+    if (!key) return;
+    recordQuestionShown({ id: key });
+  }
+
+  function pruneHistory() {
+    const now = Date.now();
+    const cleaned = {};
+    Object.keys(questionHistory).forEach(function (id) {
+      const ts = Number(questionHistory[id]);
+      if (Number.isFinite(ts) && ts > 0 && (now - ts) < HISTORY_WINDOW_MS) {
+        cleaned[id] = ts;
+      }
+    });
+    questionHistory = cleaned;
+    writeHistory(questionHistory);
+  }
+
+  function orderCandidates(list, avoid, now) {
+    const available = [];
+    const recent = [];
+    list.forEach(function (q) {
+      if (isRecentQuestion(q.id, now)) recent.push(q);
+      else available.push(q);
+    });
+
+    const preferred = shuffle(available.filter(function (q) { return !avoid.has(q.id); }));
+    const rest = shuffle(available.filter(function (q) { return avoid.has(q.id); }));
+    const oldestRecent = recent.slice().sort(function (a, b) {
+      return (Number(questionHistory[a.id]) || 0) - (Number(questionHistory[b.id]) || 0);
+    });
+
+    return preferred.concat(rest, oldestRecent);
+  }
+
   /* توزيع جديد: سؤالان لكل مستوى (واحد لكل فريق) بلا أي تكرار */
   function drawAssignments(avoidIds) {
     const avoid = new Set((avoidIds || []).filter(Boolean).map(String));
     const usedIds = new Set();
     const usedKeys = new Set();
     const assignments = {};
+    const now = Date.now();
     let shortfall = 0;
 
     function eligible(q) {
@@ -176,10 +267,8 @@
 
     activeDoors().forEach(function (door) {
       door.levels.forEach(function (points) {
-        const levelIndex = door.levels.indexOf(points);
         const own = (pools.get(door.id + '|' + points) || []).filter(eligible);
-        const ordered = shuffle(own.filter(function (q) { return !avoid.has(q.id); }))
-          .concat(shuffle(own.filter(function (q) { return avoid.has(q.id); })));
+        const ordered = orderCandidates(own, avoid, now);
         let picks = ordered.slice(0, SLOT_OWNERS.length);
 
         /* احتياط: إن كان بنك المستوى أقل من سؤالين نكمل من بقية مستويات الباب */
@@ -189,10 +278,8 @@
             if (otherPoints === points) return;
             fallback.push.apply(fallback, pools.get(door.id + '|' + otherPoints) || []);
           });
-          const extras = fallback.filter(eligible).sort(function (a, b) {
-            return Math.abs(a.difficulty - (levelIndex + 1)) -
-              Math.abs(b.difficulty - (levelIndex + 1));
-          });
+          const extras = orderCandidates(fallback.filter(eligible), avoid, now)
+            .filter(function (q) { return picks.indexOf(q) === -1; });
           picks = picks.concat(extras.slice(0, SLOT_OWNERS.length - picks.length));
         }
 
@@ -212,6 +299,79 @@
     });
 
     return { assignments: assignments, shortfall: shortfall };
+  }
+
+  /* توزيع لوحة وضع الغرف: لكل باب ومستوى سؤال واحد لكل مقعد، بلا تكرار */
+  function pickSlots(doorIds, seats) {
+    const seatList = Array.from(new Set((Array.isArray(seats) ? seats : [])
+      .map(Number)
+      .filter(function (seat) { return Number.isInteger(seat) && seat >= 1 && seat <= 4; })))
+      .sort(function (a, b) { return a - b; });
+
+    const requestedDoors = Array.isArray(doorIds)
+      ? doorIds.filter(function (id, index, arr) {
+        return typeof id === 'string' && arr.indexOf(id) === index;
+      })
+      : [];
+    const doorList = requestedDoors.map(function (id) {
+      return DOORS.find(function (door) { return door.id === id; });
+    }).filter(Boolean);
+
+    if (!doorList.length || !seatList.length) return [];
+
+    const avoid = new Set();
+    const usedIds = new Set();
+    const usedKeys = new Set();
+    const slots = [];
+    const now = Date.now();
+
+    function eligible(q) {
+      return !!q && !usedIds.has(q.id) && !usedKeys.has(questionKey(q));
+    }
+
+    doorList.forEach(function (door) {
+      const levels = (Array.isArray(door.levels) && door.levels.length
+        ? door.levels
+        : [100, 200, 300, 400]).slice();
+
+      levels.forEach(function (points, levelIndex) {
+        const needed = seatList.length;
+        const own = (pools.get(door.id + '|' + points) || []).filter(eligible);
+        let picks = orderCandidates(own, avoid, now).slice(0, needed);
+
+        /* احتياط: إن كان بنك المستوى أقل من عدد اللاعبين نكمل من بقية مستويات الباب */
+        if (picks.length < needed) {
+          const fallback = [];
+          levels.forEach(function (otherPoints) {
+            if (otherPoints === points) return;
+            fallback.push.apply(fallback, pools.get(door.id + '|' + otherPoints) || []);
+          });
+          const extras = orderCandidates(fallback.filter(eligible), avoid, now)
+            .filter(function (q) { return picks.indexOf(q) === -1; });
+          picks = picks.concat(extras.slice(0, needed - picks.length));
+        }
+
+        if (picks.length < needed) {
+          console.warn('[جيم] لا توجد أسئلة كافية في الباب «' + door.name + '» للمستوى ' + points + '.');
+        }
+
+        seatList.forEach(function (seat, index) {
+          const chosen = picks[index];
+          if (!chosen) return;
+          usedIds.add(chosen.id);
+          usedKeys.add(questionKey(chosen));
+          slots.push({
+            door_id: door.id,
+            level: levelIndex + 1,
+            points: points,
+            seat: seat,
+            question_id: chosen.id
+          });
+        });
+      });
+    });
+
+    return slots;
   }
 
   function applyAssignments(assignments) {
@@ -454,7 +614,7 @@
     }).length;
   }
 
-  /* فريق أنهى كل أسئلته الثمانية عشر وكان متأخرًا: يحق له اللحاق */
+  /* فريق أنهى كل أسئلته الاثنتين والثلاثين وكان متأخرًا: يحق له اللحاق */
   function isCatchupActive(team) {
     return ownRemaining(team) === 0 &&
       state.scores[team] < state.scores[other(team)] &&
@@ -510,6 +670,7 @@
 
   const homeScreen = $('#homeScreen');
   const gameScreen = $('#gameScreen');
+  const liveScreen = $('#liveScreen');
   const questionPage = $('#questionPage');
   const qBrandBtn = $('#btnQBrand');
   const qBrandMenu = $('#qBrandMenu');
@@ -713,6 +874,7 @@
     const head = String(parts[0] || '').toLowerCase();
 
     if (head === 'board' || head === 'game') return { name: 'board' };
+    if (head === 'live') return { name: 'live' };
     if (head === 'q' || head === 'question') {
       return parts[1] ? { name: 'question', id: parts[1] } : { name: 'home' };
     }
@@ -722,6 +884,7 @@
   function routeHash(route) {
     if (route.name === 'question' && route.id) return questionRoute(route.id);
     if (route.name === 'board') return ROUTES.board;
+    if (route.name === 'live') return '#/live';
     return ROUTES.home;
   }
 
@@ -777,6 +940,7 @@
     }
 
     if (route.name === 'board') showScreen('game');
+    else if (route.name === 'live') showScreen('live');
     else showScreen('home');
   }
 
@@ -785,8 +949,9 @@
     if (name !== 'question') closeBrandMenu(false);
     homeScreen.hidden = name !== 'home';
     gameScreen.hidden = name !== 'game';
+    if (liveScreen) liveScreen.hidden = name !== 'live';
     questionPage.hidden = name !== 'question';
-    siteFooter.hidden = name === 'question';
+    siteFooter.hidden = name === 'question' || name === 'live';
     if (name !== 'question') {
       stopCounter();
       stopMediaPlayback();
@@ -794,6 +959,9 @@
     if (name === 'home') updateHomeStatus();
     window.scrollTo(0, 0);
     save();
+    if (typeof window.CustomEvent === 'function') {
+      window.dispatchEvent(new window.CustomEvent('jeem:screen', { detail: { name: name } }));
+    }
   }
 
   function updateHomeStatus() {
@@ -1387,6 +1555,7 @@
     if (!q) return;
     currentQuestion = q;
     revealed = false;
+    recordQuestionShown(q);
 
     qDoor.textContent = q.doorName;
     qPoints.textContent = formatNumber(q.points) + ' نقطة';
@@ -1612,6 +1781,7 @@
 
   /* ===== ١٤) لعبة جديدة ===== */
   function resetProgress(options) {
+    pruneHistory();
     state.scores = { 1: 0, 2: 0 };
     playedSet = new Set();
     state.played = [];
@@ -1995,6 +2165,27 @@
       }, 500);
     }
   }
+
+  /* ===== ١٨) نواة المحرك لوضع الغرف ===== */
+  window.JEEM_CORE = {
+    doors: function () {
+      return DOORS.map(function (door) {
+        return {
+          id: door.id,
+          name: door.name,
+          desc: door.desc,
+          icon: door.icon,
+          levels: door.levels.slice()
+        };
+      });
+    },
+    getQuestion: function (id) {
+      const q = bankMap.get(String(id == null ? '' : id));
+      return q ? Object.assign({}, q) : null;
+    },
+    pickSlots: pickSlots,
+    recordShown: recordShown
+  };
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', init);

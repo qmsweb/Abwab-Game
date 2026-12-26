@@ -765,6 +765,61 @@ ul { padding: 0; list-style: none; }
   font-size: 0.82rem;
 }
 
+/* ===== غرفة أونلاين ===== */
+.online-section { padding-block: clamp(36px, 5vw, 56px); }
+
+.online-card {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 2.4vw, 24px);
+  padding: clamp(18px, 3vw, 28px);
+  background: var(--surface);
+  border: 1px solid var(--line-2);
+  border-radius: var(--radius-lg);
+}
+
+.online-card__icon {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  flex: 0 0 auto;
+  background: var(--brand);
+  border: 1px solid var(--line-2);
+  border-radius: 18px;
+  color: #FFFFFF;
+}
+.online-card__icon .icon { width: 30px; height: 30px; }
+
+.online-card__body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  min-width: 0;
+}
+.online-card__body .kicker { margin-bottom: 0; }
+
+.online-card__title {
+  font-size: clamp(1.2rem, 2.4vw, 1.6rem);
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.online-card__text {
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.85;
+}
+
+.online-card__link { margin-top: 4px; }
+
+@media (max-width: 760px) {
+  .online-card { flex-direction: column; align-items: flex-start; }
+  .online-card__icon { width: 52px; height: 52px; border-radius: 14px; }
+  .online-card__icon .icon { width: 25px; height: 25px; }
+}
+
 /* ===== الأبواب ===== */
 .doors {
   display: grid;
@@ -857,7 +912,7 @@ ul { padding: 0; list-style: none; }
   border-top: 1px solid var(--line);
 }
 .door-card__count { color: var(--muted-2); font-size: 0.68rem; }
-.pts { display: flex; gap: 4px; }
+.pts { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; }
 .pts b {
   padding: 2px 7px;
   border: 1px solid var(--line);
@@ -968,9 +1023,9 @@ ul { padding: 0; list-style: none; }
 .preview__scroll { overflow-x: auto; scrollbar-width: thin; }
 .preview__board {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(8, minmax(0, 1fr));
   gap: 6px;
-  min-width: 360px;
+  min-width: 460px;
   padding-top: 10px;
 }
 .preview__door {
@@ -1390,7 +1445,7 @@ ul { padding: 0; list-style: none; }
   .preview__name { display: none; }
   .preview__status { font-size: 0.52rem; }
   .preview__foot { gap: 9px; font-size: 0.58rem; }
-  .preview__board { min-width: 300px; gap: 5px; }
+  .preview__board { min-width: 420px; gap: 5px; }
   .preview__tile { height: 24px; font-size: 0.55rem; }
   .preview__door { font-size: 0.52rem; }
 

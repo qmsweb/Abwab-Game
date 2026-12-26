@@ -11,13 +11,16 @@ AGENT ROLES & WORKFLOW:
 
 GAME MECHANICS & LOGIC:
 1. Teams & Score: Two teams (Team A and Team B). The scoreboard must always be visible.
-2. Categories (Doors/أبواب): There are 5 categories: 
+2. Categories (Doors/أبواب): The library contains 16 doors; the Game Master chooses 8 doors per round (minimum 3, default 8):
    - General Questions (الأسئلة العامة)
    - Biographies (السيرة الذاتية)
    - Letters/Words (الحروف)
    - Images/Puzzles (الصور)
    - Arabic Language (أسئلة اللغة العربية)
-3. Board Layout: Each category has 6 questions in total (conceptually 3 point-value levels allocated per team, meaning 6 distinct point buttons per category on the board). 
+   - History (التاريخ), Geography (الجغرافيا), Science (العلوم), Oman (عُمان), Series (المسلسلات)
+   - Cartoon (الكرتون), Shami Series (المسلسلات الشامية), Maths & Science (الرياضيات والعلوم)
+   - Prophets (قصص الأنبياء), Quran (سور القرآن), Politics (السياسيون العرب)
+3. Board Layout: Each category has 8 questions in total: 4 point-value levels [100, 200, 300, 400] with 2 questions per level (one per team), meaning 8 distinct point buttons per category on the board. An 8-door round has 64 questions and 16000 points (32 questions / 8000 points per team before catch-up).
 4. Question Flow (Game Master Control):
    - The user clicks a point button from a category.
    - The Question View appears showing the question text (and image if applicable).
@@ -28,6 +31,7 @@ GAME MECHANICS & LOGIC:
      * "Team 2 Won" (فاز الفريق الثاني) -> Adds points to Team 2.
      * "Nobody" (لا أحد) -> No points awarded, question marked as played.
    - Return to the main board. The played button becomes disabled/grayed out.
+   - Repeat prevention: question appearances are recorded in localStorage under `jeem.quiz.history.v1` as `{ questionId: timestampMs }` when the question page is opened only (not when placed on the board). New boards avoid questions shown in the last 24 hours (`Date.now() - ts < 86400000`) before selection; if a level bank is insufficient, fill from the oldest appearance then unrecorded questions without breaking the game. After 24 hours a question becomes available automatically, and records older than 24 hours are cleaned when starting a new game.
 
 CATEGORY SPECIFICATIONS (Mock Data structure required):
 - General Questions: Text prompt -> Text answer, with optional image or mp3 audio clip.
@@ -39,8 +43,8 @@ CATEGORY SPECIFICATIONS (Mock Data structure required):
 
 WINNING CONDITIONS & ENDGAME:
 - The primary goal is to finish all available categories with a higher score.
-- Catch-up Mechanic: If a team finishes all 3 of their allocated questions in every category but their score is lower than the other team, they are allowed to continue playing by selecting from the opponent's remaining questions. 
-- The game declares the final winner when all board questions are exhausted, or one team achieves an uncatchable lead based on the remaining points on the board.
+- Catch-up Mechanic: If a team finishes all 4 of their allocated questions in every category (32 questions total across 8 doors) but their score is lower than the other team, they are allowed to continue playing by selecting from the opponent's remaining questions.
+- The game declares the final winner when all board questions are exhausted (64 questions / 16000 points), or one team achieves an uncatchable lead based on the remaining points on the board.
 
 UI/UX CONSTRAINTS:
 - Flat design (No heavy CSS gradients).

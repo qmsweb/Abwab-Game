@@ -179,12 +179,12 @@
 
     var count = doc.createElement('span');
     count.className = 'door-card__count';
-    count.textContent = '6 أسئلة';
+    count.textContent = '8 أسئلة';
 
     var pts = doc.createElement('span');
     pts.className = 'pts';
     pts.setAttribute('aria-label', 'قيم النقاط');
-    var levels = Array.isArray(door.levels) && door.levels.length ? door.levels : [100, 200, 300];
+    var levels = Array.isArray(door.levels) && door.levels.length ? door.levels : [100, 200, 300, 400];
     levels.forEach(function (points) {
       var b = doc.createElement('b');
       b.textContent = String(points);
