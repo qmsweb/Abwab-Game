@@ -849,6 +849,22 @@
   text-align: center;
 }
 
+.live-pass-badge {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 8px 14px;
+  background: var(--brand-2);
+  border: 1px solid #FFFFFF;
+  border-radius: 12px;
+  color: #FFFFFF;
+  font-size: 0.84rem;
+  font-weight: 700;
+  line-height: 1.6;
+  text-align: center;
+}
+.live-pass-badge[hidden] { display: none; }
+
 .live-vote-actions {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

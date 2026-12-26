@@ -345,6 +345,11 @@
     return p ? p.name : ('لاعب ' + seat);
   }
 
+  function slotHolderSeat(slot) {
+    if (!slot) return 0;
+    return Number(slot.holder_seat) || Number(slot.seat) || 0;
+  }
+
   function doorMeta(id) {
     const found = doorsList().find(function (door) { return door.id === id; });
     return found || { id: id, name: id || 'باب', desc: '', icon: 'general', levels: [100, 200, 300, 400] };
@@ -853,7 +858,7 @@
     const slot = board.find(function (s) { return s.id === slotId; });
     if (!slot || !room || !me) return;
     if (room.status !== 'playing' || slot.state !== 'idle') return;
-    if (slot.seat !== me.seat || room.current_seat !== slot.seat) return;
+    if (slotHolderSeat(slot) !== me.seat || room.current_seat !== slot.seat) return;
 
     rpcBusy = true;
     try {
@@ -882,7 +887,7 @@
   async function revealActiveSlot() {
     if (rpcBusy || !client || !activeSlotId) return;
     const slot = board.find(function (s) { return s.id === activeSlotId; });
-    if (!slot || slot.state !== 'open' || !me || slot.seat !== me.seat) return;
+    if (!slot || slot.state !== 'open' || !me || slotHolderSeat(slot) !== me.seat) return;
 
     rpcBusy = true;
     renderApp();
@@ -899,10 +904,30 @@
     }
   }
 
+  async function skipActiveSlot() {
+    if (rpcBusy || !client || !activeSlotId) return;
+    const slot = board.find(function (s) { return s.id === activeSlotId; });
+    if (!slot || slot.state !== 'open' || !me || slotHolderSeat(slot) !== me.seat) return;
+
+    rpcBusy = true;
+    renderApp();
+    try {
+      const result = await client.rpc('abwab_skip_timer', { p_slot: slot.id });
+      if (result.error) throw result.error;
+      if (result.data && result.data.server_now) applyServerNow(result.data.server_now);
+      await reloadRoom();
+    } catch (err) {
+      showToast(arabicError(err));
+    } finally {
+      rpcBusy = false;
+      renderApp();
+    }
+  }
+
   async function castVoteActive(verdict) {
     if (rpcBusy || !client || !activeSlotId) return;
     const slot = board.find(function (s) { return s.id === activeSlotId; });
-    if (!slot || slot.state !== 'revealed' || !me || slot.seat === me.seat) return;
+    if (!slot || slot.state !== 'revealed' || !me || slotHolderSeat(slot) === me.seat) return;
 
     rpcBusy = true;
     renderApp();
@@ -912,7 +937,11 @@
         p_verdict: verdict
       });
       if (result.error) throw result.error;
-      if (result.data && result.data.decided) pendingResultSlotId = slot.id;
+      if (result.data && result.data.passed) {
+        votes = votes.filter(function (vote) { return vote.slot_id !== slot.id; });
+      } else if (result.data && result.data.decided) {
+        pendingResultSlotId = slot.id;
+      }
       await reloadRoom();
     } catch (err) {
       showToast(arabicError(err));
@@ -1067,19 +1096,25 @@
     }
 
     const ended = remainingMs <= 0;
-    const ownerName = playerNameBySeat(slot.seat);
-    const isOwner = !!(me && me.seat === slot.seat);
+    const holderSeat = slotHolderSeat(slot);
+    const ownerName = playerNameBySeat(holderSeat);
+    const isOwner = !!(me && me.seat === holderSeat);
     const waitingText = $('#liveWaitingText');
     const revealBtn = $('#liveRevealBtn');
+    const skipBtn = $('#liveSkipBtn');
 
     if (isOwner) {
+      if (skipBtn) {
+        skipBtn.hidden = ended;
+        skipBtn.disabled = rpcBusy;
+      }
       if (revealBtn) {
         revealBtn.hidden = !ended;
         revealBtn.disabled = rpcBusy;
       }
       if (waitingText) {
         waitingText.hidden = ended;
-        waitingText.textContent = 'انتظر انتهاء العدّاد ثم اضغط «عرض الإجابة».';
+        waitingText.textContent = 'يمكنك تخطي الوقت أو انتظار انتهاء العدّاد ثم اضغط «عرض الإجابة».';
       }
     } else if (waitingText) {
       waitingText.textContent = ended
@@ -1655,7 +1690,7 @@
           if (actionable) btn.classList.add('is-actionable');
           btn.disabled = !actionable;
 
-          const ownerName = playerNameBySeat(slot.seat);
+          const ownerName = playerNameBySeat(slotHolderSeat(slot));
           btn.appendChild(el('span', 'lslot__pts', formatNumber(slot.points)));
           btn.appendChild(el('span', 'lslot__owner', ownerName));
           const stateText = slotStateLabel(slot);
@@ -1734,9 +1769,17 @@
     hideOverlay(false);
   }
 
+  function passBadgeText(slot) {
+    const passes = Number(slot.passes) || 0;
+    if (passes <= 0) return '';
+    const holderName = playerNameBySeat(slotHolderSeat(slot));
+    return 'انتقل السؤال إلى ' + holderName + ' · المحاولة ' + (passes + 1);
+  }
+
   function buildQuestionOverlay(slot, q) {
     const meta = doorMeta(slot.door_id);
-    const ownerName = playerNameBySeat(slot.seat);
+    const holderSeat = slotHolderSeat(slot);
+    const ownerName = playerNameBySeat(holderSeat);
     const modal = liveModal;
     modal.className = 'live-modal live-modal--question';
 
@@ -1745,7 +1788,8 @@
     metaRow.appendChild(el('span', 'q-door', meta.name || slot.door_id));
     metaRow.appendChild(el('span', 'q-points', formatNumber(slot.points) + ' نقطة'));
     const ownerChip = el('span', 'q-owner', 'سؤال ' + ownerName);
-    ownerChip.dataset.owner = String(slot.seat);
+    ownerChip.id = 'liveOwnerChip';
+    ownerChip.dataset.owner = String(holderSeat);
     metaRow.appendChild(ownerChip);
     head.appendChild(metaRow);
 
@@ -1763,6 +1807,10 @@
     head.appendChild(timerBox);
 
     const body = el('div', 'live-modal__body');
+    const passBadge = el('p', 'live-pass-badge', passBadgeText(slot));
+    passBadge.id = 'livePassBadge';
+    passBadge.hidden = !passBadge.textContent;
+    body.appendChild(passBadge);
     const qText = el('h2', 'q-text', q.question || '—');
     qText.id = 'liveModalTitle';
     body.appendChild(qText);
@@ -1804,9 +1852,10 @@
       return wrap;
     }
 
+    const holderSeat = slotHolderSeat(slot);
     const voterPlayers = players.slice()
       .sort(function (a, b) { return a.seat - b.seat; })
-      .filter(function (player) { return player.seat !== slot.seat; });
+      .filter(function (player) { return player.seat !== holderSeat; });
 
     voterPlayers.forEach(function (player) {
       const vote = slotVotes.find(function (item) { return item.voter_seat === player.seat; });
@@ -1839,6 +1888,21 @@
     const modal = liveModal;
     if (!modal) return;
 
+    const holderSeat = slotHolderSeat(slot);
+    const ownerName = playerNameBySeat(holderSeat);
+
+    const ownerChip = $('#liveOwnerChip', modal);
+    if (ownerChip) {
+      ownerChip.textContent = 'سؤال ' + ownerName;
+      ownerChip.dataset.owner = String(holderSeat);
+    }
+    const passBadge = $('#livePassBadge', modal);
+    if (passBadge) {
+      const passText = passBadgeText(slot);
+      passBadge.textContent = passText;
+      passBadge.hidden = !passText;
+    }
+
     const answer = $('#liveAnswer', modal);
     const answerText = $('#liveAnswerText', modal);
     if (answer) answer.hidden = slot.state !== 'revealed';
@@ -1857,15 +1921,20 @@
     if (!foot) return;
     foot.replaceChildren();
 
-    const isOwner = !!(me && me.seat === slot.seat);
-    const ownerName = playerNameBySeat(slot.seat);
+    const isOwner = !!(me && me.seat === holderSeat);
 
     if (slot.state === 'open') {
       const row = el('div', 'live-qfoot__row');
       if (isOwner) {
-        const msg = el('p', 'live-msg', 'انتظر انتهاء العدّاد ثم اضغط «عرض الإجابة».');
+        const msg = el('p', 'live-msg', 'يمكنك تخطي الوقت أو انتظار انتهاء العدّاد ثم اضغط «عرض الإجابة».');
         msg.id = 'liveWaitingText';
         row.appendChild(msg);
+        const skipBtn = el('button', 'btn btn--ghost');
+        skipBtn.type = 'button';
+        skipBtn.id = 'liveSkipBtn';
+        skipBtn.disabled = rpcBusy;
+        skipBtn.textContent = 'تخطي الوقت';
+        row.appendChild(skipBtn);
         const revealBtn = el('button', 'btn btn--primary');
         revealBtn.type = 'button';
         revealBtn.id = 'liveRevealBtn';
@@ -1933,7 +2002,8 @@
   function buildResultOverlay(slot) {
     const q = getQuestionSafe(slot.question_id);
     const meta = doorMeta(slot.door_id);
-    const ownerName = playerNameBySeat(slot.seat);
+    const holderSeat = slotHolderSeat(slot);
+    const ownerName = playerNameBySeat(holderSeat);
     const awarded = slot.awarded === true;
     const slotVotes = votes.filter(function (vote) { return vote.slot_id === slot.id; });
     const yes = slotVotes.filter(function (vote) { return vote.verdict === true; }).length;
@@ -1947,7 +2017,7 @@
     metaRow.appendChild(el('span', 'q-door', meta.name || slot.door_id));
     metaRow.appendChild(el('span', 'q-points', formatNumber(slot.points) + ' نقطة'));
     const ownerChip = el('span', 'q-owner', 'سؤال ' + ownerName);
-    ownerChip.dataset.owner = String(slot.seat);
+    ownerChip.dataset.owner = String(holderSeat);
     metaRow.appendChild(ownerChip);
     head.appendChild(metaRow);
 
@@ -1955,6 +2025,11 @@
     const title = el('h2', 'live-modal__title', 'نتيجة الجولة');
     title.id = 'liveModalTitle';
     body.appendChild(title);
+    const passText = passBadgeText(slot);
+    if (passText) {
+      const passBadge = el('p', 'live-pass-badge', passText);
+      body.appendChild(passBadge);
+    }
 
     const resultCard = el('div', 'live-result__card ' + (awarded ? 'is-awarded' : 'is-missed'));
     const iconWrap = el('span', 'live-result__icon');
@@ -2119,6 +2194,10 @@
     }
     if (target.classList.contains('lslot') && target.dataset.slot) {
       openSlotById(target.dataset.slot);
+      return;
+    }
+    if (target.id === 'liveSkipBtn') {
+      skipActiveSlot();
       return;
     }
     if (target.id === 'liveRevealBtn') {
