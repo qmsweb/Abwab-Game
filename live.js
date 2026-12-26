@@ -1793,6 +1793,48 @@
     modal.replaceChildren(head, body, foot);
   }
 
+  function buildVotesList(slot) {
+    const slotVotes = votes.filter(function (vote) { return vote.slot_id === slot.id; });
+    const wrap = el('div', 'live-votes-list');
+    wrap.setAttribute('aria-label', 'الأصوات');
+    wrap.appendChild(el('span', 'live-votes-list__title', 'الأصوات'));
+
+    if (!slotVotes.length) {
+      wrap.appendChild(el('p', 'live-votes-list__empty', 'لم يصوّت أحد بعد'));
+      return wrap;
+    }
+
+    const voterPlayers = players.slice()
+      .sort(function (a, b) { return a.seat - b.seat; })
+      .filter(function (player) { return player.seat !== slot.seat; });
+
+    voterPlayers.forEach(function (player) {
+      const vote = slotVotes.find(function (item) { return item.voter_seat === player.seat; });
+      const row = el('div', 'live-vote-row');
+      row.dataset.seat = String(player.seat);
+
+      const name = player.name || ('لاعب ' + player.seat);
+      row.appendChild(el('span', 'live-vote-row__avatar', String(name || '؟').trim().charAt(0) || '؟'));
+      row.appendChild(el('span', 'live-vote-row__name', name));
+
+      const chip = el('span', 'live-vote-chip');
+      if (!vote) {
+        chip.classList.add('is-pending');
+        chip.textContent = 'لم يصوّت';
+      } else if (vote.verdict) {
+        chip.classList.add('is-correct');
+        chip.textContent = 'صحيحة ✓';
+      } else {
+        chip.classList.add('is-wrong');
+        chip.textContent = 'خاطئة ✗';
+      }
+      row.appendChild(chip);
+      wrap.appendChild(row);
+    });
+
+    return wrap;
+  }
+
   function syncQuestionOverlay(slot, q) {
     const modal = liveModal;
     if (!modal) return;
@@ -1850,6 +1892,7 @@
         box.appendChild(el('strong', '', 'بانتظار تصويت الآخرين (' + voted + ' / ' + needed + ')'));
         box.appendChild(el('p', 'live-msg', 'الأغلبية تمنحك النقاط، والتعادل لا يمنح نقاطًا.'));
         foot.appendChild(box);
+        foot.appendChild(buildVotesList(slot));
         return;
       }
 
@@ -1863,6 +1906,7 @@
         const remain = Math.max(0, needed - voted);
         result.appendChild(el('p', 'live-msg', remain > 0 ? 'بانتظار بقية اللاعبين…' : 'جارٍ احتساب النتيجة…'));
         foot.appendChild(result);
+        foot.appendChild(buildVotesList(slot));
         return;
       }
 
@@ -1882,6 +1926,7 @@
       actions.appendChild(yesBtn);
       actions.appendChild(noBtn);
       foot.appendChild(actions);
+      foot.appendChild(buildVotesList(slot));
     }
   }
 
@@ -1925,6 +1970,7 @@
     if (slotVotes.length) {
       resultCard.appendChild(el('p', 'live-result__votes', 'الأصوات: ' + yes + ' صحيحة · ' + no + ' خاطئة'));
     }
+    resultCard.appendChild(buildVotesList(slot));
     body.appendChild(resultCard);
 
     const qa = el('div', 'live-result__qa');
