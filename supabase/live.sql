@@ -210,7 +210,7 @@ end;
 $$;
 
 -- ============================================================
--- RPC: بدء اللعبة (المضيف فقط) — اللوحة: N لاعبين × 8 أبواب × 4 مستويات
+-- RPC: بدء اللعبة (المضيف فقط) — اللوحة: N لاعبين × (2..8) أبواب × 4 مستويات
 -- ============================================================
 
 create or replace function public.abwab_start_game(
@@ -227,6 +227,8 @@ declare
   v_room public.abwab_rooms;
   v_me public.abwab_players;
   v_players int;
+  v_doors int;
+  v_door_ids text[];
   v_item jsonb;
 begin
   select * into v_room from public.abwab_rooms where id = p_room for update;
@@ -239,7 +241,26 @@ begin
   select count(*) into v_players from public.abwab_players where room_id = p_room;
   if v_players < 2 then raise exception 'NEED_TWO_PLAYERS'; end if;
 
-  if jsonb_typeof(p_board) <> 'array' or jsonb_array_length(p_board) <> v_players * 32 then
+  if jsonb_typeof(p_board) <> 'array' then
+    raise exception 'BAD_BOARD';
+  end if;
+
+  if exists (
+    select 1
+    from jsonb_array_elements(p_board) as x
+    where nullif(btrim(coalesce(x->>'door_id', '')), '') is null
+  ) then
+    raise exception 'BAD_BOARD';
+  end if;
+
+  select coalesce(array_agg(distinct x->>'door_id'), '{}')
+    into v_door_ids
+  from jsonb_array_elements(p_board) as x;
+
+  v_doors := coalesce(array_length(v_door_ids, 1), 0);
+
+  if v_doors < 2 or v_doors > 8
+     or jsonb_array_length(p_board) <> v_players * v_doors * 4 then
     raise exception 'BAD_BOARD';
   end if;
 
@@ -259,7 +280,8 @@ begin
 
   update public.abwab_players set score = 0 where room_id = p_room;
   update public.abwab_rooms
-  set status = 'playing', started_at = now(), current_seat = 1, round_no = round_no + 1
+  set status = 'playing', started_at = now(), current_seat = 1, round_no = round_no + 1,
+      door_ids = v_door_ids
   where id = p_room
   returning * into v_room;
 

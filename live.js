@@ -14,7 +14,9 @@
   const CLOCK_KEY = 'abwab.live.clock.v1';
   const DOORS_KEY = 'abwab.live.lobbydoors.v1';
   const MAX_PLAYERS = 4;
-  const BOARD_DOORS = 8;
+  const MIN_BOARD_DOORS = 2;
+  const MAX_BOARD_DOORS = 8;
+  const BOARD_DOORS = MAX_BOARD_DOORS;
   const SVG_NS = 'http://www.w3.org/2000/svg';
 
   const ERROR_MESSAGES = {
@@ -764,8 +766,8 @@
     if (index > -1) {
       lobbyDoors.splice(index, 1);
     } else {
-      if (lobbyDoors.length >= BOARD_DOORS) {
-        showToast('يمكن اختيار 8 أبواب كحد أقصى.');
+      if (lobbyDoors.length >= MAX_BOARD_DOORS) {
+        showToast('يمكن اختيار من 2 إلى 8 أبواب فقط.');
         return;
       }
       lobbyDoors.push(id);
@@ -790,8 +792,8 @@
       showToast(ERROR_MESSAGES.NEED_TWO_PLAYERS);
       return;
     }
-    if (lobbyDoors.length !== BOARD_DOORS) {
-      showToast('اختر 8 أبواب بالضبط لبدء اللعبة.');
+    if (lobbyDoors.length < MIN_BOARD_DOORS || lobbyDoors.length > MAX_BOARD_DOORS) {
+      showToast('اختر من 2 إلى 8 أبواب لبدء اللعبة.');
       return;
     }
     if (!window.JEEM_CORE || typeof window.JEEM_CORE.pickSlots !== 'function') {
@@ -802,14 +804,14 @@
     const doors = doorsList();
     const doorIds = doors.map(function (door) { return door.id; })
       .filter(function (id) { return lobbyDoors.indexOf(id) > -1; });
-    if (doorIds.length !== BOARD_DOORS) {
+    if (doorIds.length < MIN_BOARD_DOORS || doorIds.length > MAX_BOARD_DOORS) {
       showToast('تعذّر العثور على الأبواب المختارة. أعد الاختيار.');
       return;
     }
 
     const seats = players.map(function (p) { return p.seat; }).sort(function (a, b) { return a - b; });
     const slots = window.JEEM_CORE.pickSlots(doorIds, seats);
-    if (!Array.isArray(slots) || slots.length !== seats.length * BOARD_DOORS * 4) {
+    if (!Array.isArray(slots) || slots.length !== seats.length * doorIds.length * 4) {
       showToast('تعذّر تجهيز اللوحة: بنك الأسئلة غير كافٍ.');
       return;
     }
@@ -1388,7 +1390,7 @@
     joinRow.appendChild(joinBtn);
     card.appendChild(joinRow);
 
-    card.appendChild(el('p', 'live-note', 'اختر 8 أبواب للوحة، وعدّاد 20 ثانية لكل سؤال، وصاحب السؤال يحتسب إجابته بعد الكشف.'));
+    card.appendChild(el('p', 'live-note', 'اختر من 2 إلى 8 أبواب للوحة، وعدّاد 20 ثانية لكل سؤال، وصاحب السؤال يحتسب إجابته بعد الكشف.'));
     wrap.appendChild(card);
 
     const foot = el('p', 'live-login__foot', 'اللعب فردي — الأدوار والمقاعد ثابتة من الخادم ولا يمكن تبديلها.');
@@ -1462,13 +1464,13 @@
     if (isHost()) {
       const doorsCard = el('section', 'live-card');
       const doorsHead = el('div', 'live-card__head');
-      doorsHead.appendChild(el('h2', 'live-card__title', 'اختر 8 أبواب للعب'));
-      doorsHead.appendChild(el('span', 'live-count', lobbyDoors.length + ' / ' + BOARD_DOORS));
+      doorsHead.appendChild(el('h2', 'live-card__title', 'اختر من 2 إلى 8 أبواب للعب'));
+      doorsHead.appendChild(el('span', 'live-count', 'المختار ' + lobbyDoors.length + ' · من ' + MIN_BOARD_DOORS + ' إلى ' + MAX_BOARD_DOORS));
       doorsCard.appendChild(doorsHead);
 
       const allDoors = doorsList();
       const grid = el('div', 'live-doors');
-      const atMax = lobbyDoors.length >= BOARD_DOORS;
+      const atMax = lobbyDoors.length >= MAX_BOARD_DOORS;
       allDoors.forEach(function (door) {
         const selected = lobbyDoors.indexOf(door.id) > -1;
         const locked = !selected && atMax;
@@ -1490,21 +1492,26 @@
         grid.appendChild(chip);
       });
       doorsCard.appendChild(grid);
-      doorsCard.appendChild(el('p', 'live-note', 'المطلوب 8 أبواب بالضبط. تُوزَّع الأسئلة لكل لاعب على 4 مستويات (100/200/300/400).'));
+      doorsCard.appendChild(el('p', 'live-note', 'اختر من 2 إلى 8 أبواب (الافتراضي 8). تُوزَّع الأسئلة لكل لاعب على 4 مستويات (100/200/300/400).'));
       wrap.appendChild(doorsCard);
 
       const startBox = el('div', 'live-start');
       const startBtn = el('button', 'btn btn--primary btn--lg live-btn-full');
       startBtn.type = 'button';
       startBtn.id = 'liveStartGameBtn';
-      const canStart = players.length >= 2 && lobbyDoors.length === BOARD_DOORS && !rpcBusy;
+      const canStart = players.length >= 2 &&
+        lobbyDoors.length >= MIN_BOARD_DOORS &&
+        lobbyDoors.length <= MAX_BOARD_DOORS &&
+        !rpcBusy;
       startBtn.disabled = !canStart;
       startBtn.appendChild(makeIcon('play'));
       startBtn.appendChild(el('span', '', rpcBusy ? 'جارٍ البدء…' : 'بدء اللعبة'));
       startBox.appendChild(startBtn);
       let hint = 'اللوحة ستتوزع تلقائيًا بنفس عدد اللاعبين الحاليين.';
       if (players.length < 2) hint = 'بانتظار انضمام لاعب آخر — تحتاج اللعبة إلى لاعبين على الأقل.';
-      else if (lobbyDoors.length !== BOARD_DOORS) hint = 'اختر 8 أبواب بالضبط لتفعيل زر البدء.';
+      else if (lobbyDoors.length < MIN_BOARD_DOORS || lobbyDoors.length > MAX_BOARD_DOORS) {
+        hint = 'اختر من 2 إلى 8 أبواب لتفعيل زر البدء.';
+      }
       startBox.appendChild(el('p', 'live-start__hint', hint));
       wrap.appendChild(startBox);
     } else {
@@ -1513,7 +1520,7 @@
       iconWrap.appendChild(makeIcon('clock'));
       waitCard.appendChild(iconWrap);
       waitCard.appendChild(el('h2', 'live-card__title', 'بانتظار المضيف'));
-      waitCard.appendChild(el('p', 'live-card__text', 'المضيف يختار 8 أبواب ثم يبدأ اللعبة. ستنتقل تلقائيًا إلى اللوحة عند البدء.'));
+      waitCard.appendChild(el('p', 'live-card__text', 'المضيف يختار من 2 إلى 8 أبواب ثم يبدأ اللعبة. ستنتقل تلقائيًا إلى اللوحة عند البدء.'));
       wrap.appendChild(waitCard);
     }
 

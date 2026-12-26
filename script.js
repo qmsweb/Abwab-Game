@@ -11,7 +11,7 @@
   const HISTORY_WINDOW_MS = 86400000;
   const STATE_VERSION = 6;
   const DOORS = Array.isArray(window.JEEM_DOORS) ? window.JEEM_DOORS.slice() : [];
-  const MIN_BOARD_DOORS = 3;
+  const MIN_BOARD_DOORS = 2;
   const MAX_BOARD_DOORS = 8;
   const BOARD_DOORS = 8;
 
