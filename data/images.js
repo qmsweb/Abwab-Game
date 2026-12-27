@@ -25,7 +25,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e2',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما القول المأثور الذي تدل عليه هذه الرموز: كف مفتوحة، كف ثانية؟',
       answer: 'اليد الواحدة لا تصفق',
@@ -36,7 +36,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e3',
-      difficulty: 1,
+      difficulty: 3,
       type: 'images',
       question: 'ما المثل الذي تمثله هذه الرموز: رجل يقف، بيت صغير؟',
       answer: 'الجار قبل الدار',
@@ -47,7 +47,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e4',
-      difficulty: 1,
+      difficulty: 3,
       type: 'images',
       question: 'ما القول المأثور الذي تدل عليه هذه الرموز: قطرة ماء، صخرة صماء؟',
       answer: 'القطرة تثقب الحجر',
@@ -58,7 +58,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e5',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما المثل الذي تمثله هذه الرموز: يدان تتصافحان، ذراع مفتولة؟',
       answer: 'الاتحاد قوة',
@@ -69,7 +69,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e6',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما القول المأثور الذي تدل عليه هذه الرموز: كتب متراصة، مصباح مضيء؟',
       answer: 'العلم نور',
@@ -80,7 +80,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e7',
-      difficulty: 1,
+      difficulty: 4,
       type: 'images',
       question: 'ما المثل الذي تمثله هذه الرموز: ساعة رملية، مفتاح؟',
       answer: 'الصبر مفتاح الفرج',
@@ -91,7 +91,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e8',
-      difficulty: 1,
+      difficulty: 3,
       type: 'images',
       question: 'ما القول المأثور الذي تدل عليه هذه الرموز: ساعد قوي، كأس؟',
       answer: 'من جدّ وجد',
@@ -102,7 +102,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e9',
-      difficulty: 1,
+      difficulty: 3,
       type: 'images',
       question: 'ما المثل الذي تمثله هذه الرموز: نبتة صغيرة، سنابل قمح؟',
       answer: 'من زرع حصد',
@@ -113,7 +113,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e10',
-      difficulty: 1,
+      difficulty: 3,
       type: 'images',
       question: 'ما القول المأثور الذي تدل عليه هذه الرموز: منبه، سيف؟',
       answer: 'الوقت كالسيف',
@@ -135,7 +135,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e12',
-      difficulty: 1,
+      difficulty: 3,
       type: 'images',
       question: 'ما القول المأثور الذي تدل عليه هذه الرموز: فم ينطق، مقص؟',
       answer: 'خير الكلام ما قل ودل',
@@ -216,7 +216,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e20',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما الطعام الذي يدل عليه هذا الرمز: قطعة صفراء مثقبة؟',
       answer: 'جبن',
@@ -226,17 +226,17 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e21',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
-      question: 'ما الطعام الذي يمثله هذا الرمز: قشرة بيضاوية بيضاء؟',
-      answer: 'بيضة',
+      question: "ما الطعام الذي يمثله هذا الرمز: بيضة بيضاوية بيضاء؟",
+      answer: "بيضة",
       images: [
         { emoji: '🥚', alt: 'قشرة بيضاوية بيضاء' }
       ]
     },
     {
       id: 'images-e22',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما الطعام الذي يدل عليه هذا الرمز: كوب أبيض ممتلئ؟',
       answer: 'حليب',
@@ -246,7 +246,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e23',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما الطعام الذي يمثله هذا الرمز: وعاء ذهبي لزج؟',
       answer: 'عسل',
@@ -256,7 +256,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e24',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما الطعام الذي يدل عليه هذا الرمز: حبتان خضراوان؟',
       answer: 'زيتون',
@@ -266,7 +266,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e25',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما الطعام الذي يمثله هذا الرمز: ثمرة خضراء طويلة؟',
       answer: 'خيار',
@@ -276,7 +276,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e26',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما الطعام الذي يدل عليه هذا الرمز: ثمرة برتقالية طويلة؟',
       answer: 'جزر',
@@ -286,7 +286,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e27',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما الطعام الذي يمثله هذا الرمز: كوز أصفر؟',
       answer: 'ذرة',
@@ -296,7 +296,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e28',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما الطعام الذي يدل عليه هذا الرمز: ثمرة حمراء للسلطة؟',
       answer: 'طماطم',
@@ -306,7 +306,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e29',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما الشيء الذي يمثله هذا الرمز: قرص متوهج في السماء؟',
       answer: 'شمس',
@@ -316,7 +316,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e30',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما الشيء الذي يدل عليه هذا الرمز: هلال مضيء في الليل؟',
       answer: 'قمر',
@@ -326,7 +326,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e31',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما الشيء الذي يمثله هذا الرمز: ضوء صغير في السماء؟',
       answer: 'نجمة',
@@ -336,7 +336,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e32',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما الشيء الذي يدل عليه هذا الرمز: كتلة بيضاء عائمة؟',
       answer: 'سحابة',
@@ -346,7 +346,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e33',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما الشيء الذي يمثله هذا الرمز: جذع بأوراق خضراء؟',
       answer: 'شجرة',
@@ -356,7 +356,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e34',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما الشيء الذي يدل عليه هذا الرمز: زهرة حمراء بسيقان؟',
       answer: 'وردة',
@@ -366,7 +366,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e35',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما الشيء الذي يمثله هذا الرمز: أداة تُكتب بها؟',
       answer: 'قلم',
@@ -376,7 +376,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e36',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما الشيء الذي يدل عليه هذا الرمز: صفحات بين غلافين؟',
       answer: 'كتاب',
@@ -386,7 +386,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e37',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما الشيء الذي يمثله هذا الرمز: أداة صغيرة تفتح الأقفال؟',
       answer: 'مفتاح',
@@ -396,7 +396,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e38',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما الشيء الذي يدل عليه هذا الرمز: مقعد بأرجل أربع؟',
       answer: 'كرسي',
@@ -406,7 +406,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e39',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما الشيء الذي يمثله هذا الرمز: مدخل خشبي للبيت؟',
       answer: 'باب',
@@ -416,7 +416,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e40',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما الشيء الذي يدل عليه هذا الرمز: جهاز يقيس الوقت؟',
       answer: 'ساعة',
@@ -426,7 +426,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e41',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما المكان الذي يمثله هذا الرمز: مبنى بقبة ومنارة؟',
       answer: 'مسجد',
@@ -436,7 +436,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e42',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما المكان الذي يدل عليه هذا الرمز: مبنى يتعلم فيه الطلاب؟',
       answer: 'مدرسة',
@@ -446,7 +446,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e43',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما المكان الذي يمثله هذا الرمز: مبنى يعالج فيه المرضى؟',
       answer: 'مستشفى',
@@ -456,7 +456,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e44',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما المكان الذي يدل عليه هذا الرمز: مبنى نسكن فيه؟',
       answer: 'بيت',
@@ -466,7 +466,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e45',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما المكان الذي يمثله هذا الرمز: عربة مشتريات؟',
       answer: 'سوق',
@@ -476,7 +476,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e46',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما المكان الذي يدل عليه هذا الرمز: طائرة تغادر المدرج؟',
       answer: 'مطار',
@@ -486,7 +486,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e47',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما المكان الذي يمثله هذا الرمز: رمل ومظلة شمسية؟',
       answer: 'شاطئ',
@@ -496,7 +496,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e48',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما المكان الذي يدل عليه هذا الرمز: قمة صخرية شاهقة؟',
       answer: 'جبل',
@@ -506,7 +506,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e49',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما المكان الذي يمثله هذا الرمز: أمواج زرقاء متلاطمة؟',
       answer: 'بحر',
@@ -516,7 +516,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e50',
-      difficulty: 1,
+      difficulty: 2,
       type: 'images',
       question: 'ما المكان الذي يدل عليه هذا الرمز: كثبان رملية واسعة؟',
       answer: 'صحراء',
@@ -526,7 +526,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e51',
-      difficulty: 2,
+      difficulty: 3,
       type: 'images',
       question: 'ما المثل الذي تمثله هذه الرموز: دخان متصاعد، لهب مشتعل؟',
       answer: 'لا دخان بلا نار',
@@ -537,7 +537,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e52',
-      difficulty: 2,
+      difficulty: 4,
       type: 'images',
       question: 'ما القول المأثور الذي تدل عليه هذه الرموز: سلحفاة بطيئة، درع واقٍ؟',
       answer: 'في التأني السلامة',
@@ -548,7 +548,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e53',
-      difficulty: 2,
+      difficulty: 4,
       type: 'images',
       question: 'ما المثل الذي تمثله هذه الرموز: كتاب مفتوح، كرسي فارغ؟',
       answer: 'الكتاب خير جليس',
@@ -559,7 +559,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e54',
-      difficulty: 2,
+      difficulty: 4,
       type: 'images',
       question: 'ما القول المأثور الذي تدل عليه هذه الرموز: فم مغلق، ميدالية ذهبية؟',
       answer: 'السكوت من ذهب',
@@ -570,7 +570,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e55',
-      difficulty: 2,
+      difficulty: 4,
       type: 'images',
       question: 'ما المثل الذي تمثله هذه الرموز: ميزان العدل، سهمان دائريان؟',
       answer: 'كما تدين تدان',
@@ -581,7 +581,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e56',
-      difficulty: 2,
+      difficulty: 4,
       type: 'images',
       question: 'ما القول المأثور الذي تدل عليه هذه الرموز: عصفور صغير، قبضة مغلقة، شجرة وارفة؟',
       answer: 'عصفور في اليد خير من عشرة على الشجرة',
@@ -593,7 +593,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e57',
-      difficulty: 2,
+      difficulty: 4,
       type: 'images',
       question: 'ما المثل الذي تمثله هذه الرموز: مصباح فكرة، أدوات ومطرقة؟',
       answer: 'الحاجة أم الاختراع',
@@ -604,7 +604,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e58',
-      difficulty: 2,
+      difficulty: 4,
       type: 'images',
       question: 'ما القول المأثور الذي تدل عليه هذه الرموز: دماغ، ذراع قوية؟',
       answer: 'العقل السليم في الجسم السليم',
@@ -615,7 +615,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e59',
-      difficulty: 2,
+      difficulty: 4,
       type: 'images',
       question: 'ما المثل الذي تمثله هذه الرموز: جدار من طوب، أذن؟',
       answer: 'الحيطان لها آذان',
@@ -626,7 +626,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e60',
-      difficulty: 2,
+      difficulty: 4,
       type: 'images',
       question: 'ما القول المأثور الذي تدل عليه هذه الرموز: جوهرة لامعة، كفان مبسوطتان؟',
       answer: 'القناعة كنز لا يفنى',
@@ -637,7 +637,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e61',
-      difficulty: 2,
+      difficulty: 4,
       type: 'images',
       question: 'ما المثل الذي تمثله هذه الرموز: شخصان متصافحان، سحابة مطر؟',
       answer: 'الصديق وقت الضيق',
@@ -648,7 +648,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e62',
-      difficulty: 2,
+      difficulty: 4,
       type: 'images',
       question: 'ما القول المأثور الذي تدل عليه هذه الرموز: درع حصين، كبسولة دواء؟',
       answer: 'الوقاية خير من العلاج',
@@ -659,7 +659,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e63',
-      difficulty: 2,
+      difficulty: 4,
       type: 'images',
       question: 'ما المثل الذي تمثله هذه الرموز: حصان جامح، سهم هابط؟',
       answer: 'لكل جواد كبوة',
@@ -682,15 +682,15 @@ window.JEEM_DOORS.push({
       id: 'images-e65',
       difficulty: 2,
       type: 'images',
-      question: 'ما الطعام الذي يمثله هذا الرمز: قرصان من الخبز باللحم؟',
-      answer: 'برغر',
+      question: "ما الطعام الذي يمثله هذا الرمز: قرصان من الخبز باللحم؟",
+      answer: "برغر",
       images: [
         { emoji: '🍔', alt: 'قرصان من الخبز باللحم' }
       ]
     },
     {
       id: 'images-e66',
-      difficulty: 2,
+      difficulty: 4,
       type: 'images',
       question: 'ما الطعام الذي يدل عليه هذا الرمز: لفات أرز وسمك؟',
       answer: 'سوشي',
@@ -750,7 +750,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e72',
-      difficulty: 2,
+      difficulty: 4,
       type: 'images',
       question: 'ما الطعام الذي يدل عليه هذا الرمز: قرص مقلي بحلقة؟',
       answer: 'دونات',
@@ -820,7 +820,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e79',
-      difficulty: 2,
+      difficulty: 3,
       type: 'images',
       question: 'ما الشيء الذي يمثله هذا الرمز: جهاز لالتقاط الصور؟',
       answer: 'كاميرا',
@@ -830,7 +830,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e80',
-      difficulty: 2,
+      difficulty: 3,
       type: 'images',
       question: 'ما الشيء الذي يدل عليه هذا الرمز: شيء يضيء الغرفة؟',
       answer: 'مصباح',
@@ -840,7 +840,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e81',
-      difficulty: 2,
+      difficulty: 3,
       type: 'images',
       question: 'ما الشيء الذي يمثله هذا الرمز: أداة بحدين للقص؟',
       answer: 'مقص',
@@ -850,7 +850,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e82',
-      difficulty: 2,
+      difficulty: 3,
       type: 'images',
       question: 'ما الشيء الذي يدل عليه هذا الرمز: أداة لطرق المسامير؟',
       answer: 'مطرقة',
@@ -860,7 +860,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e83',
-      difficulty: 2,
+      difficulty: 3,
       type: 'images',
       question: 'ما الشيء الذي يمثله هذا الرمز: قبة تحميك من المطر؟',
       answer: 'مظلة',
@@ -870,7 +870,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e84',
-      difficulty: 2,
+      difficulty: 3,
       type: 'images',
       question: 'ما الشيء الذي يدل عليه هذا الرمز: لباس للقدمين؟',
       answer: 'حذاء',
@@ -880,7 +880,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e85',
-      difficulty: 2,
+      difficulty: 3,
       type: 'images',
       question: 'ما الشيء الذي يمثله هذا الرمز: لباس للرأس؟',
       answer: 'قبعة',
@@ -890,7 +890,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e86',
-      difficulty: 2,
+      difficulty: 3,
       type: 'images',
       question: 'ما الشيء الذي يدل عليه هذا الرمز: زجاجتان أمام العينين؟',
       answer: 'نظارة',
@@ -900,7 +900,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e87',
-      difficulty: 2,
+      difficulty: 4,
       type: 'images',
       question: 'ما المكان الذي يمثله هذا الرمز: رفوف مليئة بالكتب؟',
       answer: 'مكتبة',
@@ -910,7 +910,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e88',
-      difficulty: 2,
+      difficulty: 4,
       type: 'images',
       question: 'ما المكان الذي يدل عليه هذا الرمز: مبنى فيه غرف للنزلاء؟',
       answer: 'فندق',
@@ -920,7 +920,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e89',
-      difficulty: 2,
+      difficulty: 4,
       type: 'images',
       question: 'ما المكان الذي يمثله هذا الرمز: مبنى للأموال والخزائن؟',
       answer: 'بنك',
@@ -930,7 +930,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e90',
-      difficulty: 2,
+      difficulty: 3,
       type: 'images',
       question: 'ما المكان الذي يدل عليه هذا الرمز: واجهة بضاعة على الرفوف؟',
       answer: 'متجر',
@@ -940,7 +940,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e91',
-      difficulty: 2,
+      difficulty: 3,
       type: 'images',
       question: 'ما المكان الذي يمثله هذا الرمز: ممر معلق فوق الماء؟',
       answer: 'جسر',
@@ -950,7 +950,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e92',
-      difficulty: 2,
+      difficulty: 3,
       type: 'images',
       question: 'ما المكان الذي يدل عليه هذا الرمز: مرميان وعشب أخضر؟',
       answer: 'ملعب',
@@ -960,7 +960,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e93',
-      difficulty: 2,
+      difficulty: 4,
       type: 'images',
       question: 'ما المكان الذي يمثله هذا الرمز: أسوار وأبراج قديمة؟',
       answer: 'قلعة',
@@ -970,7 +970,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e94',
-      difficulty: 2,
+      difficulty: 4,
       type: 'images',
       question: 'ما المكان الذي يدل عليه هذا الرمز: عجلة تدور بالمراجيح؟',
       answer: 'مدينة ملاهٍ',
@@ -980,7 +980,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e95',
-      difficulty: 2,
+      difficulty: 3,
       type: 'images',
       question: 'ما الفعل الذي تدل عليه هذه الرموز: كتاب مفتوح، عينان تقرآن؟',
       answer: 'يقرأ',
@@ -991,7 +991,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e96',
-      difficulty: 2,
+      difficulty: 3,
       type: 'images',
       question: 'ما الفعل الذي تمثله هذه الرموز: يد تمسك قلمًا، ورقة بيضاء؟',
       answer: 'يكتب',
@@ -1002,7 +1002,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e97',
-      difficulty: 2,
+      difficulty: 3,
       type: 'images',
       question: 'ما الفعل الذي تدل عليه هذه الرموز: طباخ أمام المقلاة، مقلاة على النار؟',
       answer: 'يطبخ',
@@ -1013,7 +1013,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e98',
-      difficulty: 2,
+      difficulty: 3,
       type: 'images',
       question: 'ما الفعل الذي تمثله هذه الرموز: جسد على سرير، وجه نائم؟',
       answer: 'ينام',
@@ -1024,7 +1024,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e99',
-      difficulty: 2,
+      difficulty: 3,
       type: 'images',
       question: 'ما الفعل الذي يدل عليه هذا الرمز: مركض سريع؟',
       answer: 'يجري',
@@ -1034,7 +1034,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e100',
-      difficulty: 2,
+      difficulty: 1,
       type: 'images',
       question: 'ما الفعل الذي يمثله هذا الرمز: رأس وذراعان في الماء؟',
       answer: 'يسبح',
@@ -1044,7 +1044,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e101',
-      difficulty: 3,
+      difficulty: 4,
       type: 'images',
       question: 'ما المثل الذي تمثله هذه الرموز: كتب ومصادر، قمر الليل؟',
       answer: 'من طلب العلا سهر الليالي',
@@ -1055,7 +1055,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e102',
-      difficulty: 3,
+      difficulty: 4,
       type: 'images',
       question: 'ما القول المأثور الذي تدل عليه هذه الرموز: أفعى، جحر ضيق؟',
       answer: 'لا يُلدغ المؤمن من جحر مرتين',
@@ -1066,7 +1066,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e103',
-      difficulty: 3,
+      difficulty: 4,
       type: 'images',
       question: 'ما المثل الذي تمثله هذه الرموز: كفّان متوازنان، مسطرة؟',
       answer: 'خير الأمور أوسطها',
@@ -1077,7 +1077,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e104',
-      difficulty: 3,
+      difficulty: 4,
       type: 'images',
       question: 'ما القول المأثور الذي تدل عليه هذه الرموز: وجه باكٍ، سهم، وجه مبتسم؟',
       answer: 'مصائب قوم عند قوم فوائد',
@@ -1089,7 +1089,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e105',
-      difficulty: 3,
+      difficulty: 4,
       type: 'images',
       question: 'ما المثل الذي تمثله هذه الرموز: قشرة بيضاوية، دجاجة؟',
       answer: 'بيضة اليوم خير من دجاجة الغد',
@@ -1122,7 +1122,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e108',
-      difficulty: 3,
+      difficulty: 4,
       type: 'images',
       question: 'ما القول المأثور الذي تدل عليه هذه الرموز: ميكروفون، لفيفة ورق؟',
       answer: 'لكل مقام مقال',
@@ -1133,7 +1133,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e109',
-      difficulty: 3,
+      difficulty: 4,
       type: 'images',
       question: 'ما المثل الذي تمثله هذه الرموز: أسرة، قلب؟',
       answer: 'الأقربون أولى بالمعروف',
@@ -1144,7 +1144,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e110',
-      difficulty: 3,
+      difficulty: 4,
       type: 'images',
       question: 'ما القول المأثور الذي تدل عليه هذه الرموز: كيس نقود، رسم هابط؟',
       answer: 'الطمع يقل ما جمع',
@@ -1155,7 +1155,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e111',
-      difficulty: 3,
+      difficulty: 4,
       type: 'images',
       question: 'ما المثل الذي تمثله هذه الرموز: سيف، مؤقت؟',
       answer: 'سبق السيف العذل',
@@ -1166,7 +1166,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e112',
-      difficulty: 3,
+      difficulty: 4,
       type: 'images',
       question: 'ما القول المأثور الذي تدل عليه هذه الرموز: قرد يغطي عينيه، فم ينطق؟',
       answer: 'عذر أقبح من ذنب',
@@ -1199,7 +1199,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e115',
-      difficulty: 3,
+      difficulty: 4,
       type: 'images',
       question: 'ما المثل الذي تمثله هذه الرموز: رأس مصاب، حائط؟',
       answer: 'كمن يضرب رأسه في الحائط',
@@ -1210,7 +1210,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e116',
-      difficulty: 3,
+      difficulty: 4,
       type: 'images',
       question: 'ما القول المأثور الذي تدل عليه هذه الرموز: عينان تراقبان، وجه حزين؟',
       answer: 'من راقب الناس مات غمًا',
@@ -1282,7 +1282,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e123',
-      difficulty: 3,
+      difficulty: 4,
       type: 'images',
       question: 'ما الطعام الذي يمثله هذا الرمز: خبز مطوي بحشوة؟',
       answer: 'تاكو',
@@ -1322,7 +1322,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e127',
-      difficulty: 3,
+      difficulty: 1,
       type: 'images',
       question: 'ما الحيوان الذي يمثله هذا الرمز: حشرة بأجنحة ملونة؟',
       answer: 'فراشة',
@@ -1332,7 +1332,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e128',
-      difficulty: 3,
+      difficulty: 1,
       type: 'images',
       question: 'ما الكائن الذي يدل عليه هذا الرمز: حشرة صفراء سوداء؟',
       answer: 'نحلة',
@@ -1342,7 +1342,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e129',
-      difficulty: 3,
+      difficulty: 1,
       type: 'images',
       question: 'ما الحيوان الذي يمثله هذا الرمز: مخلوق بثماني أرجل؟',
       answer: 'عنكبوت',
@@ -1352,7 +1352,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e130',
-      difficulty: 3,
+      difficulty: 1,
       type: 'images',
       question: 'ما الكائن الذي يدل عليه هذا الرمز: مفترس برأس مُلبّد؟',
       answer: 'أسد',
@@ -1362,7 +1362,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e131',
-      difficulty: 3,
+      difficulty: 1,
       type: 'images',
       question: 'ما الحيوان الذي يمثله هذا الرمز: حيوان ضخم بخرطوم؟',
       answer: 'فيل',
@@ -1372,7 +1372,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e132',
-      difficulty: 3,
+      difficulty: 1,
       type: 'images',
       question: 'ما الكائن الذي يدل عليه هذا الرمز: حيوان بحدبة يقطع الرمال؟',
       answer: 'جمل',
@@ -1402,7 +1402,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e135',
-      difficulty: 3,
+      difficulty: 1,
       type: 'images',
       question: 'ما الحيوان الذي يمثله هذا الرمز: زاحف بفك طويل؟',
       answer: 'تمساح',
@@ -1412,7 +1412,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e136',
-      difficulty: 3,
+      difficulty: 1,
       type: 'images',
       question: 'ما الكائن الذي يدل عليه هذا الرمز: زاحف يتحرك ببطء؟',
       answer: 'سلحفاة',
@@ -1422,7 +1422,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e137',
-      difficulty: 3,
+      difficulty: 1,
       type: 'images',
       question: 'ما المكان الذي يمثله هذا الرمز: أرض يحيط بها الماء؟',
       answer: 'جزيرة',
@@ -1432,7 +1432,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e138',
-      difficulty: 3,
+      difficulty: 1,
       type: 'images',
       question: 'ما المكان الذي تدل عليه هذه الرموز: أشجار كثيفة، أشجار متجاورة؟',
       answer: 'غابة',
@@ -1443,7 +1443,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e139',
-      difficulty: 3,
+      difficulty: 1,
       type: 'images',
       question: 'ما المكان الذي يمثله هذا الرمز: بيوت صغيرة متجاورة؟',
       answer: 'قرية',
@@ -1453,7 +1453,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e140',
-      difficulty: 3,
+      difficulty: 1,
       type: 'images',
       question: 'ما المكان الذي يدل عليه هذا الرمز: أبراج عالية وزحام؟',
       answer: 'مدينة',
@@ -1463,7 +1463,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e141',
-      difficulty: 3,
+      difficulty: 1,
       type: 'images',
       question: 'ما المكان الذي يمثله هذا الرمز: جرار زراعي في حقل؟',
       answer: 'مزرعة',
@@ -1473,7 +1473,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e142',
-      difficulty: 3,
+      difficulty: 1,
       type: 'images',
       question: 'ما المكان الذي يدل عليه هذا الرمز: مبنى بمداخن دخان؟',
       answer: 'مصنع',
@@ -1483,7 +1483,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e143',
-      difficulty: 3,
+      difficulty: 1,
       type: 'images',
       question: 'ما الفعل الذي تدل عليه هذه الرموز: ميكروفون، نوتة موسيقية؟',
       answer: 'يغني',
@@ -1494,7 +1494,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e144',
-      difficulty: 3,
+      difficulty: 1,
       type: 'images',
       question: 'ما الفعل الذي يمثله هذا الرمز: جسم يتحرك على الإيقاع؟',
       answer: 'يرقص',
@@ -1504,7 +1504,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e145',
-      difficulty: 3,
+      difficulty: 1,
       type: 'images',
       question: 'ما الفعل الذي يدل عليه هذا الرمز: شخص ساجد؟',
       answer: 'يصلي',
@@ -1534,7 +1534,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e148',
-      difficulty: 3,
+      difficulty: 1,
       type: 'images',
       question: 'ما الفعل الذي يمثله هذا الرمز: كاميرا بومضة؟',
       answer: 'يصور',
@@ -1544,10 +1544,10 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e149',
-      difficulty: 3,
+      difficulty: 1,
       type: 'images',
-      question: 'ما الفعل الذي تدل عليه هذه الرموز: سيارة مسرعة، دخان من العادم؟',
-      answer: 'يقود',
+      question: "ما الفعل الذي تدل عليه هذه الرموز: سيارة مسرعة، دخان من العادم؟",
+      answer: "يسرع",
       images: [
         { emoji: '🚗', alt: 'سيارة مسرعة' },
         { emoji: '💨', alt: 'دخان من العادم' }
@@ -1555,7 +1555,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e150',
-      difficulty: 3,
+      difficulty: 1,
       type: 'images',
       question: 'ما الفعل الذي يمثله هذا الرمز: دموع على خد؟',
       answer: 'يبكي',
@@ -1589,10 +1589,10 @@ window.JEEM_DOORS.push({
       id: 'images-e153',
       difficulty: 4,
       type: 'images',
-      question: 'ما المثل الذي تمثله هذه الرموز: باب، ريح؟',
-      answer: 'ذهب أدراج الرياح',
+      question: "ما القول المأثور الذي تدل عليه هذه الرموز: أدراج مكتب، ريح؟",
+      answer: "ذهب أدراج الرياح",
       images: [
-        { emoji: '🚪', alt: 'باب' },
+        { emoji: '🗄️', alt: 'أدراج مكتب' },
         { emoji: '🌬️', alt: 'ريح' }
       ]
     },
@@ -1754,7 +1754,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e168',
-      difficulty: 4,
+      difficulty: 1,
       type: 'images',
       question: 'ما الطعام الذي يدل عليه هذا الرمز: فاكهة خضراء مستديرة القاعدة؟',
       answer: 'كمثرى',
@@ -1764,7 +1764,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e169',
-      difficulty: 4,
+      difficulty: 1,
       type: 'images',
       question: 'ما الطعام الذي يمثله هذا الرمز: فاكهة خضراء بقشرة زغبية؟',
       answer: 'كيوي',
@@ -1774,7 +1774,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e170',
-      difficulty: 4,
+      difficulty: 1,
       type: 'images',
       question: 'ما الطعام الذي يدل عليه هذا الرمز: فاكهة بقشرة شوكية وتاج؟',
       answer: 'أناناس',
@@ -1784,7 +1784,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e171',
-      difficulty: 4,
+      difficulty: 1,
       type: 'images',
       question: 'ما الطعام الذي يمثله هذا الرمز: فاكهة صفراء عصيرية؟',
       answer: 'مانجو',
@@ -1794,7 +1794,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e172',
-      difficulty: 4,
+      difficulty: 1,
       type: 'images',
       question: 'ما الطعام الذي يدل عليه هذا الرمز: حبتان حمراوان بساق؟',
       answer: 'كرز',
@@ -1804,7 +1804,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e173',
-      difficulty: 4,
+      difficulty: 1,
       type: 'images',
       question: 'ما الطعام الذي يمثله هذا الرمز: فاكهة خضراء بنواة كبيرة؟',
       answer: 'أفوكادو',
@@ -1814,7 +1814,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e174',
-      difficulty: 4,
+      difficulty: 1,
       type: 'images',
       question: 'ما الطعام الذي يدل عليه هذا الرمز: قشريات بحرية مقرمشة؟',
       answer: 'جمبري',
@@ -1824,7 +1824,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e175',
-      difficulty: 4,
+      difficulty: 1,
       type: 'images',
       question: 'ما الطعام الذي يمثله هذا الرمز: ثمرة حمراء لاذعة؟',
       answer: 'فلفل حار',
@@ -1834,7 +1834,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e176',
-      difficulty: 4,
+      difficulty: 1,
       type: 'images',
       question: 'ما الطعام الذي يدل عليه هذا الرمز: فصوص بيضاء ذات رائحة نفاذة؟',
       answer: 'ثوم',
@@ -1844,7 +1844,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e177',
-      difficulty: 4,
+      difficulty: 1,
       type: 'images',
       question: 'ما الطعام الذي يمثله هذا الرمز: درنة بيضاء متعددة الطبقات؟',
       answer: 'بصل',
@@ -1854,7 +1854,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e178',
-      difficulty: 4,
+      difficulty: 3,
       type: 'images',
       question: 'ما الشيء الذي يدل عليه هذا الرمز: أداة تحدد الجهات؟',
       answer: 'بوصلة',
@@ -1864,7 +1864,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e179',
-      difficulty: 4,
+      difficulty: 3,
       type: 'images',
       question: 'ما الشيء الذي يمثله هذا الرمز: أنبوب لتقريب البعيد؟',
       answer: 'تلسكوب',
@@ -1874,7 +1874,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e180',
-      difficulty: 4,
+      difficulty: 3,
       type: 'images',
       question: 'ما الشيء الذي يدل عليه هذا الرمز: جهاز لتكبير الصغير؟',
       answer: 'مجهر',
@@ -1884,7 +1884,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e181',
-      difficulty: 4,
+      difficulty: 3,
       type: 'images',
       question: 'ما الشيء الذي يمثله هذا الرمز: قطعة تجذب الحديد؟',
       answer: 'مغناطيس',
@@ -1894,7 +1894,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e182',
-      difficulty: 4,
+      difficulty: 1,
       type: 'images',
       question: 'ما الشيء الذي يدل عليه هذا الرمز: مصدر للطاقة الكهربائية؟',
       answer: 'بطارية',
@@ -1904,7 +1904,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e183',
-      difficulty: 4,
+      difficulty: 1,
       type: 'images',
       question: 'ما الشيء الذي يمثله هذا الرمز: حلقات حديدية متصلة؟',
       answer: 'سلسلة',
@@ -1914,7 +1914,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e184',
-      difficulty: 4,
+      difficulty: 1,
       type: 'images',
       question: 'ما الشيء الذي يدل عليه هذا الرمز: وعاء بمقبض للسوائل؟',
       answer: 'دلو',
@@ -1924,7 +1924,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e185',
-      difficulty: 4,
+      difficulty: 1,
       type: 'images',
       question: 'ما الشيء الذي يمثله هذا الرمز: أداة لتنظيف الأرض؟',
       answer: 'مكنسة',
@@ -1934,7 +1934,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e186',
-      difficulty: 4,
+      difficulty: 1,
       type: 'images',
       question: 'ما الشيء الذي يدل عليه هذا الرمز: قطعة تُنتج رغوة؟',
       answer: 'صابون',
@@ -1944,7 +1944,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e187',
-      difficulty: 4,
+      difficulty: 3,
       type: 'images',
       question: 'ما الشيء الذي يمثله هذا الرمز: جبل يقذف الحمم؟',
       answer: 'بركان',
@@ -1954,17 +1954,17 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e188',
-      difficulty: 4,
+      difficulty: 3,
       type: 'images',
-      question: 'ما المكان الذي يدل عليه هذا الرمز: مرساة سفينة؟',
-      answer: 'ميناء',
+      question: "ما الشيء الذي يدل عليه هذا الرمز: أداة تُستخدم لرسوّ السفن؟",
+      answer: "مرساة",
       images: [
         { emoji: '⚓', alt: 'مرساة سفينة' }
       ]
     },
     {
       id: 'images-e189',
-      difficulty: 4,
+      difficulty: 1,
       type: 'images',
       question: 'ما المكان الذي يمثله هذا الرمز: مأوى من القماش؟',
       answer: 'خيمة',
@@ -1974,7 +1974,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e190',
-      difficulty: 4,
+      difficulty: 3,
       type: 'images',
       question: 'ما المكان الذي يدل عليه هذا الرمز: بناء شديد الارتفاع؟',
       answer: 'برج',
@@ -1984,7 +1984,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e191',
-      difficulty: 4,
+      difficulty: 1,
       type: 'images',
       question: 'ما المكان الذي يمثله هذا الرمز: مبنى ديني بصلبان؟',
       answer: 'كنيسة',
@@ -1994,7 +1994,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e192',
-      difficulty: 4,
+      difficulty: 1,
       type: 'images',
       question: 'ما المكان الذي يدل عليه هذا الرمز: قاعة للآثار واللوحات؟',
       answer: 'متحف',
@@ -2004,7 +2004,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e193',
-      difficulty: 4,
+      difficulty: 1,
       type: 'images',
       question: 'ما المكان الذي يمثله هذا الرمز: رصيف وسكة حديد؟',
       answer: 'محطة قطار',
@@ -2014,7 +2014,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e194',
-      difficulty: 4,
+      difficulty: 1,
       type: 'images',
       question: 'ما المكان الذي تدل عليه هذه الرموز: فيل ضخم، سبع مُلبّد؟',
       answer: 'حديقة حيوان',
@@ -2025,7 +2025,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e195',
-      difficulty: 4,
+      difficulty: 3,
       type: 'images',
       question: 'ما الفعل الذي يدل عليه هذا الرمز: يدان على أوتار؟',
       answer: 'يعزف على الجيتار',
@@ -2035,7 +2035,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e196',
-      difficulty: 4,
+      difficulty: 2,
       type: 'images',
       question: 'ما الفعل الذي يمثله هذا الرمز: فرشاة ولوحة ألوان؟',
       answer: 'يرسم',
@@ -2045,7 +2045,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e197',
-      difficulty: 4,
+      difficulty: 3,
       type: 'images',
       question: 'ما الفعل الذي يدل عليه هذا الرمز: هبوط من السماء بقبة؟',
       answer: 'يقفز بالمظلة',
@@ -2055,7 +2055,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e198',
-      difficulty: 4,
+      difficulty: 3,
       type: 'images',
       question: 'ما الفعل الذي يمثله هذا الرمز: انزلاق على الثلج؟',
       answer: 'يتزلج',
@@ -2065,7 +2065,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e199',
-      difficulty: 4,
+      difficulty: 2,
       type: 'images',
       question: 'ما الفعل الذي تدل عليه هذه الرموز: طوب، عامل بناء؟',
       answer: 'يبني',
@@ -2076,7 +2076,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'images-e200',
-      difficulty: 4,
+      difficulty: 2,
       type: 'images',
       question: 'ما الفعل الذي تمثله هذه الرموز: سلة غسيل، رغوة الصابون؟',
       answer: 'يغسل الملابس',

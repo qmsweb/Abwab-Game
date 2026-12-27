@@ -161,154 +161,154 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e22',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما هي عاصمة محافظة ظفار؟',
       answer: 'صلالة'
     },
     {
       id: 'oman-e23',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم البحر الذي تطل عليه سواحل عُمان من الشرق؟',
       answer: 'بحر العرب'
     },
     {
       id: 'oman-e24',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الخليج الواقع شمال شرق السلطنة؟',
       answer: 'خليج عُمان'
     },
     {
       id: 'oman-e25',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم المضيق الواقع في أقصى شمال السلطنة؟',
       answer: 'مضيق هرمز'
     },
     {
       id: 'oman-e26',
-      difficulty: 1,
+      difficulty: 3,
       type: 'text',
       question: 'كم عدد محافظات سلطنة عُمان؟',
       answer: 'إحدى عشرة محافظة'
     },
     {
       id: 'oman-e27',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الولاية المشهورة بماء الورد والرمان في محافظة الداخلية؟',
       answer: 'الجبل الأخضر'
     },
     {
       id: 'oman-e28',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الحيوان الذي يُعدّ من أبرز الحيوانات الفطرية في عُمان؟',
       answer: 'المها العربية'
     },
     {
       id: 'oman-e29',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'في أي ولاية يقع جامع السلطان قابوس الأكبر؟',
       answer: 'بوشر'
     },
     {
       id: 'oman-e30',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الصحراء الممتدة في غرب السلطنة؟',
       answer: 'الربع الخالي'
     },
     {
       id: 'oman-e31',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الرقصة الشعبية التي تُؤدى بالسيوف والطبول في المناسبات؟',
       answer: 'الرزحة'
     },
     {
       id: 'oman-e32',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الولاية المعروفة بصناعة الفخار؟',
       answer: 'بهلاء'
     },
     {
       id: 'oman-e33',
-      difficulty: 1,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم أول جامعة أُسست في سلطنة عُمان؟',
       answer: 'جامعة السلطان قابوس'
     },
     {
       id: 'oman-e34',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم أشهر أنواع التمور العُمانية؟',
       answer: 'الخلاص'
     },
     {
       id: 'oman-e35',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'أي محمية عُمانية تُعرف عالميًا بتعشيش السلاحف الخضراء؟',
       answer: 'محمية رأس الجنز'
     },
     {
       id: 'oman-e36',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما هي عاصمة محافظة الداخلية؟',
       answer: 'نزوى'
     },
     {
       id: 'oman-e37',
-      difficulty: 1,
+      difficulty: 3,
       type: 'text',
       question: 'ما هي عاصمة محافظة جنوب الباطنة؟',
       answer: 'الرستاق'
     },
     {
       id: 'oman-e38',
-      difficulty: 1,
+      difficulty: 3,
       type: 'text',
       question: 'ما هي عاصمة محافظة شمال الشرقية؟',
       answer: 'إبراء'
     },
     {
       id: 'oman-e39',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما هي عاصمة محافظة جنوب الشرقية؟',
       answer: 'صور'
     },
     {
       id: 'oman-e40',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما هي عاصمة محافظة الظاهرة؟',
       answer: 'عبري'
     },
     {
       id: 'oman-e41',
-      difficulty: 1,
+      difficulty: 3,
       type: 'text',
       question: 'ما هي عاصمة محافظة الوسطى؟',
       answer: 'هيماء'
     },
     {
       id: 'oman-e42',
-      difficulty: 1,
+      difficulty: 3,
       type: 'text',
       question: 'إلى أي محافظة عُمانية تتبع ولاية محضة؟',
       answer: 'محافظة البريمي'
     },
     {
       id: 'oman-e43',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما هي عاصمة محافظة مسندم؟',
       answer: 'خصب'
@@ -336,28 +336,28 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e47',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الطبق الذي يُدفن في تنور أرضي بعد لفّ اللحم بسعف النخيل؟',
       answer: 'الشواء العُماني'
     },
     {
       id: 'oman-e48',
-      difficulty: 1,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم المادة الجصية التقليدية المستخدمة في بناء القلاع العُمانية؟',
       answer: 'الصاروج'
     },
     {
       id: 'oman-e49',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم المدينة التي وُلد فيها السلطان قابوس؟',
       answer: 'صلالة'
     },
     {
       id: 'oman-e50',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الحرفة التي تشتهر بها ولاية مطرح إلى جانب التجارة؟',
       answer: 'صياغة الفضيات'
@@ -371,70 +371,70 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e52',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم ملك عُمان الذي عقد الصلح مع عمرو بن العاص؟',
       answer: 'الجلندى بن المستكبر'
     },
     {
       id: 'oman-e53',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم الأسرة التي حكمت عُمان قبل اليعاربة؟',
       answer: 'بنو نبهان'
     },
     {
       id: 'oman-e54',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من أول إمام لليعاربة؟',
       answer: 'ناصر بن مرشد'
     },
     {
       id: 'oman-e55',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من الإمام اليعربي الملقّب بـ«قيد الأرض»؟',
       answer: 'سيف بن سلطان'
     },
     {
       id: 'oman-e56',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من الإمام الذي بنى حصن نزوى في القرن السابع عشر؟',
       answer: 'سلطان بن سيف اليعاربي'
     },
     {
       id: 'oman-e57',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'في أي عام أُدرجت قلعة بهلاء في قائمة التراث العالمي؟',
       answer: '1987'
     },
     {
       id: 'oman-e58',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'في أي عام أُدرجت أفلاج عُمان في قائمة التراث العالمي؟',
       answer: '2006'
     },
     {
       id: 'oman-e59',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم الفلج الذي يروي نخيل ولاية نزوى؟',
       answer: 'فلج دارس'
     },
     {
       id: 'oman-e60',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'في أي ولاية يقع فلج الخطمين؟',
       answer: 'الحمراء'
     },
     {
       id: 'oman-e61',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم الفلج الشهير في ولاية الرستاق؟',
       answer: 'فلج الميسر'
@@ -455,14 +455,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e64',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم الحصن الذي يُعرف بقصر اليعاربة في بهلاء؟',
       answer: 'حصن جبرين'
     },
     {
       id: 'oman-e65',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم الكهف الشهير الواقع على هضبة سلمى جنوب مسقط والذي يُعدّ من أكبر كهوف العالم؟',
       answer: 'كهف مجلس الجن'
@@ -476,21 +476,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e67',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم الجبل الذي يقع في محافظة ظفار ويُعدّ من أعلى جبالها؟',
       answer: 'جبل سمحان'
     },
     {
       id: 'oman-e68',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم المحمية البحرية التي تضم تسع جزر قبالة سواحل ولايتي السيب وبركاء؟',
       answer: 'جزر الديمانيات'
     },
     {
       id: 'oman-e69',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم المشروب الساخن الممزوج بالهيل الذي يُقدَّم للضيوف في المجالس العُمانية؟',
       answer: 'القهوة العُمانية'
@@ -504,7 +504,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e71',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'في أي عام انضمت سلطنة عُمان إلى عضوية الأمم المتحدة؟',
       answer: '1971'
@@ -532,7 +532,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e75',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'في أي عام صدر النظام الأساسي للدولة؟',
       answer: '1996'
@@ -567,14 +567,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e80',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم الفن الغنائي الشعبي المرافق للشعر الحماسي في عُمان؟',
       answer: 'العازي'
     },
     {
       id: 'oman-e81',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'أي موقع عُماني أثري على ساحل جنوب الشرقية أُدرج في قائمة التراث العالمي عام 2018م؟',
       answer: 'قلهات'
@@ -588,10 +588,10 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e83',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
-      question: 'ما اسم الاسم الذي عُرفت به عُمان في النقوش المسمارية؟',
-      answer: 'ماجان'
+      question: "بأي اسم عُرفت عُمان في النقوش المسمارية؟",
+      answer: "ماجان"
     },
     {
       id: 'oman-e84',
@@ -602,21 +602,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e85',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من السلطان الذي تولّى الحكم بعد وفاة سعيد بن سلطان في عُمان؟',
       answer: 'ثويني بن سعيد'
     },
     {
       id: 'oman-e86',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'في أي قلعة قُتل السلطان ثويني بن سعيد؟',
       answer: 'قلعة صحار'
     },
     {
       id: 'oman-e87',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من السلطان الذي تنازل عن الحكم لابنه سعيد بن تيمور عام 1932م؟',
       answer: 'تيمور بن فيصل'
@@ -644,14 +644,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e91',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم الرقصة الشعبية التي تُؤدى في محافظة ظفار مع الطبول؟',
       answer: 'الليوا'
     },
     {
       id: 'oman-e92',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم القرية الجبلية الحجرية الشهيرة في ولاية الحمراء؟',
       answer: 'مسفاة العبريين'
@@ -665,7 +665,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e94',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم السد الكبير الواقع في ولاية دماء والطائيين؟',
       answer: 'سد وادي ضيقة'
@@ -707,70 +707,70 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e100',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم القلعتين التاريخيتين اللتين تحرسان ميناء مسقط؟',
       answer: 'قلعة الجلالي وقلعة الميراني'
     },
     {
       id: 'oman-e101',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'من العالِم العُماني مؤسس علم العروض؟',
       answer: 'الخليل بن أحمد الفراهيدي'
     },
     {
       id: 'oman-e102',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'من العالِم العُماني صاحب كتاب «جمهرة اللغة»؟',
       answer: 'ابن دريد'
     },
     {
       id: 'oman-e103',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'من مؤلف كتاب «تحفة الأعيان بسيرة أهل عُمان»؟',
       answer: 'نور الدين السالمي'
     },
     {
       id: 'oman-e104',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم المذهب الفقهي الذي يغلب على سكان عُمان؟',
       answer: 'المذهب الإباضي'
     },
     {
       id: 'oman-e105',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'من يُعدّ المؤسس الحقيقي للمذهب الإباضي في عُمان؟',
       answer: 'جابر بن زيد الأزدي'
     },
     {
       id: 'oman-e106',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'من آخر أئمة عُمان الإباضية؟',
       answer: 'غالب بن علي الهنائي'
     },
     {
       id: 'oman-e107',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'في أي عام انتهت حرب الجبل الأخضر؟',
       answer: '1959'
     },
     {
       id: 'oman-e108',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'في أي عام بدأت الثورة المسلحة في ظفار؟',
       answer: '1965'
     },
     {
       id: 'oman-e109',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'في أي عام وُقّعت معاهدة السيب بين السلطنة والإمامة؟',
       answer: '1920'
@@ -805,7 +805,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e114',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'في أي عام استرد العُمانيون مسقط من البرتغاليين؟',
       answer: '1650'
@@ -833,7 +833,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e118',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم المبعوث العُماني الذي وصل إلى الولايات المتحدة عام 1840م في عهد السيد سعيد بن سلطان؟',
       answer: 'أحمد بن نعمان الكعبي'
@@ -847,14 +847,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e120',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'في أي عام أُبرمت أول معاهدة بين عُمان وبريطانيا؟',
       answer: '1798'
     },
     {
       id: 'oman-e121',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم المفتي العام لسلطنة عُمان؟',
       answer: 'أحمد بن حمد الخليلي'
@@ -868,7 +868,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e123',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم المدينة الساحلية التي باعتها عُمان لباكستان عام 1958م؟',
       answer: 'جوادر'
@@ -882,14 +882,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e125',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم الولاية التي تقع في أقصى شمال محافظة مسندم؟',
       answer: 'خصب'
     },
     {
       id: 'oman-e126',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم الجبل الذي يفصل سهل الباطنة عن محافظة الداخلية؟',
       answer: 'جبال الحجر'
@@ -903,7 +903,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e128',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'من السلطان الذي أهدى سفينة «سلطانة» إلى بريطانيا؟',
       answer: 'سعيد بن سلطان'
@@ -938,14 +938,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e133',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم أكبر مسجد في سلطنة عُمان؟',
       answer: 'جامع السلطان قابوس الأكبر'
     },
     {
       id: 'oman-e134',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم الولاية التي تقع فيها «عين الكسفة»؟',
       answer: 'نخل'
@@ -987,28 +987,28 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e140',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم القرية التابعة لولاية نزوى والمشهورة بينابيع الماء؟',
       answer: 'بركة الموز'
     },
     {
       id: 'oman-e141',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'في أي عام تولّى السلطان برغش بن سعيد الحكم في زنجبار؟',
       answer: '1870'
     },
     {
       id: 'oman-e142',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم الليمون المجفف المستخدم في الطبخ العُماني؟',
       answer: 'اللومي'
     },
     {
       id: 'oman-e143',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم البهار الذي يُعطي الحلوى العُمانية لونها الأصفر؟',
       answer: 'الزعفران'
@@ -1022,7 +1022,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e145',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'في أي عام وُلد السلطان قابوس بن سعيد؟',
       answer: '1940'
@@ -1043,10 +1043,10 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e148',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
-      question: 'ما اسم الطقس الموسمي الذي تشتهر به صلالة في فصل الصيف؟',
-      answer: 'الخريف'
+      question: "ما اسم الموسم المطري الذي تشتهر به صلالة في فصل الصيف؟",
+      answer: "الخريف"
     },
     {
       id: 'oman-e149',
@@ -1057,7 +1057,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e150',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'في أي عام توفي السلطان سعيد بن تيمور في المنفى؟',
       answer: '1972'
@@ -1071,14 +1071,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e152',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم السلطان الذي حكم زنجبار بعد سعيد بن سلطان؟',
       answer: 'ماجد بن سعيد'
     },
     {
       id: 'oman-e153',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم القلعة البرتغالية الواقعة على الصخرة الشرقية لميناء مسقط؟',
       answer: 'قلعة الجلالي'
@@ -1092,7 +1092,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e155',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم مجموعة الجزر الواقعة قبالة سواحل محافظة الوسطى؟',
       answer: 'جزر الحلانيات'
@@ -1106,7 +1106,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e157',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم الولاية التي يقع فيها وادي مستل؟',
       answer: 'نخل'
@@ -1127,14 +1127,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e160',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم السلطان الذي بُني في عهده «بيت العجائب» في زنجبار؟',
       answer: 'برغش بن سعيد'
     },
     {
       id: 'oman-e161',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'في أي عام أُطيح بسلطان زنجبار في ثورة مسلحة؟',
       answer: '1964'
@@ -1155,56 +1155,56 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e164',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'من الفقيه العُماني صاحب كتاب «بيان الشرع»؟',
       answer: 'محمد بن إبراهيم الكندي'
     },
     {
       id: 'oman-e165',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'في أي عام افتُتح مبنى مطار مسقط الدولي الجديد؟',
       answer: '2018'
     },
     {
       id: 'oman-e166',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'في أي عام استضافت مسقط كأس الخليج العربي للمرة الأولى؟',
       answer: '2009'
     },
     {
       id: 'oman-e167',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم الولاية التي تقع فيها محمية رأس الجنز؟',
       answer: 'صور'
     },
     {
       id: 'oman-e168',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم الولاية التي يقع فيها مطار مسقط الدولي؟',
       answer: 'السيب'
     },
     {
       id: 'oman-e169',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم الولاية التي يقع فيها حي القرم؟',
       answer: 'بوشر'
     },
     {
       id: 'oman-e170',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم الموقع الأثري العُماني الشهير بالمقابر الخلوية في ولاية عبري؟',
       answer: 'بات'
     },
     {
       id: 'oman-e171',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم السلطان الذي وقّع معاهدة السيب مع الإمامة؟',
       answer: 'تيمور بن فيصل'
@@ -1232,14 +1232,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e175',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'في أي عام افتُتحت دار الأوبرا السلطانية في مسقط؟',
       answer: '2011'
     },
     {
       id: 'oman-e176',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم المصرف الذي يُصدر الريال العُماني؟',
       answer: 'البنك المركزي العُماني'
@@ -1253,49 +1253,49 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e178',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم أعلى قمة في محافظة مسندم؟',
       answer: 'جبل حاريم'
     },
     {
       id: 'oman-e179',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم الولاية التي يقع فيها سد وادي ضيقة؟',
       answer: 'دماء والطائيين'
     },
     {
       id: 'oman-e180',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم الولاية التي يقع فيها حصن جبرين؟',
       answer: 'بهلاء'
     },
     {
       id: 'oman-e181',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم الولاية التي تقع في أقصى جنوب محافظة مسقط؟',
       answer: 'قريات'
     },
     {
       id: 'oman-e182',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم الولاية الواقعة قرب الحدود اليمنية في أقصى جنوب محافظة ظفار؟',
       answer: 'ضلكوت'
     },
     {
       id: 'oman-e183',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم الولاية الواقعة في شمال محافظة ظفار والمشهورة بسباقات الهجن؟',
       answer: 'ثمريت'
     },
     {
       id: 'oman-e184',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم الكهف الشهير في ولاية الحمراء؟',
       answer: 'كهف الهوتة'
@@ -1330,42 +1330,42 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e189',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم الجيب الإماراتي الواقع داخل ولاية مدحاء؟',
       answer: 'النحوة'
     },
     {
       id: 'oman-e190',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم القلعة الضخمة المطلة على سوق ولاية نزوى؟',
       answer: 'قلعة نزوى'
     },
     {
       id: 'oman-e191',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم الولاية التي يقع فيها ميناء السلطان قابوس؟',
       answer: 'مطرح'
     },
     {
       id: 'oman-e192',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم الولاية التي تقع فيها قرية الخوض؟',
       answer: 'السيب'
     },
     {
       id: 'oman-e193',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم أكبر محافظة عُمانية من حيث المساحة؟',
       answer: 'ظفار'
     },
     {
       id: 'oman-e194',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'من السلطان الذي حكم عُمان في الفترة من 1888 إلى 1913م؟',
       answer: 'فيصل بن تركي'
@@ -1386,28 +1386,28 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'oman-e197',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم القصر السلطاني الشهير في مسقط؟',
       answer: 'قصر العلم'
     },
     {
       id: 'oman-e198',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'في أي محافظة عُمانية يقع ميناء صحار؟',
       answer: 'شمال الباطنة'
     },
     {
       id: 'oman-e199',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'في أي محافظة عُمانية يقع ميناء الدقم؟',
       answer: 'الوسطى'
     },
     {
       id: 'oman-e200',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'من السلطان الذي حكم عُمان منذ عام 1932م حتى عام 1970م؟',
       answer: 'سعيد بن تيمور'

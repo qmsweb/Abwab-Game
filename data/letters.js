@@ -49,28 +49,28 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'letters-e6',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'كم حرفًا في كلمة «نار»؟',
       answer: 'ثلاثة حروف'
     },
     {
       id: 'letters-e7',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما عدد الحروف التي تتكون منها كلمة «ماء»؟',
       answer: 'ثلاثة'
     },
     {
       id: 'letters-e8',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من كم حرف تتكون كلمة «جبل»؟',
       answer: '3 أحرف'
     },
     {
       id: 'letters-e9',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'كم عدد حروف كلمة «كتاب»؟',
       answer: 'أربعة أحرف'
@@ -364,28 +364,28 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'letters-e51',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'كم حرفًا في كلمة «غرفة»؟',
       answer: 'أربعة حروف'
     },
     {
       id: 'letters-e52',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'ما عدد الحروف التي تتكون منها كلمة «ساعة»؟',
       answer: 'أربعة'
     },
     {
       id: 'letters-e53',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'من كم حرف تتكون كلمة «رغيف»؟',
       answer: '4 أحرف'
     },
     {
       id: 'letters-e54',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'كم حرفًا في كلمة «دراجة»؟',
       answer: 'خمسة حروف'
@@ -504,42 +504,42 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'letters-e71',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الحرف الناقص لتكتمل كلمة «ناف_ة»؟',
       answer: 'الذال'
     },
     {
       id: 'letters-e72',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الحرف الناقص لتكتمل كلمة «مكت_ة»؟',
       answer: 'الباء'
     },
     {
       id: 'letters-e73',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الحرف الناقص لتكتمل كلمة «مل_قة»؟',
       answer: 'العين'
     },
     {
       id: 'letters-e74',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الحرف الناقص لتكتمل كلمة «سل_ان»؟',
       answer: 'الطاء'
     },
     {
       id: 'letters-e75',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الحرف الناقص لتكتمل كلمة «س_ارة»؟',
       answer: 'الياء'
     },
     {
       id: 'letters-e76',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الحرف الناقص لتكتمل كلمة «_ديقة»؟',
       answer: 'الحاء'
@@ -560,7 +560,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'letters-e79',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما الحرف الثاني والعشرون في الترتيب الهجائي؟',
       answer: 'الكاف'
@@ -574,133 +574,133 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'letters-e81',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما الحرف السادس والعشرون في الترتيب الهجائي؟',
       answer: 'الهاء'
     },
     {
       id: 'letters-e82',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما الحرف الخامس عشر في الترتيب الهجائي؟',
       answer: 'الضاد'
     },
     {
       id: 'letters-e83',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما الحرف العشرون في الترتيب الهجائي؟',
       answer: 'الفاء'
     },
     {
       id: 'letters-e84',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما الحرف الخامس والعشرون في الترتيب الهجائي؟',
       answer: 'النون'
     },
     {
       id: 'letters-e85',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الكلمة التي تتكوّن من الحروف (س - ر - د) وتعني ما يُدرَّس في المدرسة؟',
       answer: 'درس'
     },
     {
       id: 'letters-e86',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الكلمة التي تتكوّن من الحروف (ق - ر - ب) وتعني وميضًا يلمع في السماء عند المطر؟',
       answer: 'برق'
     },
     {
       id: 'letters-e87',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الكلمة التي تتكوّن من الحروف (ر - ه - ز) وتعني نباتًا جميلًا متفتح الأوراق؟',
       answer: 'زهر'
     },
     {
       id: 'letters-e88',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الكلمة التي تتكوّن من الحروف (ر - ج - ش) وتعني نباتًا له جذع وأوراق؟',
       answer: 'شجر'
     },
     {
       id: 'letters-e89',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الكلمة التي تتكوّن من الحروف (ط - ر - ق) وتعني ماء المطر المتساقط من السماء؟',
       answer: 'قطر'
     },
     {
       id: 'letters-e90',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الكلمة التي تتكوّن من الحروف (ل - م - ر) وتعني حبّات دقيقة تغطي الصحراء؟',
       answer: 'رمل'
     },
     {
       id: 'letters-e91',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الكلمة التي تتكوّن من الحروف (ج - ا - ت) وتعني ما يوضع على الرأس في المناسبات؟',
       answer: 'تاج'
     },
     {
       id: 'letters-e92',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الكلمة التي تتكوّن من الحروف (ب - ل - ق) وتعني العضو الذي ينبض في الصدر؟',
       answer: 'قلب'
     },
     {
       id: 'letters-e93',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الكلمة التي تدل على مفرد «مصابيح»؟',
       answer: 'مصباح'
     },
     {
       id: 'letters-e94',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الكلمة التي تدل على جمع «دراجة»؟',
       answer: 'دراجات'
     },
     {
       id: 'letters-e95',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الكلمة التي تدل على مفرد «حدائق»؟',
       answer: 'حديقة'
     },
     {
       id: 'letters-e96',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الكلمة التي تدل على جمع «مهندس»؟',
       answer: 'مهندسون'
     },
     {
       id: 'letters-e97',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الكلمة التي تدل على مفرد «سلاطين»؟',
       answer: 'سلطان'
     },
     {
       id: 'letters-e98',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الكلمة التي تدل على جمع «كتاب»؟',
       answer: 'كتب'
     },
     {
       id: 'letters-e99',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الكلمة التي تدل على مفرد «قرى»؟',
       answer: 'قرية'
@@ -714,21 +714,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'letters-e101',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'كم عدد حروف كلمة «المملكة»؟',
       answer: 'سبعة أحرف'
     },
     {
       id: 'letters-e102',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'كم حرفًا في كلمة «السفينة»؟',
       answer: 'سبعة حروف'
     },
     {
       id: 'letters-e103',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما عدد الحروف التي تتكون منها كلمة «الرياضة»؟',
       answer: 'سبعة'
@@ -896,98 +896,98 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'letters-e127',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'أي كلمة تأتي أولًا في الترتيب الهجائي: «سحاب» أم «شجر»؟',
       answer: 'سحاب'
     },
     {
       id: 'letters-e128',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'أي كلمة تأتي أولًا في الترتيب الهجائي: «نهر» أم «نمل»؟',
       answer: 'نمل'
     },
     {
       id: 'letters-e129',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'أي كلمة تأتي أولًا في الترتيب الهجائي: «عين» أم «علم»؟',
       answer: 'علم'
     },
     {
       id: 'letters-e130',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'أي كلمة تأتي أولًا في الترتيب الهجائي: «قلم» أم «قلب»؟',
       answer: 'قلب'
     },
     {
       id: 'letters-e131',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الكلمة التي تتكوّن من الحروف (ر - ط - م) وتعني ما ينزل من السماء في الشتاء؟',
       answer: 'مطر'
     },
     {
       id: 'letters-e132',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الكلمة التي تتكوّن من الحروف (ع - ر - ز) وتعني ما ينبت في الحقل؟',
       answer: 'زرع'
     },
     {
       id: 'letters-e133',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الكلمة التي تتكوّن من الحروف (ح - ر - ف) وتعني شعور الإنسان عند السرور؟',
       answer: 'فرح'
     },
     {
       id: 'letters-e134',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الكلمة التي تتكوّن من الحروف (ك - م - س) وتعني كائنًا يعيش في الماء؟',
       answer: 'سمك'
     },
     {
       id: 'letters-e135',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الكلمة التي تتكوّن من الحروف (ة - ب - ي - ق - ح) وتعني ما يحمل فيه الطالب كتبه؟',
       answer: 'حقيبة'
     },
     {
       id: 'letters-e136',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الكلمة التي تتكوّن من الحروف (ة - ب - ت - ك - م) وتعني مكانًا نستعير منه الكتب؟',
       answer: 'مكتبة'
     },
     {
       id: 'letters-e137',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الكلمة التي تتكوّن من الحروف (ة - ر - ا - ي - س) وتعني مركبة تسير على أربع عجلات؟',
       answer: 'سيارة'
     },
     {
       id: 'letters-e138',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الكلمة التي تتكوّن من الحروف (ة - ر - ئ - ا - ط) وتعني مركبة تطير في السماء؟',
       answer: 'طائرة'
     },
     {
       id: 'letters-e139',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الكلمة الناتجة عن عكس حروف كلمة «بحر»؟',
       answer: 'رحب'
     },
     {
       id: 'letters-e140',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الكلمة الناتجة عن عكس حروف كلمة «حبر»؟',
       answer: 'ربح'
@@ -1008,21 +1008,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'letters-e143',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الكلمة الناتجة عن عكس حروف كلمة «درب»؟',
       answer: 'برد'
     },
     {
       id: 'letters-e144',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الكلمة الناتجة عن عكس حروف كلمة «ليل»؟',
       answer: 'ليل'
     },
     {
       id: 'letters-e145',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الكلمة التي تدل على مفرد «مفاتيح»؟',
       answer: 'مفتاح'
@@ -1036,7 +1036,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'letters-e147',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الكلمة التي تدل على مفرد «دراجات»؟',
       answer: 'دراجة'
@@ -1050,7 +1050,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'letters-e149',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الكلمة التي تدل على مفرد «رجال»؟',
       answer: 'رجل'
@@ -1064,7 +1064,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'letters-e151',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'من كم حرف تتكون كلمة «الجامعات»؟',
       answer: '8 أحرف'
@@ -1151,7 +1151,7 @@ window.JEEM_DOORS.push({
       difficulty: 4,
       type: 'text',
       question: 'كم حرفًا منقوطًا في كلمة «سلم»؟',
-      answer: 'لا حرف منقوط'
+      answer: "حرف واحد (السين)"
     },
     {
       id: 'letters-e164',
@@ -1386,28 +1386,28 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'letters-e197',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما الحرف المشترك بين كلمتي «قلم» و«ورق»؟',
       answer: 'القاف'
     },
     {
       id: 'letters-e198',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما الحرف المشترك بين كلمتي «ضفدع» و«ضرس»؟',
       answer: 'الضاد'
     },
     {
       id: 'letters-e199',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما الحرف المشترك بين كلمتي «زهرة» و«زيتون»؟',
       answer: 'الزاي'
     },
     {
       id: 'letters-e200',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما الحرف المشترك بين كلمتي «كأس» و«كتاب»؟',
       answer: 'الكاف'

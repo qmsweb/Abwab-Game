@@ -29,7 +29,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e3',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: "ما الغاز الأكثر وفرة في الغلاف الجوي للأرض؟",
       answer: "النيتروجين"
@@ -45,7 +45,7 @@ window.JEEM_DOORS.push({
       id: 'science-e5',
       difficulty: 1,
       type: 'text',
-      question: "ما أطول حيوان على وجه الأرض؟",
+      question: "ما أطول حيوان بري على وجه الأرض؟",
       answer: "الزرافة"
     },
     {
@@ -57,7 +57,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e7',
-      difficulty: 1,
+      difficulty: 3,
       type: 'text',
       question: "كم عدد عظام جسم الإنسان البالغ؟",
       answer: "206"
@@ -71,7 +71,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e9',
-      difficulty: 1,
+      difficulty: 3,
       type: 'text',
       question: "ما العضو الذي يفرز الأنسولين في جسم الإنسان؟",
       answer: "البنكرياس"
@@ -162,14 +162,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e22',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: "ما الرمز الكيميائي لعنصر الحديد؟",
       answer: "Fe"
     },
     {
       id: 'science-e23',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: "ما وحدة قياس الكتلة الأساسية في النظام الدولي للوحدات؟",
       answer: "الكيلوغرام"
@@ -274,7 +274,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e38',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: "ما الظاهرة التي تحجب فيها الأرض ضوء الشمس عن القمر؟",
       answer: "الخسوف"
@@ -295,7 +295,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e41',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: "ما وحدة قياس القدرة الكهربائية؟",
       answer: "الواط"
@@ -316,21 +316,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e44',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: "ما المادة التي تُصنع منها أقلام الرصاص؟",
       answer: "الغرافيت"
     },
     {
       id: 'science-e45',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: "ما الظاهرة التي يقع فيها القمر بين الشمس والأرض؟",
       answer: "الكسوف"
     },
     {
       id: 'science-e46',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: "ما العضو الذي يُنتج خلايا الدم الحمراء في جسم الإنسان؟",
       answer: "نخاع العظم"
@@ -339,8 +339,8 @@ window.JEEM_DOORS.push({
       id: 'science-e47',
       difficulty: 1,
       type: 'text',
-      question: "ما الحيوان الذي يتحول من شرنقة إلى فراشة؟",
-      answer: "الفراشة"
+      question: "ما الطور الذي يسبق خروج الفراشة من الشرنقة؟",
+      answer: "اليسروع (اليرقة)"
     },
     {
       id: 'science-e48',
@@ -365,7 +365,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e51',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: "ما العنصر الكيميائي الذي رمزه K؟",
       answer: "البوتاسيوم"
@@ -393,14 +393,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e55',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: "ما أكبر قمر في المجموعة الشمسية؟",
       answer: "غانيميد"
     },
     {
       id: 'science-e56',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: "ما جزيء نقل الرسائل الوراثية من النواة إلى الريبوسوم؟",
       answer: "الرنا الرسول"
@@ -435,280 +435,280 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e61',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "ما الخلايا التي تنقل الإشارات في الجهاز العصبي؟",
       answer: "العصبونات"
     },
     {
       id: 'science-e62',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "ما الشركة التي طوّرت نظام أندرويد؟",
       answer: "جوجل"
     },
     {
       id: 'science-e63',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: "ما العملية التي تفقد فيها الذرة إلكتروناتها؟",
       answer: "الأكسدة"
     },
     {
       id: 'science-e64',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "ما الجهاز المستخدم لقياس الضغط الجوي؟",
       answer: "البارومتر"
     },
     {
       id: 'science-e65',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: "ما وحدة قياس الشحنة الكهربائية؟",
       answer: "الكولوم"
     },
     {
       id: 'science-e66',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: "ما أكبر شريان في جسم الإنسان؟",
       answer: "الأبهر"
     },
     {
       id: 'science-e67',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "ما نوع التفاعل الكيميائي الذي يمتص الحرارة؟",
       answer: "تفاعل ماص للحرارة"
     },
     {
       id: 'science-e68',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "ما العنصر الكيميائي الأكثر وفرة في الغلاف الجوي للأرض؟",
       answer: "النيتروجين"
     },
     {
       id: 'science-e69',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: "ما أحد قمري كوكب المريخ؟",
       answer: "فوبوس"
     },
     {
       id: 'science-e70',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "ما الطبقة الصلبة الخارجية للأرض؟",
       answer: "القشرة الأرضية"
     },
     {
       id: 'science-e71',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "ما القانون القائل إن كتلة المواد المتفاعلة تساوي كتلة المواد الناتجة؟",
       answer: "قانون حفظ الكتلة"
     },
     {
       id: 'science-e72',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "ما العنصر الذي رمزه Cl؟",
       answer: "الكلور"
     },
     {
       id: 'science-e73',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "ما وحدة الوراثة الأساسية؟",
       answer: "الجين"
     },
     {
       id: 'science-e74',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: "ما الغدة التي تفرز هرمون النمو؟",
       answer: "الغدة النخامية"
     },
     {
       id: 'science-e75',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "ما وحدة قياس الضغط في النظام الدولي للوحدات؟",
       answer: "الباسكال"
     },
     {
       id: 'science-e76',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "من صاحب قانون الجذب العام؟",
       answer: "إسحاق نيوتن"
     },
     {
       id: 'science-e77',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "ما أصغر كواكب المجموعة الشمسية؟",
       answer: "عطارد"
     },
     {
       id: 'science-e78',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "ما الخلايا المسؤولة عن الدفاع عن الجسم؟",
       answer: "كريات الدم البيضاء"
     },
     {
       id: 'science-e79',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: "ما النسيج الذي يربط العضلات بالعظام؟",
       answer: "الوتر"
     },
     {
       id: 'science-e80',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "ما المقياس المستخدم للتعبير عن حموضة المحلول؟",
       answer: "الأس الهيدروجيني"
     },
     {
       id: 'science-e81',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: "ما فصيلة الدم التي تُعد المانح العام؟",
       answer: "O سالب"
     },
     {
       id: 'science-e82',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "ما المرض الناتج عن نقص هرمون الإنسولين؟",
       answer: "السكري"
     },
     {
       id: 'science-e83',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "ما أول عنصر في الجدول الدوري؟",
       answer: "الهيدروجين"
     },
     {
       id: 'science-e84',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "ما الصبغة التي تمنح الدم لونه الأحمر؟",
       answer: "الهيموغلوبين"
     },
     {
       id: 'science-e85',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "ما الجهاز الذي يحول الطاقة الحركية إلى كهربائية في السيارة؟",
       answer: "المولد"
     },
     {
       id: 'science-e86',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "ما الفيتامين المعروف باسم حمض الأسكوربيك؟",
       answer: "فيتامين ج"
     },
     {
       id: 'science-e87',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: "ما كمية المادة التي تحتوي على عدد أفوجادرو من الجسيمات؟",
       answer: "المول"
     },
     {
       id: 'science-e88',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "من العالم الذي اكتشف قوانين الوراثة من تجاربه على نبات البازلاء؟",
       answer: "غريغور مندل"
     },
     {
       id: 'science-e89',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: "ما الجهاز الذي يقيس شدة التيار الكهربائي؟",
       answer: "الأميتر"
     },
     {
       id: 'science-e90',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "ما أول قمر اصطناعي أُطلق إلى الفضاء؟",
       answer: "سبوتنيك 1"
     },
     {
       id: 'science-e91',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "من أول إنسان دار حول الأرض في الفضاء؟",
       answer: "يوري غاغارين"
     },
     {
       id: 'science-e92',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "ما المكوّن الذي يحفظ البيانات بشكل دائم في الحاسوب؟",
       answer: "القرص الصلب"
     },
     {
       id: 'science-e93',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "ما العنصر الذي يُعد أساس الكيمياء العضوية؟",
       answer: "الكربون"
     },
     {
       id: 'science-e94',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "ما الحمض الموجود في الخل؟",
       answer: "حمض الخليك"
     },
     {
       id: 'science-e95',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
-      question: "ما وحدة قياس شدة الصوت؟",
+      question: "ما الوحدة الشائعة للتعبير عن مستوى شدة الصوت؟",
       answer: "الديسيبل"
     },
     {
       id: 'science-e96',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: "ما الغدة التي تفرز هرمون الأدرينالين؟",
       answer: "الغدة الكظرية"
     },
     {
       id: 'science-e97',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: "ما الكوكب الذي أُعيد تصنيفه كوكبًا قزمًا عام 2006؟",
       answer: "بلوتو"
     },
     {
       id: 'science-e98',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: "ما الجهاز المستخدم لقياس سرعة الرياح؟",
       answer: "الأنيمومتر"
     },
     {
       id: 'science-e99',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: "ما العملية التي يتحول فيها النيتروجين الجوي إلى مركبات يستفيد منها النبات؟",
       answer: "تثبيت النيتروجين"
     },
     {
       id: 'science-e100',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: "ما العضو الذي يخزّن البول في الجسم؟",
       answer: "المثانة"
@@ -718,18 +718,18 @@ window.JEEM_DOORS.push({
       difficulty: 3,
       type: 'text',
       question: "ما وحدة قياس الحث المغناطيسي؟",
-      answer: "التسلَا"
+      answer: "التسلا"
     },
     {
       id: 'science-e102',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: "من صاحب مبدأ عدم التأكد في ميكانيكا الكم؟",
       answer: "فيرنر هايزنبرغ"
     },
     {
       id: 'science-e103',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: "من العالم الذي أثبت وجود النواة بتجربة الرقاقة الذهبية؟",
       answer: "إرنست رذرفورد"
@@ -743,21 +743,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e105',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: "من العالمة التي فازت بنوبل في الفيزياء والكيمياء؟",
       answer: "ماري كوري"
     },
     {
       id: 'science-e106',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: "من صاحب أول جدول دوري للعناصر؟",
       answer: "ديمتري مندليف"
     },
     {
       id: 'science-e107',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: "ما الوحدة البنائية للبروتين؟",
       answer: "الأحماض الأمينية"
@@ -778,7 +778,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e110',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: "ما الرقم الهيدروجيني للماء النقي عند 25 درجة مئوية؟",
       answer: "7"
@@ -806,7 +806,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e114',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: "من مكتشف الأشعة السينية؟",
       answer: "فيلهلم رونتغن"
@@ -841,21 +841,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e119',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: "ما قيمة الصفر المطلق بالدرجة المئوية؟",
       answer: "273.15 تحت الصفر"
     },
     {
       id: 'science-e120',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: "ما عدد أفوجادرو تقريبًا؟",
       answer: "6.022 × 10²³"
     },
     {
       id: 'science-e121',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: "ما الجسيم الذي ينقل القوة النووية الضعيفة؟",
       answer: "البوزونان W وZ"
@@ -869,7 +869,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e123',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: "من تنبأ بوجود الموجات الكهرومغناطيسية؟",
       answer: "جيمس كليرك ماكسويل"
@@ -883,21 +883,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e125',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: "من صاحب قانون العلاقة بين الجهد والتيار والمقاومة؟",
       answer: "جورج أوم"
     },
     {
       id: 'science-e126',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: "من صاحب قانون القوة بين الشحنات الكهربائية؟",
       answer: "شارل كولوم"
     },
     {
       id: 'science-e127',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: "من صاحب قانون الحث الكهرومغناطيسي؟",
       answer: "مايكل فاراداي"
@@ -911,14 +911,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e129',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: "من مكتشف فصائل الدم A وB وO؟",
       answer: "كارل لاندشتاينر"
     },
     {
       id: 'science-e130',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: "كم عدد الكروموسومات في خلية جسم الإنسان؟",
       answer: "46"
@@ -934,26 +934,26 @@ window.JEEM_DOORS.push({
       id: 'science-e132',
       difficulty: 3,
       type: 'text',
-      question: "كم عدد الفقرات في العمود الفقري للإنسان البالغ؟",
-      answer: "33"
+      question: "كم عدد الفقرات في العمود الفقري للإنسان؟",
+      answer: "33 فقرة"
     },
     {
       id: 'science-e133',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: "كم عدد الأسنان الدائمة عند الإنسان البالغ؟",
       answer: "32"
     },
     {
       id: 'science-e134',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: "ما أكبر عضلة في جسم الإنسان؟",
       answer: "الألوية الكبرى"
     },
     {
       id: 'science-e135',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: "من العالم الذي اقترح فكرة تكمية الطاقة؟",
       answer: "ماكس بلانك"
@@ -967,14 +967,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e137',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: "ما وحدة قياس المسافات بين النجوم؟",
       answer: "السنة الضوئية"
     },
     {
       id: 'science-e138',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: "ما أعمق نقطة معروفة في محيطات الأرض؟",
       answer: "خندق ماريانا"
@@ -988,21 +988,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e140',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: "من مخترع الهاتف؟",
       answer: "ألكسندر غراهام بيل"
     },
     {
       id: 'science-e141',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: "من أول من شاهد البكتيريا بالمجهر؟",
       answer: "أنطوني فان ليفينهوك"
     },
     {
       id: 'science-e142',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: "في أي منظمة يقع مصادم الهادرونات الكبير؟",
       answer: "سيرن"
@@ -1011,7 +1011,7 @@ window.JEEM_DOORS.push({
       id: 'science-e143',
       difficulty: 3,
       type: 'text',
-      question: "ما النسيج الذي يبطّن الأمعاء ويمتص الغذاء؟",
+      question: "ما النتوءات الدقيقة التي تبطّن الأمعاء الدقيقة وتمتص الغذاء؟",
       answer: "الخملات المعوية"
     },
     {
@@ -1030,35 +1030,35 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e146',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: "ما أصغر وحدة كيميائية تحتفظ بخصائص العنصر؟",
       answer: "الذرة"
     },
     {
       id: 'science-e147',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: "ما نوع النسيج الذي يتكون منه القلب؟",
       answer: "النسيج العضلي القلبي"
     },
     {
       id: 'science-e148',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: "ما البروتوكول الأساسي لنقل صفحات الويب؟",
       answer: "HTTP"
     },
     {
       id: 'science-e149',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: "ما اسم الظاهرة التي تنحني فيها الأشعة حول الأجسام الضخمة؟",
       answer: "العدسة الجاذبية"
     },
     {
       id: 'science-e150',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: "من صاحب قانون الطفو؟",
       answer: "أرخميدس"
@@ -1128,7 +1128,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e160',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: "كم تستغرق أشعة الشمس لتصل إلى الأرض؟",
       answer: "نحو 8 دقائق و20 ثانية"
@@ -1142,7 +1142,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e162',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: "من العالمان اللذان نشرا نموذج اللولب المزدوج عام 1953؟",
       answer: "جيمس واتسون وفرانسيس كريك"
@@ -1156,35 +1156,35 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e164',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: "ما التلسكوب الفضائي الذي أُطلق عام 1990؟",
       answer: "هابل"
     },
     {
       id: 'science-e165',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: "ما المهمة الفضائية التي هبط بها الإنسان على القمر أول مرة؟",
       answer: "أبولو 11"
     },
     {
       id: 'science-e166',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: "من أول إنسان مشى على سطح القمر؟",
       answer: "نيل أرمسترونغ"
     },
     {
       id: 'science-e167',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: "ما الجسيم الذي أُعلن اكتشافه في سيرن عام 2012؟",
       answer: "بوزون هيغز"
     },
     {
       id: 'science-e168',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: "ما اسم النعجة المستنسخة عام 1996؟",
       answer: "دولي"
@@ -1247,23 +1247,23 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e177',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: "ما أكبر بركان معروف في المجموعة الشمسية؟",
       answer: "أوليمبوس مونس"
     },
     {
       id: 'science-e178',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: "ما أقرب نجم إلى الشمس؟",
       answer: "بروكسيما سنتوري"
     },
     {
       id: 'science-e179',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
-      question: "ما اسم أشهر سديم يمكن رؤيته في حزام كوكبة الجبار؟",
+      question: "ما اسم أشهر سديم يمكن رؤيته في سيف كوكبة الجبار؟",
       answer: "سديم الجبار"
     },
     {
@@ -1275,7 +1275,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e181',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: "ما المذنب الدوري الذي يعود كل نحو 76 سنة؟",
       answer: "مذنب هالي"
@@ -1296,14 +1296,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e184',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: "ما الاسم التجاري للبوليمر الذي رمزه PTFE؟",
       answer: "التفلون"
     },
     {
       id: 'science-e185',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: "من مخترع لغة البرمجة C؟",
       answer: "دينيس ريتشي"
@@ -1317,14 +1317,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e187',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: "من مخترع الشبكة العنكبوتية العالمية؟",
       answer: "تيم بيرنرز-لي"
     },
     {
       id: 'science-e188',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: "من مبتكر نواة نظام لينكس؟",
       answer: "لينوس تورفالدس"
@@ -1338,7 +1338,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e190',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: "ما المعادلة الأساسية للحركة الموجية في ميكانيكا الكم؟",
       answer: "معادلة شرودنغر"
@@ -1380,7 +1380,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e196',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: "ما الجزء من الدماغ المسؤول عن التوازن وتنسيق الحركة؟",
       answer: "المخيخ"
@@ -1394,7 +1394,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e198',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: "ما الجسيم المضاد للإلكترون؟",
       answer: "البوزيترون"
@@ -1408,7 +1408,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'science-e200',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: "ما الإطار النظري الذي يصف الجسيمات الأساسية والقوى في الفيزياء الحديثة؟",
       answer: "النموذج القياسي"

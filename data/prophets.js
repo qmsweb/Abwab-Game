@@ -101,8 +101,8 @@ window.JEEM_DOORS.push({
       id: 'prophets-e13',
       difficulty: 1,
       type: 'text',
-      question: 'ما اسم الطائر الذي بعثه الله ليرى ابنا آدم كيف يدفن أخاه؟',
-      answer: 'الغراب'
+      question: "ما اسم الطائر الذي بعثه الله ليري ابني آدم كيف يواري سوءة أخيه؟",
+      answer: "الغراب"
     },
     {
       id: 'prophets-e14',
@@ -129,8 +129,8 @@ window.JEEM_DOORS.push({
       id: 'prophets-e17',
       difficulty: 1,
       type: 'text',
-      question: 'من النبي الذي رُفع إلى السماء؟',
-      answer: 'عيسى'
+      question: "من النبي الذي قال الله فيه «إني متوفيك ورافعك إلي»؟",
+      answer: "عيسى"
     },
     {
       id: 'prophets-e18',
@@ -162,7 +162,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e22',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'كم سنة لبث نوح في قومه كما ورد في القرآن؟',
       answer: '950 سنة'
@@ -176,14 +176,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e24',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من النبي الذي قال «إنما أشكو بثي وحزني إلى الله»؟',
       answer: 'يعقوب'
     },
     {
       id: 'prophets-e25',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من النبي الذي ابيضّت عيناه من الحزن؟',
       answer: 'يعقوب'
@@ -204,14 +204,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e28',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من النبي الذي قال لقومه «أتأتون الفاحشة ما سبقكم بها من أحد من العالمين»؟',
       answer: 'لوط'
     },
     {
       id: 'prophets-e29',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الرجل الذي صنع لبني إسرائيل عجلًا من حليهم؟',
       answer: 'السامري'
@@ -225,7 +225,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e31',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم المكان الذي أُلقي فيه يوسف من قبل إخوته؟',
       answer: 'الجب'
@@ -253,14 +253,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e35',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الوادي المقدس الذي نودي فيه موسى؟',
       answer: 'طوى'
     },
     {
       id: 'prophets-e36',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'عند أي جبل رأى موسى النار؟',
       answer: 'الطور'
@@ -281,35 +281,35 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e39',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'في أي مكان التقى موسى بالخضر كما ورد في سورة الكهف؟',
       answer: 'مجمع البحرين'
     },
     {
       id: 'prophets-e40',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الحيوان الذي اتخذ سبيله في البحر سربًا في قصة موسى والخضر؟',
       answer: 'الحوت'
     },
     {
       id: 'prophets-e41',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من النبي الذي نادى ربه في الظلمات الثلاث؟',
       answer: 'يونس'
     },
     {
       id: 'prophets-e42',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من النبي الذي قال «رب إني وهن العظم مني»؟',
       answer: 'زكريا'
     },
     {
       id: 'prophets-e43',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم ابن زكريا؟',
       answer: 'يحيى'
@@ -323,42 +323,42 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e45',
-      difficulty: 1,
+      difficulty: 3,
       type: 'text',
       question: 'كم ليلة أُهلك فيها قوم عاد بالريح الصرصر؟',
       answer: 'سبع ليالٍ'
     },
     {
       id: 'prophets-e46',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'كم عينًا انفجرت من الحجر الذي ضربه موسى بعصاه؟',
       answer: 'اثنتا عشرة عينًا'
     },
     {
       id: 'prophets-e47',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'كم ليلة واعد الله موسى لميقاته؟',
       answer: 'أربعون ليلة'
     },
     {
       id: 'prophets-e48',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الطائر الذي أنزله الله على بني إسرائيل في التيه؟',
       answer: 'السلوى'
     },
     {
       id: 'prophets-e49',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم أبي إبراهيم المذكور في القرآن؟',
       answer: 'آزر'
     },
     {
       id: 'prophets-e50',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم السورة التي بدأت بالحروف «كهيعص»؟',
       answer: 'سورة مريم'
@@ -366,7 +366,7 @@ window.JEEM_DOORS.push({
     /* ===== المستوى 2 (200) ===== */
     {
       id: 'prophets-e51',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'في أي سورة سجّل الله محاورة إبراهيم لقومه في الكواكب والشمس والقمر؟',
       answer: 'سورة الأنعام'
@@ -394,7 +394,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e55',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'كم كان مقدار غدو الريح المسخرة لسليمان؟',
       answer: 'شهر'
@@ -436,7 +436,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e61',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ماذا قال سليمان حين رأى عرش الملكة مستقرًا عنده؟',
       answer: 'هذا من فضل ربي'
@@ -473,8 +473,8 @@ window.JEEM_DOORS.push({
       id: 'prophets-e66',
       difficulty: 2,
       type: 'text',
-      question: 'ما اسم المكان الذي سقى فيه موسى لبنتي صاحب مدين؟',
-      answer: 'ماء مدين'
+      question: "إلى أي أرض هاجر موسى بعد خروجه خائفًا من مصر؟",
+      answer: "مدين"
     },
     {
       id: 'prophets-e67',
@@ -527,7 +527,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e74',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'كم نعجة كانت لأحد الخصمين اللذين اختصما عند داود؟',
       answer: 'تسع وتسعون نعجة'
@@ -555,7 +555,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e78',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من النبي الذي قال «رب إني وهن العظم مني واشتعل الرأس شيبًا»؟',
       answer: 'زكريا'
@@ -564,8 +564,8 @@ window.JEEM_DOORS.push({
       id: 'prophets-e79',
       difficulty: 2,
       type: 'text',
-      question: 'كم كان يحيى حين آتاه الله الحكم؟',
-      answer: 'صبيًّا'
+      question: "بأي حال آتى الله يحيى الحكم؟",
+      answer: "صبيًّا"
     },
     {
       id: 'prophets-e80',
@@ -611,7 +611,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e86',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'في أي سورة ذُكر «وقيل يا أرض ابلعي ماءك»؟',
       answer: 'سورة هود'
@@ -632,84 +632,84 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e89',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الذي بناه ذو القرنين ليمنع يأجوج ومأجوج؟',
       answer: 'السد'
     },
     {
       id: 'prophets-e90',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'في أي سورة وردت قصة ذي القرنين ويأجوج ومأجوج؟',
       answer: 'سورة الكهف'
     },
     {
       id: 'prophets-e91',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من النبي الذي أُرسل إلى قومه فقالوا «إنا لنراك في ضلال مبين»؟',
       answer: 'نوح'
     },
     {
       id: 'prophets-e92',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم المكان الذي أوى إليه موسى بعد خروجه خائفًا من مصر؟',
       answer: 'مدين'
     },
     {
       id: 'prophets-e93',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'في أي سورة ورد «هو الذي بعث في الأميين رسولًا منهم»؟',
       answer: 'سورة الجمعة'
     },
     {
       id: 'prophets-e94',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من النبي الذي أُرسل إلى قوم كانوا ينحتون من الجبال بيوتًا آمنين؟',
       answer: 'صالح'
     },
     {
       id: 'prophets-e95',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم السورة التي وردت فيها قصة نوح كاملة؟',
       answer: 'سورة نوح'
     },
     {
       id: 'prophets-e96',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم السورة التي لُقّبت بأحسن القصص؟',
       answer: 'سورة يوسف'
     },
     {
       id: 'prophets-e97',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'في أي سورة وردت قصة مائدة عيسى والحواريين؟',
       answer: 'سورة المائدة'
     },
     {
       id: 'prophets-e98',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم الجبل الذي نودي فيه موسى من جانبه الأيمن؟',
       answer: 'الطور'
     },
     {
       id: 'prophets-e99',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'كم كان مقدار رواح الريح المسخرة لسليمان؟',
       answer: 'شهر'
     },
     {
       id: 'prophets-e100',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم ابني إبراهيم اللذين ذُكرا في القرآن؟',
       answer: 'إسماعيل وإسحاق'
@@ -738,7 +738,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e104',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'من النبي الذي قتل جالوت كما ورد في القرآن؟',
       answer: 'داود'
@@ -759,7 +759,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e107',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'بأي اسم آخر عُرف يعقوب في القرآن؟',
       answer: 'إسرائيل'
@@ -773,14 +773,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e109',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'بأي لقب لُقّب إبراهيم في القرآن؟',
       answer: 'خليل الله'
     },
     {
       id: 'prophets-e110',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'بأي لقب لُقّب عيسى في القرآن؟',
       answer: 'المسيح'
@@ -815,14 +815,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e115',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم القوم الذين أُهلكوا بالريح العقيم كما ورد في القرآن؟',
       answer: 'قوم عاد'
     },
     {
       id: 'prophets-e116',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'بماذا نصح شعيب قومه في الكيل والميزان؟',
       answer: 'أوفوا الكيل والميزان'
@@ -843,7 +843,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e119',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما الشيء الذي اشتمه يعقوب فعاد إليه بصره؟',
       answer: 'قميص يوسف'
@@ -857,7 +857,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e121',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم البيت الذي رفعه إبراهيم وإسماعيل؟',
       answer: 'الكعبة'
@@ -878,7 +878,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e124',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'بماذا أمر الله موسى أن يضرب البحر؟',
       answer: 'بعصاه'
@@ -908,12 +908,12 @@ window.JEEM_DOORS.push({
       id: 'prophets-e128',
       difficulty: 3,
       type: 'text',
-      question: 'ما العين التي أُسلت لسليمان؟',
-      answer: 'عين القطر'
+      question: "ما الذي أسلاه الله لسليمان فكان كالعين الجارية؟",
+      answer: "عين القطر (النحاس المذاب)"
     },
     {
       id: 'prophets-e129',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما الذي فعله سليمان بالصافنات الجياد؟',
       answer: 'مسحًا بالسوق والأعناق'
@@ -948,7 +948,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e134',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما الشيء الذي وجده إخوة يوسف في متاعهم حين عادوا إلى أبيهم؟',
       answer: 'بضاعتهم'
@@ -985,8 +985,8 @@ window.JEEM_DOORS.push({
       id: 'prophets-e139',
       difficulty: 3,
       type: 'text',
-      question: 'كم عدد الذين آمنوا بقوم يونس كما ورد في القرآن؟',
-      answer: 'مائة ألف أو يزيدون'
+      question: "إلى كم كان عدد قوم يونس كما ورد في القرآن؟",
+      answer: "مائة ألف أو يزيدون"
     },
     {
       id: 'prophets-e140',
@@ -997,28 +997,28 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e141',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم الشجرة التي أمرت مريم بهزّ جذعها؟',
       answer: 'النخلة'
     },
     {
       id: 'prophets-e142',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم الطائفة التي قالت لعيسى «نحن أنصار الله»؟',
       answer: 'الحواريون'
     },
     {
       id: 'prophets-e143',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'بإذن من كان عيسى يشفي الأكمه والأبرص؟',
       answer: 'بإذن الله'
     },
     {
       id: 'prophets-e144',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'من الذي قال لموسى «إنك لن تستطيع معي صبرًا»؟',
       answer: 'الخضر'
@@ -1046,14 +1046,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e148',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم السورة التي ورد فيها «ثاني اثنين إذ هما في الغار»؟',
       answer: 'سورة التوبة'
     },
     {
       id: 'prophets-e149',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم السورة التي ورد فيها «إنا فتحنا لك فتحًا مبينًا»؟',
       answer: 'سورة الفتح'
@@ -1131,7 +1131,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e160',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'كم عدد آيات سورة الكهف؟',
       answer: '110'
@@ -1152,7 +1152,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e163',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'كم عدد آيات سورة البقرة؟',
       answer: '286'
@@ -1334,42 +1334,42 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'prophets-e189',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما رقم السورة التي وردت فيها قصة أصحاب الكهف؟',
       answer: 'الثامنة عشرة'
     },
     {
       id: 'prophets-e190',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما رقم السورة التي وردت فيها قصة يوسف وإخوته؟',
       answer: 'الثانية عشرة'
     },
     {
       id: 'prophets-e191',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما أول سورة في المصحف ذكرت قصة آدم وإبليس بالتفصيل؟',
       answer: 'سورة البقرة'
     },
     {
       id: 'prophets-e192',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'في أي سورة وردت قصة سليمان والصافنات الجياد؟',
       answer: 'سورة ص'
     },
     {
       id: 'prophets-e193',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'في أي سورة وردت قصة داود والخصمان؟',
       answer: 'سورة ص'
     },
     {
       id: 'prophets-e194',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'ما الشيء الذي كتب الله فيه لموسى كل شيء موعظة وتفصيلًا؟',
       answer: 'الألواح'
@@ -1378,12 +1378,12 @@ window.JEEM_DOORS.push({
       id: 'prophets-e195',
       difficulty: 4,
       type: 'text',
-      question: 'كم نبيًّا سُمّي في آية أولي العزم في سورة الأحزاب؟',
-      answer: 'خمسة أنبياء'
+      question: "كم نبيًّا سُمّي في آية الميثاق في سورة الأحزاب؟",
+      answer: "خمسة أنبياء"
     },
     {
       id: 'prophets-e196',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'في أي سورة وردت قصة نوح مع ابنه حين قال «سآوي إلى جبل»؟',
       answer: 'سورة هود'

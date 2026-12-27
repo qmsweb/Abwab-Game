@@ -36,7 +36,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e4',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'في كرتون بن 10، ما اسم الجهاز الذي يستخدمه بن للتحول؟',
       answer: 'الأومنيتريكس'
@@ -197,7 +197,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e27',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'في كرتون لوني تونز، ما اسم القط الذي يطارد تويتي؟',
       answer: 'سيلفستر'
@@ -232,7 +232,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e32',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'في كرتون يوغي، ما اسم التنين الأبيض الشهير لدى كايبا؟',
       answer: 'التنين الأبيض أزرق العينين'
@@ -253,7 +253,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e35',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'في كرتون جزيرة الكنز، ما اسم القرصان صاحب الساق الخشبية؟',
       answer: 'جون سيلفر'
@@ -337,7 +337,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e47',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'في كرتون غامبول، ما اسم المدرسة التي يدرس فيها؟',
       answer: 'إلكمور'
@@ -373,7 +373,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e52',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'في كرتون ون بيس، ما الهدف الذي يسعى إليه لوفي؟',
       answer: 'ملك القراصنة'
@@ -394,7 +394,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e55',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'في كرتون ون بيس، ما اسم السياف الذي يستخدم ثلاثة سيوف؟',
       answer: 'رورونوا زورو'
@@ -443,7 +443,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e62',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'في كرتون دراغون بول، ما اسم الأمير السايان المنافس لغوكو؟',
       answer: 'بيجيتا'
@@ -464,7 +464,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e65',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'في كرتون المحقق كونان، ما اسم صديقة سينشي التي تبحث عنه؟',
       answer: 'ران موري'
@@ -555,7 +555,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e78',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'في كرتون غامبول، ما اسم مديرة المدرسة؟',
       answer: 'الآنسة سيميان'
@@ -571,7 +571,7 @@ window.JEEM_DOORS.push({
       id: 'cartoon-e80',
       difficulty: 2,
       type: 'text',
-      question: 'في كرتون مختبر دكستر، ما اسم أخت دكستر التي تعبث بمخترعه؟',
+      question: "في كرتون مختبر دكستر، ما اسم أخت دكستر التي تعبث بمختبره؟",
       answer: 'دي دي'
     },
     {
@@ -583,126 +583,126 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e82',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'في كرتون أبطال التايتنز، ما اسم الفتاة ذات العباءة البنفسجية؟',
       answer: 'رافن'
     },
     {
       id: 'cartoon-e83',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'في كرتون أبطال التايتنز، من هو نصف الآلي في الفريق؟',
       answer: 'سايبورغ'
     },
     {
       id: 'cartoon-e84',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'في كرتون أبطال التايتنز، ما اسم الفتى الذي يتحول إلى حيوانات؟',
       answer: 'بيست بوي'
     },
     {
       id: 'cartoon-e85',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'في كرتون أبطال التايتنز، ما اسم الأميرة القادمة من كوكب آخر؟',
       answer: 'ستارفاير'
     },
     {
       id: 'cartoon-e86',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'في كرتون «ستيفن يونيفرس»، ما اسم والد ستيفن؟',
       answer: 'غريغ'
     },
     {
       id: 'cartoon-e87',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من مؤلف كتاب الأدغال الذي اقتبس منه كرتون ماوكلي؟',
       answer: 'روديارد كيبلينغ'
     },
     {
       id: 'cartoon-e88',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من مؤلف رواية جزيرة الكنز؟',
       answer: 'روبرت لويس ستيفنسون'
     },
     {
       id: 'cartoon-e89',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من مؤلفة رواية هايدي؟',
       answer: 'يوهانا شبيري'
     },
     {
       id: 'cartoon-e90',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'في أي بلد تقع أحداث كرتون هايدي؟',
       answer: 'سويسرا'
     },
     {
       id: 'cartoon-e91',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما الاسم الأصلي لشخصية هزيم الرعد في النسخة اليابانية؟',
       answer: 'راي ريوجا'
     },
     {
       id: 'cartoon-e92',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'في كرتون القناص، ما اسم الفتى الذي يبحث عن والده؟',
       answer: 'غون فريكس'
     },
     {
       id: 'cartoon-e93',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من مبتكرا شخصيتي توم وجيري؟',
       answer: 'هانا وباربيرا'
     },
     {
       id: 'cartoon-e94',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'في كرتون آل فلينستون، ما اسم زوجة فريد؟',
       answer: 'ويلما'
     },
     {
       id: 'cartoon-e95',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'في كرتون لوني تونز، ما اسم الصياد الذي يطارد باغز باني؟',
       answer: 'إلمر فاد'
     },
     {
       id: 'cartoon-e96',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'في كرتون لوني تونز، ما اسم الخنزير الصغير؟',
       answer: 'بوركي بيغ'
     },
     {
       id: 'cartoon-e97',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'في كرتون أبطال الديجيتال، ما اسم المخلوق المرافق لتايتشي؟',
       answer: 'أغومون'
     },
     {
       id: 'cartoon-e98',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'في كرتون سلاحف النينجا، ما اسم الشرير الرئيسي؟',
       answer: 'شريدير'
     },
     {
       id: 'cartoon-e99',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'في كرتون يوغي، ما اسم الغريم الذي يملك التنين الأبيض؟',
       answer: 'كايبا'
@@ -745,14 +745,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e105',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الاستوديو الياباني الذي أنتج فيلم جارتي توتورو؟',
       answer: 'أستوديو جيبلي'
     },
     {
       id: 'cartoon-e106',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'من أخرج فيلم المخطوفة؟',
       answer: 'هاياو ميازاكي'
@@ -829,7 +829,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e117',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'في أي عام صدر أول فيلم قصير لتوم وجيري؟',
       answer: '1940'
@@ -843,7 +843,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e119',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'في أي مدينة افتُتح المقر الثاني لسبيستون عام 2003؟',
       answer: 'دبي'
@@ -857,28 +857,28 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e121',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'في كرتون وقت المغامرة، ما اسم المملكة التي تحكمها أميرة العلكة؟',
       answer: 'مملكة العلكة'
     },
     {
       id: 'cartoon-e122',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'في كرتون فتيات القوة، ما اسم الفتاة صاحبة القوس الوردي؟',
       answer: 'بلوسوم'
     },
     {
       id: 'cartoon-e123',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'في كرتون فتيات القوة، ما اسم الفتاة ذات الشعر الأشقر؟',
       answer: 'بابلز'
     },
     {
       id: 'cartoon-e124',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'في كرتون توم وجيري، ما اسم ابن الكلب سبايك؟',
       answer: 'تايك'
@@ -894,26 +894,26 @@ window.JEEM_DOORS.push({
       id: 'cartoon-e126',
       difficulty: 3,
       type: 'text',
-      question: 'في كرتون سكوبي دو، كم عدد أعضاء فريق البحث مع الكلب؟',
-      answer: 'خمسة'
+      question: "في كرتون سكوبي دو، كم عدد أعضاء فريق البحث (الأصدقاء الأربعة) مع الكلب سكوبي؟",
+      answer: "خمسة"
     },
     {
       id: 'cartoon-e127',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'من غنّت شارة الجزء الأول من أبطال الديجيتال بالدبلجة العربية؟',
       answer: 'سونيا بيطار'
     },
     {
       id: 'cartoon-e128',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'في كرتون سلاحف النينجا، ما اسم السلحفاة العبقرية التي يخترع الأدوات؟',
       answer: 'دوناتيلو'
     },
     {
       id: 'cartoon-e129',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'في كرتون بوكيمون، ما اسم المنظمة التي تطارد بيكاتشو؟',
       answer: 'فريق روكيت'
@@ -927,7 +927,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e131',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'في كرتون آل جتسون، ما اسم الكلب الأليف؟',
       answer: 'أسترو'
@@ -941,7 +941,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e133',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم الأنمي الذي يحكي عن فتى نشأ بين الذئاب في الأدغال؟',
       answer: 'ماوكلي'
@@ -955,7 +955,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e135',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'في كرتون جزيرة الكنز، ما اسم الفتى بطل القصة؟',
       answer: 'جيم هوكينز'
@@ -976,7 +976,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e138',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'في كرتون بن 10، ما اسم المدينة التي يسكنها بن؟',
       answer: 'بلفيل'
@@ -1011,7 +1011,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e143',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'في كرتون دراغون بول، ما اسم الشرير الوردي السمين؟',
       answer: 'ماجين بو'
@@ -1039,7 +1039,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e147',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'في كرتون المحقق كونان، ما اسم اللص الشهير الذي يتنكر بملابس بيضاء؟',
       answer: 'كايتو كيد'
@@ -1060,7 +1060,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e150',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'في كرتون ون بيس، ما اسم عالمة الآثار التي تنضم إلى طاقم لوفي؟',
       answer: 'نيكو روبن'
@@ -1103,7 +1103,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e156',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما الاسم الأصلي للعمل المعروف عربيًا بكابتن ماجد؟',
       answer: 'كابتن سوباسا'
@@ -1117,14 +1117,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e158',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'في كرتون سكوبي دو، ما اسم الفتاة الذكية التي ترتدي نظارة؟',
       answer: 'فيلما'
     },
     {
       id: 'cartoon-e159',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم المادة السحرية التي أضافها البروفيسور إلى فتيات القوة؟',
       answer: 'المادة إكس'
@@ -1152,7 +1152,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e163',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'في كرتون دراغون بول، ما اسم التنين الذي يتحقق الأمنيات عند جمع الكرات؟',
       answer: 'شينرون'
@@ -1187,7 +1187,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e168',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'في كرتون بوكيمون، ما اسم البروفيسور الذي أعطى آش بيكاتشو؟',
       answer: 'البروفيسور أوك'
@@ -1306,7 +1306,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e185',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم فيلم هاياو ميازاكي الذي فاز بأوسكار أفضل فيلم رسوم متحركة؟',
       answer: 'المخطوفة'
@@ -1320,7 +1320,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e187',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'في كرتون فتيات القوة، ما اسم الفتاة التي ترتدي اللون الأخضر؟',
       answer: 'باتركاب'
@@ -1341,7 +1341,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'cartoon-e190',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الشركة التي أنتجت كرتون لوني تونز؟',
       answer: 'وارنر براذرز'

@@ -42,7 +42,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e5',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من أول خلفاء بني أمية؟',
       answer: 'معاوية بن أبي سفيان'
@@ -63,21 +63,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e8',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من بنى مدينة بغداد؟',
       answer: 'أبو جعفر المنصور'
     },
     {
       id: 'history-e9',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من أول خلفاء بني العباس؟',
       answer: 'أبو العباس السفاح'
     },
     {
       id: 'history-e10',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من آخر خليفة عباسي في بغداد؟',
       answer: 'المستعصم'
@@ -147,21 +147,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e20',
-      difficulty: 1,
+      difficulty: 3,
       type: 'text',
       question: 'من الذي فتح بلاد السند؟',
       answer: 'محمد بن القاسم الثقفي'
     },
     {
       id: 'history-e21',
-      difficulty: 1,
+      difficulty: 3,
       type: 'text',
       question: 'من الذي فتح بلاد ما وراء النهر؟',
       answer: 'قتيبة بن مسلم'
     },
     {
       id: 'history-e22',
-      difficulty: 1,
+      difficulty: 4,
       type: 'text',
       question: 'من أول خليفة فاطمي بُويع في المغرب؟',
       answer: 'عبيد الله المهدي'
@@ -175,7 +175,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e24',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من مؤسس الإمارة الأموية في الأندلس؟',
       answer: 'عبد الرحمن الداخل'
@@ -196,7 +196,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e27',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما أول مسجد بُني في الإسلام؟',
       answer: 'قباء'
@@ -210,56 +210,56 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e29',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'في أي سنة هجرية وقعت غزوة بدر؟',
       answer: 'الثانية'
     },
     {
       id: 'history-e30',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'في أي سنة هجرية وقعت غزوة الخندق (الأحزاب)؟',
       answer: 'الخامسة للهجرة'
     },
     {
       id: 'history-e31',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما آخر غزوة قادها النبي محمد ﷺ؟',
       answer: 'تبوك'
     },
     {
       id: 'history-e32',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'في أي سنة هجرية فُتحت مكة؟',
       answer: 'الثامنة'
     },
     {
       id: 'history-e33',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من أول من اتخذ التقويم الهجري؟',
       answer: 'عمر بن الخطاب'
     },
     {
       id: 'history-e34',
-      difficulty: 1,
+      difficulty: 3,
       type: 'text',
       question: 'من بنى مدينة القيروان؟',
       answer: 'عقبة بن نافع'
     },
     {
       id: 'history-e35',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'في أي عام ميلادي سقطت غرناطة؟',
       answer: '1492'
     },
     {
       id: 'history-e36',
-      difficulty: 1,
+      difficulty: 3,
       type: 'text',
       question: 'في أي عام هجري سقطت بغداد بيد المغول؟',
       answer: '656'
@@ -287,7 +287,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e40',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من قاد أول رحلة بحرية طافت حول العالم؟',
       answer: 'ماجلان'
@@ -322,7 +322,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e45',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من مكتشف الطريق البحري إلى الهند؟',
       answer: 'فاسكو دا جاما'
@@ -336,7 +336,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e47',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'في أي عام اندلعت الثورة الفرنسية؟',
       answer: '1789'
@@ -357,7 +357,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e50',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من السلطان العماني الذي نقل العاصمة إلى زنجبار؟',
       answer: 'سعيد بن سلطان'
@@ -378,7 +378,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e53',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'في أي عام ميلادي أُسست مدينة بغداد؟',
       answer: '762'
@@ -399,7 +399,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e56',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'في أي عام هجري فُتحت الأندلس؟',
       answer: '92'
@@ -441,7 +441,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e62',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'من الملك الموكل بالوحي؟',
       answer: 'جبريل'
@@ -455,105 +455,105 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e64',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من قاد المسلمين في معركة النهروان ضد الخوارج؟',
       answer: 'علي بن أبي طالب'
     },
     {
       id: 'history-e65',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من قاد المسلمين في معركة بلاط الشهداء؟',
       answer: 'عبد الرحمن الغافقي'
     },
     {
       id: 'history-e66',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من الخليفة العباسي الذي أسس بيت الحكمة في بغداد؟',
       answer: 'المأمون'
     },
     {
       id: 'history-e67',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من الخليفة الأموي الذي بنى قبة الصخرة؟',
       answer: 'عبد الملك بن مروان'
     },
     {
       id: 'history-e68',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من الذي أسس مدينة الزهراء قرب قرطبة؟',
       answer: 'عبد الرحمن الناصر'
     },
     {
       id: 'history-e69',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من قائد المرابطين في معركة الزلاقة؟',
       answer: 'يوسف بن تاشفين'
     },
     {
       id: 'history-e70',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من قائد الموحدين في معركة الأرك؟',
       answer: 'يعقوب المنصور'
     },
     {
       id: 'history-e71',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من الذي فتح جزيرة صقلية؟',
       answer: 'أسد بن الفرات'
     },
     {
       id: 'history-e72',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من مؤسس دولة الموحدين؟',
       answer: 'ابن تومرت'
     },
     {
       id: 'history-e73',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من آخر حكام المسلمين في غرناطة؟',
       answer: 'أبو عبد الله الصغير'
     },
     {
       id: 'history-e74',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من السلطان العثماني الذي حمل لقب الخليفة بعد فتح مصر؟',
       answer: 'سليم الأول'
     },
     {
       id: 'history-e75',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'في أي عام ميلادي فتح العثمانيون مصر؟',
       answer: '1517'
     },
     {
       id: 'history-e76',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'في أي عام ميلادي انتصر العثمانيون على الصليبيين في كوسوفو؟',
       answer: '1389'
     },
     {
       id: 'history-e77',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم المعركة التي سُميت فتح الفتوح؟',
       answer: 'نهاوند'
     },
     {
       id: 'history-e78',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من قائد المسلمين في معركة نهاوند؟',
       answer: 'النعمان بن مقرن'
@@ -574,42 +574,42 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e81',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من مؤلف كتاب «تاريخ الرسل والملوك»؟',
       answer: 'الطبري'
     },
     {
       id: 'history-e82',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من مؤلف كتاب «الكامل في التاريخ»؟',
       answer: 'ابن الأثير'
     },
     {
       id: 'history-e83',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من مؤلف كتاب «وفيات الأعيان»؟',
       answer: 'ابن خلكان'
     },
     {
       id: 'history-e84',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من مؤلف كتاب «سير أعلام النبلاء»؟',
       answer: 'الذهبي'
     },
     {
       id: 'history-e85',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من مؤلف كتاب «البداية والنهاية»؟',
       answer: 'ابن كثير'
     },
     {
       id: 'history-e86',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من مؤلف كتاب «تاريخ دمشق»؟',
       answer: 'ابن عساكر'
@@ -623,21 +623,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e88',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من الرحالة الأندلسي الذي زار المشرق في القرن السادس الهجري؟',
       answer: 'ابن جبير'
     },
     {
       id: 'history-e89',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من القائد الفاطمي الذي بنى مدينة القاهرة؟',
       answer: 'جوهر الصقلي'
     },
     {
       id: 'history-e90',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من مؤسس دولة السلاجقة؟',
       answer: 'طغرل بك'
@@ -651,7 +651,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e92',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'في أي عام ميلادي وقعت معركة ملاذكرد؟',
       answer: '1071'
@@ -672,7 +672,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e95',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من الصحابي الملقب بسيد القراء؟',
       answer: 'أبي بن كعب'
@@ -700,154 +700,154 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e99',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'في أي عام ميلادي تأسست الدولة العثمانية؟',
       answer: '1299'
     },
     {
       id: 'history-e100',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'في أي عام ميلادي سقط جدار برلين؟',
       answer: '1989'
     },
     {
       id: 'history-e101',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'في أي سنة هجرية تأسست الدولة العباسية؟',
       answer: '132'
     },
     {
       id: 'history-e102',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'من أول من بنى أسطولًا بحريًا للمسلمين؟',
       answer: 'معاوية بن أبي سفيان'
     },
     {
       id: 'history-e103',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
-      question: 'في أي سنة هجرية وقعت غزوة الخندق؟',
-      answer: 'الخامسة'
+      question: "في أي سنة هجرية وقعت غزوة بني قريظة؟",
+      answer: "الخامسة"
     },
     {
       id: 'history-e104',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الدولة التي أسسها أحمد بن طولون في مصر؟',
       answer: 'الطولونية'
     },
     {
       id: 'history-e105',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'من الذي أنشأ مدينة القطائع؟',
       answer: 'أحمد بن طولون'
     },
     {
       id: 'history-e106',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الدولة التي أسسها محمد بن طغج في مصر؟',
       answer: 'الإخشيدية'
     },
     {
       id: 'history-e107',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'من أول امرأة حكمت مصر من المماليك؟',
       answer: 'شجرة الدر'
     },
     {
       id: 'history-e108',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم المعركة التي أُسر فيها الملك الفرنسي لويس التاسع؟',
       answer: 'المنصورة'
     },
     {
       id: 'history-e109',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'من السلطان المملوكي الذي استقدم الخليفة العباسي إلى القاهرة؟',
       answer: 'الظاهر بيبرس'
     },
     {
       id: 'history-e110',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم آخر خليفة أموي في دمشق؟',
       answer: 'مروان بن محمد'
     },
     {
       id: 'history-e111',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'في أي معركة هُزم مروان بن محمد وسقطت الدولة الأموية؟',
       answer: 'الزاب'
     },
     {
       id: 'history-e112',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الدولة التي قامت في المغرب بعد الموحدين؟',
       answer: 'المرينيون'
     },
     {
       id: 'history-e113',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم الدولة التي حكمت المغرب بعد المرينيين؟',
       answer: 'الوطاسيون'
     },
     {
       id: 'history-e114',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الأسرة الحاكمة التي أسست مملكة غرناطة في الأندلس؟',
       answer: 'بنو نصر'
     },
     {
       id: 'history-e115',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'من مؤسس مدينة فاس؟',
       answer: 'إدريس الثاني'
     },
     {
       id: 'history-e116',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم أول معركة بين المسلمين والفرس؟',
       answer: 'الجسر'
     },
     {
       id: 'history-e117',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'من قائد الفرس في معركة القادسية؟',
       answer: 'رستم'
     },
     {
       id: 'history-e118',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'من قائد الفرس في معركة نهاوند؟',
       answer: 'الفيرزان'
     },
     {
       id: 'history-e119',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'من الذي فتح جرجان وطبرستان؟',
       answer: 'يزيد بن المهلب'
     },
     {
       id: 'history-e120',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'من قائد المسلمين في حصار القسطنطينية في عهد سليمان بن عبد الملك؟',
       answer: 'مسلمة بن عبد الملك'
@@ -889,21 +889,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e126',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'من مؤسس دولة البوسعيد في عُمان؟',
       answer: 'أحمد بن سعيد'
     },
     {
       id: 'history-e127',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'في أي عام توفي السلطان قابوس بن سعيد؟',
       answer: '2020'
     },
     {
       id: 'history-e128',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'من تولى السلطنة في عُمان بعد قابوس بن سعيد؟',
       answer: 'هيثم بن طارق'
@@ -924,35 +924,35 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e131',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'من الذي ألغى الخلافة العثمانية؟',
       answer: 'مصطفى كمال أتاتورك'
     },
     {
       id: 'history-e132',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'في أي عام ميلادي وقعت معركة واترلو؟',
       answer: '1815'
     },
     {
       id: 'history-e133',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'من الإمبراطور الفرنسي الذي هُزم في واترلو؟',
       answer: 'نابليون بونابرت'
     },
     {
       id: 'history-e134',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'من أول رائد فضاء في العالم؟',
       answer: 'يوري غاغارين'
     },
     {
       id: 'history-e135',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'في أي عام ميلادي تأسست الأمم المتحدة؟',
       answer: '1945'
@@ -994,7 +994,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e141',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'في أي عام ميلادي وقعت معركة شقحب؟',
       answer: '1303'
@@ -1015,35 +1015,35 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e144',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'من زعيم الثورة الشيوعية في الصين؟',
       answer: 'ماو تسي تونغ'
     },
     {
       id: 'history-e145',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'في أي عام ميلادي تأسست جمهورية الصين الشعبية؟',
       answer: '1949'
     },
     {
       id: 'history-e146',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'من الزعيم الهندي الذي قاد حركة الاستقلال؟',
       answer: 'المهاتما غاندي'
     },
     {
       id: 'history-e147',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'في أي عام ميلادي استقلت الهند عن بريطانيا؟',
       answer: '1947'
     },
     {
       id: 'history-e148',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'من أول رئيس لجنوب أفريقيا بعد انتهاء نظام التمييز العنصري؟',
       answer: 'نيلسون مانديلا'
@@ -1071,35 +1071,35 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e152',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'كم سنة استمرت خلافة عمر بن الخطاب؟',
       answer: 'عشر سنين'
     },
     {
       id: 'history-e153',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'في أي سنة هجرية وقعت غزوة خيبر؟',
       answer: 'السابعة'
     },
     {
       id: 'history-e154',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'في أي سنة هجرية وقعت غزوة مؤتة؟',
       answer: 'الثامنة'
     },
     {
       id: 'history-e155',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'في أي عام ميلادي كانت الهجرة من مكة إلى المدينة؟',
       answer: '622'
     },
     {
       id: 'history-e156',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'في أي عام ميلادي توفي النبي محمد ﷺ؟',
       answer: '632'
@@ -1176,14 +1176,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e167',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'في أي عام ميلادي سقطت بغداد بيد المغول؟',
       answer: '1258'
     },
     {
       id: 'history-e168',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'في أي عام ميلادي وقعت معركة عين جالوت؟',
       answer: '1260'
@@ -1211,7 +1211,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e172',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'من القائد المغولي الذي هزم العثمانيين في معركة أنقرة؟',
       answer: 'تيمورلنك'
@@ -1281,7 +1281,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e182',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم المدينة التي بناها المعتصم بالله وجعلها عاصمة؟',
       answer: 'سامراء'
@@ -1309,7 +1309,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e186',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'من آخر سلطان للمماليك في مصر؟',
       answer: 'طومان باي'
@@ -1337,7 +1337,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e190',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم السلطان العماني الذي أرسل السفينة «السلطانة» إلى نيويورك؟',
       answer: 'سعيد بن سلطان'
@@ -1351,42 +1351,42 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e192',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'في أي عام ميلادي وُقّعت اتفاقية سايكس بيكو؟',
       answer: '1916'
     },
     {
       id: 'history-e193',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'في أي عام ميلادي انتهت الحرب العالمية الأولى؟',
       answer: '1918'
     },
     {
       id: 'history-e194',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم المشروع الأمريكي لإنتاج أول قنبلة ذرية؟',
       answer: 'مانهاتن'
     },
     {
       id: 'history-e195',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'في أي عام ميلادي تأسست منظمة الصحة العالمية؟',
       answer: '1948'
     },
     {
       id: 'history-e196',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'في أي عام ميلادي تأسس حلف شمال الأطلسي؟',
       answer: '1949'
     },
     {
       id: 'history-e197',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'في أي عام ميلادي سقطت الإمبراطورية الرومانية الغربية؟',
       answer: '476'
@@ -1400,7 +1400,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'history-e199',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'في أي عام ميلادي انهار الاتحاد السوفيتي؟',
       answer: '1991'

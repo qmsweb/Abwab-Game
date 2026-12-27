@@ -29,14 +29,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e3',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من هو الرحالة المغربي صاحب رحلة «تحفة النظار»؟',
       answer: 'ابن بطوطة'
     },
     {
       id: 'biographies-e4',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من هو العالم المسلم الملقب بأمير الأطباء وصاحب كتاب «الحاوي»؟',
       answer: 'الرازي'
@@ -50,7 +50,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e6',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من هو العالم المسلم صاحب كتاب «المناظر» في علم الضوء؟',
       answer: 'ابن الهيثم'
@@ -64,7 +64,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e8',
-      difficulty: 1,
+      difficulty: 3,
       type: 'text',
       question: 'من هو صاحب كتاب «الكتاب» أول موسوعة في النحو العربي؟',
       answer: 'سيبويه'
@@ -134,7 +134,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e18',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من هي العالمة الحائزة على نوبل في الفيزياء والكيمياء؟',
       answer: 'ماري كوري'
@@ -171,8 +171,8 @@ window.JEEM_DOORS.push({
       id: 'biographies-e23',
       difficulty: 1,
       type: 'text',
-      question: 'من هو مؤسس شركة تسلا ورئيس سبيس إكس؟',
-      answer: 'إيلون ماسك'
+      question: "من هو مؤسس شركة سبيس إكس ورئيسها التنفيذي؟",
+      answer: "إيلون ماسك"
     },
     {
       id: 'biographies-e24',
@@ -204,21 +204,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e28',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من هو قائد المسلمين في فتح مصر؟',
       answer: 'عمرو بن العاص'
     },
     {
       id: 'biographies-e29',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من هو الصحابي الملقب بأمين الأمة؟',
       answer: 'أبو عبيدة بن الجراح'
     },
     {
       id: 'biographies-e30',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من هو مؤسس الدولة الأموية؟',
       answer: 'معاوية بن أبي سفيان'
@@ -232,14 +232,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e32',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من هو القائد الذي انتصر على المغول في عين جالوت؟',
       answer: 'سيف الدين قطز'
     },
     {
       id: 'biographies-e33',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من هو مؤسس المملكة العربية السعودية؟',
       answer: 'عبد العزيز آل سعود'
@@ -253,7 +253,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e35',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من هو الزعيم الأمريكي صاحب خطاب «لي حلم»؟',
       answer: 'مارتن لوثر كينغ'
@@ -288,14 +288,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e40',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من هو الأديب الروسي صاحب «الحرب والسلام»؟',
       answer: 'ليو تولستوي'
     },
     {
       id: 'biographies-e41',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من هو الأديب الفرنسي صاحب «البؤساء»؟',
       answer: 'فيكتور هوغو'
@@ -330,14 +330,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e46',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من هو مكتشف البنسلين؟',
       answer: 'ألكسندر فلمنغ'
     },
     {
       id: 'biographies-e47',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من هو مكتشف لقاح داء الكلب؟',
       answer: 'لويس باستور'
@@ -351,7 +351,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e49',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من هو الفلكي الإيطالي الذي أكد دوران الأرض حول الشمس؟',
       answer: 'جاليليو جاليلي'
@@ -367,7 +367,7 @@ window.JEEM_DOORS.push({
     /* ===== المستوى 2: متوسط (200) ===== */
     {
       id: 'biographies-e51',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من هو الفيلسوف الأندلسي صاحب «تهافت التهافت»؟',
       answer: 'ابن رشد'
@@ -381,14 +381,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e53',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من هو الفيلسوف المسلم الملقب بالمعلم الثاني؟',
       answer: 'الفارابي'
     },
     {
       id: 'biographies-e54',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من هو الفيلسوف الملقب بفيلسوف العرب؟',
       answer: 'الكندي'
@@ -411,8 +411,8 @@ window.JEEM_DOORS.push({
       id: 'biographies-e57',
       difficulty: 2,
       type: 'text',
-      question: 'من هو الإمام الذي يُنسب إليه المذهب الفقهي الأول في الترتيب؟',
-      answer: 'أبو حنيفة النعمان'
+      question: "من هو الإمام الملقب بالإمام الأعظم وأول الأئمة الأربعة؟",
+      answer: "أبو حنيفة النعمان"
     },
     {
       id: 'biographies-e58',
@@ -437,21 +437,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e61',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من هو العالم المسلم الذي اشتهر بقياس محيط الأرض ووضع «القانون المسعودي»؟',
       answer: 'البيروني'
     },
     {
       id: 'biographies-e62',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من هو الرحالة الجغرافي الذي رسم خريطة العالم للملك روجر الثاني؟',
       answer: 'الإدريسي'
     },
     {
       id: 'biographies-e63',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من هو المهندس المسلم صاحب «الجامع بين العلم والعمل» ومبتكر الآلات المائية؟',
       answer: 'الجزري'
@@ -465,14 +465,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e65',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من هو الطبيب المسلم الذي اكتشف الدورة الدموية الصغرى؟',
       answer: 'ابن النفيس'
     },
     {
       id: 'biographies-e66',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من هو الطبيب الأندلسي الملقب بأبي الجراحة؟',
       answer: 'الزهراوي'
@@ -493,7 +493,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e69',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من هو الشاعر العباسي الملقب بفيلسوف الشعراء وصاحب «سقط الزند»؟',
       answer: 'أبو العلاء المعري'
@@ -528,189 +528,189 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e74',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من هو الشاعر المصري الملقب بأمير الشعراء؟',
       answer: 'أحمد شوقي'
     },
     {
       id: 'biographies-e75',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من هو الشاعر المصري الملقب بشاعر النيل؟',
       answer: 'حافظ إبراهيم'
     },
     {
       id: 'biographies-e76',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من هو الشاعر الفلسطيني صاحب ديوان «الجدارية»؟',
       answer: 'محمود درويش'
     },
     {
       id: 'biographies-e77',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من هو الشاعر السوري صاحب «قارئة الفنجان»؟',
       answer: 'نزار قباني'
     },
     {
       id: 'biographies-e78',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من هو الأديب السوداني صاحب رواية «موسم الهجرة إلى الشمال»؟',
       answer: 'الطيب صالح'
     },
     {
       id: 'biographies-e79',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من هو الكاتب الفلسطيني صاحب رواية «رجال في الشمس»؟',
       answer: 'غسان كنفاني'
     },
     {
       id: 'biographies-e80',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من هو الكيميائي المصري الحائز على جائزة نوبل؟',
       answer: 'أحمد زويل'
     },
     {
       id: 'biographies-e81',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من هو الجراح المصري الشهير بزراعة القلوب؟',
       answer: 'مجدي يعقوب'
     },
     {
       id: 'biographies-e82',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من هي العالمة الذرية المصرية التي لقيت حتفها في حادث مختبر؟',
       answer: 'سميرة موسى'
     },
     {
       id: 'biographies-e83',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من هو الرئيس المصري الذي اغتيل في حادث المنصة؟',
       answer: 'أنور السادات'
     },
     {
       id: 'biographies-e84',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من هو الملك السعودي الذي دعا إلى حظر النفط عام 1973؟',
       answer: 'الملك فيصل'
     },
     {
       id: 'biographies-e85',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من هو الزعيم الفلسطيني الذي وقع اتفاق أوسلو؟',
       answer: 'ياسر عرفات'
     },
     {
       id: 'biographies-e86',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من هو المجاهد الليبي الذي قاد المقاومة ضد إيطاليا؟',
       answer: 'عمر المختار'
     },
     {
       id: 'biographies-e87',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من هو الزعيم المغربي الذي قاد مقاومة الريف ضد إسبانيا؟',
       answer: 'محمد بن عبد الكريم الخطابي'
     },
     {
       id: 'biographies-e88',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من هي المطربة اللبنانية الملقبة بجارة القمر؟',
       answer: 'فيروز'
     },
     {
       id: 'biographies-e89',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من هو الفنان السعودي الملقب بفنان العرب؟',
       answer: 'محمد عبده'
     },
     {
       id: 'biographies-e90',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من هو المطرب السعودي الملقب بصوت الأرض؟',
       answer: 'طلال مداح'
     },
     {
       id: 'biographies-e91',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من هو المصلح المصري صاحب كتاب «رسالة التوحيد»؟',
       answer: 'الشيخ محمد عبده'
     },
     {
       id: 'biographies-e92',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من هو المفكر الإسلامي الذي أصدر مع محمد عبده مجلة «العروة الوثقى»؟',
       answer: 'جمال الدين الأفغاني'
     },
     {
       id: 'biographies-e93',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من هو الفقيه الملقب بشيخ الإسلام وصاحب «مجموع الفتاوى»؟',
       answer: 'ابن تيمية'
     },
     {
       id: 'biographies-e94',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من هو المؤرخ صاحب «تاريخ الرسل والملوك»؟',
       answer: 'الطبري'
     },
     {
       id: 'biographies-e95',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من هو المؤرخ صاحب «البداية والنهاية»؟',
       answer: 'ابن كثير'
     },
     {
       id: 'biographies-e96',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من هو صاحب كتاب «رياض الصالحين»؟',
       answer: 'النووي'
     },
     {
       id: 'biographies-e97',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من هو الحافظ صاحب «فتح الباري» شرح صحيح البخاري؟',
       answer: 'ابن حجر العسقلاني'
     },
     {
       id: 'biographies-e98',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من هي العابدة الصوفية الشهيرة بحبها لله؟',
       answer: 'رابعة العدوية'
     },
     {
       id: 'biographies-e99',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من هو التابعي الملقب بإمام أهل البصرة؟',
       answer: 'الحسن البصري'
     },
     {
       id: 'biographies-e100',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من هو الخليفة العباسي الذي بنى مدينة بغداد؟',
       answer: 'أبو جعفر المنصور'
@@ -719,7 +719,7 @@ window.JEEM_DOORS.push({
     /* ===== المستوى 3: صعب (300) ===== */
     {
       id: 'biographies-e101',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'من هو الفقيه الأندلسي صاحب «المحلى» ومن أعلام الظاهرية؟',
       answer: 'ابن حزم'
@@ -740,7 +740,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e104',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'من هو الأديب الأندلسي صاحب الكتاب الموسوعي «العقد الفريد»؟',
       answer: 'ابن عبد ربه'
@@ -810,7 +810,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e114',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'من هو الرحالة الذي وصف رحلته إلى بلاد البلغار سنة 921م؟',
       answer: 'ابن فضلان'
@@ -824,7 +824,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e116',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'من هو صاحب «وفيات الأعيان»؟',
       answer: 'ابن خلكان'
@@ -838,49 +838,49 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e118',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'من هو المؤرخ المصري صاحب «السلوك لمعرفة دول الملوك»؟',
       answer: 'المقريزي'
     },
     {
       id: 'biographies-e119',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'من هو الفلكي المسلم صاحب «الزيج الصابئ»؟',
       answer: 'البتاني'
     },
     {
       id: 'biographies-e120',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'من هو الطبيب النباتي الأندلسي صاحب «الجامع لمفردات الأدوية»؟',
       answer: 'ابن البيطار'
     },
     {
       id: 'biographies-e121',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'من هو الرياضي والفلكي صاحب «مفتاح الحساب» ومن أوائل من استخدموا الكسور العشرية؟',
       answer: 'الكاشي'
     },
     {
       id: 'biographies-e122',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'من هو العالم صاحب «ميزان الحكمة»؟',
       answer: 'الخازني'
     },
     {
       id: 'biographies-e123',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'من هو الفيلسوف المسلم صاحب «تهذيب الأخلاق»؟',
       answer: 'مسكويه'
     },
     {
       id: 'biographies-e124',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'من هو الشاعر المخضرم صاحب قصيدة «بانت سعاد»؟',
       answer: 'كعب بن زهير'
@@ -894,14 +894,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e126',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'من هو قائد المسلمين في معركة القادسية؟',
       answer: 'سعد بن أبي وقاص'
     },
     {
       id: 'biographies-e127',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'من هو القائد الذي عبر إلى الأندلس وفتحها؟',
       answer: 'طارق بن زياد'
@@ -915,7 +915,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e129',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'من هو السلطان العثماني الذي فتح القسطنطينية؟',
       answer: 'محمد الفاتح'
@@ -929,7 +929,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e131',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'من هو السلطان العثماني الملقب بالقانوني؟',
       answer: 'سليمان القانوني'
@@ -957,7 +957,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e135',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'من هو الطبيب المصري الذي قدّم برنامج «العلم والإيمان»؟',
       answer: 'مصطفى محمود'
@@ -978,7 +978,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e138',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'من هو المطرب المصري الملقب بالعندليب الأسمر؟',
       answer: 'عبد الحليم حافظ'
@@ -999,14 +999,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e141',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'من هي المطربة السورية الشقيقة للموسيقار فريد الأطرش؟',
       answer: 'أسمهان'
     },
     {
       id: 'biographies-e142',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'من هو الكاتب المصري صاحب مسرحية «أهل الكهف»؟',
       answer: 'توفيق الحكيم'
@@ -1027,7 +1027,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e145',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'من هو المفكر الفلسطيني الأمريكي صاحب كتاب «الاستشراق»؟',
       answer: 'إدوارد سعيد'
@@ -1055,7 +1055,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e149',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'من هو الإمام صاحب كتاب «زاد المعاد في هدي خير العباد»؟',
       answer: 'ابن القيم'
@@ -1078,7 +1078,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e152',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'من هو مؤسس الدولة الأموية في الأندلس؟',
       answer: 'عبد الرحمن الداخل'
@@ -1092,7 +1092,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e154',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'من هو مؤلف «مغني اللبيب» في النحو؟',
       answer: 'ابن هشام الأنصاري'
@@ -1127,7 +1127,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e159',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'من هو الفلكي البولوني الذي طرح أن الشمس مركز الكون؟',
       answer: 'كوبرنيكوس'
@@ -1141,21 +1141,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e161',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'من هو العالم اليوناني الذي اكتشف قانون الطفو؟',
       answer: 'أرخميدس'
     },
     {
       id: 'biographies-e162',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من هو الفيلسوف اليوناني الذي يُعد أبًا للفلسفة الأخلاقية ولم يترك كتابًا؟',
       answer: 'سقراط'
     },
     {
       id: 'biographies-e163',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من هو صاحب كتاب «الجمهورية»؟',
       answer: 'أفلاطون'
@@ -1169,35 +1169,35 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e165',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من هو القائد المقدوني الذي أسس مدينة الإسكندرية؟',
       answer: 'الإسكندر الأكبر'
     },
     {
       id: 'biographies-e166',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من هو الجنرال الروماني الذي عبر نهر الروبيكون عام 49 ق.م؟',
       answer: 'يوليوس قيصر'
     },
     {
       id: 'biographies-e167',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'من هو البحار الذي وصل إلى أمريكا سنة 1492؟',
       answer: 'كريستوفر كولومبوس'
     },
     {
       id: 'biographies-e168',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من هو البحار الذي قاد أول رحلة بحرية حول العالم؟',
       answer: 'فرديناند ماجلان'
     },
     {
       id: 'biographies-e169',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من هو مؤسس إمبراطورية المغول؟',
       answer: 'جنكيز خان'
@@ -1211,28 +1211,28 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e171',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من هي الفتاة الفرنسية التي قادت الجيش ضد الإنجليز؟',
       answer: 'جان دارك'
     },
     {
       id: 'biographies-e172',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من هو النحات والرسام الإيطالي صاحب تمثال «داود»؟',
       answer: 'مايكل أنجلو'
     },
     {
       id: 'biographies-e173',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من هو الرسام الهولندي صاحب «الليلة الساطعة»؟',
       answer: 'فان غوخ'
     },
     {
       id: 'biographies-e174',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من هو الرسام الإسباني صاحب «غرنيكا»؟',
       answer: 'بابلو بيكاسو'
@@ -1246,7 +1246,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e176',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من هو الموسيقار النمساوي الذي ألّف «الناي السحري»؟',
       answer: 'موتسارت'
@@ -1267,14 +1267,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e179',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من هو الموسيقار الروسي صاحب «بحيرة البجع»؟',
       answer: 'تشايكوفسكي'
     },
     {
       id: 'biographies-e180',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من هو مؤسس علم التحليل النفسي؟',
       answer: 'سيغموند فرويد'
@@ -1288,7 +1288,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e182',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من هو الكيميائي الروسي واضع الجدول الدوري؟',
       answer: 'مندليف'
@@ -1309,14 +1309,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e185',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من هو الفيزيائي البريطاني صاحب «تاريخ موجز للزمن»؟',
       answer: 'ستيفن هوكينغ'
     },
     {
       id: 'biographies-e186',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من هو العالم والمخترع الذي اشتهر بمحولاته الكهربائية؟',
       answer: 'نيكولا تسلا'
@@ -1337,7 +1337,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e189',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من هو عالم الرياضيات الإنجليزي الذي يُعد أبًا للحاسوب؟',
       answer: 'آلان تورينغ'
@@ -1372,42 +1372,42 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'biographies-e194',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من هي الراهبة التي كرّست حياتها لخدمة الفقراء وحازت نوبل للسلام؟',
       answer: 'الأم تيريزا'
     },
     {
       id: 'biographies-e195',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'من هو العداء الجامايكي الذي يحمل الرقم القياسي في 100 متر؟',
       answer: 'يوسين بولت'
     },
     {
       id: 'biographies-e196',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من هو السباح الأمريكي صاحب أكبر عدد من الميداليات الذهبية الأولمبية؟',
       answer: 'مايكل فيلبس'
     },
     {
       id: 'biographies-e197',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من هو اللاعب البرازيلي الملقب بالظاهرة؟',
       answer: 'رونالدو نازاريو'
     },
     {
       id: 'biographies-e198',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'من هو اللاعب المصري الملقب بالملك المصري؟',
       answer: 'محمد صلاح'
     },
     {
       id: 'biographies-e199',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من الفيلسوف الصيني صاحب كتاب «المحاورات»؟',
       answer: 'كونفوشيوس'
@@ -1416,8 +1416,8 @@ window.JEEM_DOORS.push({
       id: 'biographies-e200',
       difficulty: 4,
       type: 'text',
-      question: 'من هو الاقتصادي البنغلاديشي الذي أسس بنك جرامين للحوافز الصغيرة؟',
-      answer: 'محمد يونس'
+      question: "من هو الاقتصادي البنغلاديشي الذي أسس بنك جرامين للقروض الصغيرة؟",
+      answer: "محمد يونس"
     }
 
   ]

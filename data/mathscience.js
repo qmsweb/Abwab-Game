@@ -64,7 +64,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'mathscience-e8',
-      difficulty: 1,
+      difficulty: 3,
       type: 'text',
       question: 'كم ضلعًا للشكل السداسي؟',
       answer: '6'
@@ -169,7 +169,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'mathscience-e23',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما نصف قطر دائرة طول قطرها 10 سم؟',
       answer: '5 سم'
@@ -190,7 +190,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'mathscience-e26',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما الكائن الذي يصنع غذاءه بعملية البناء الضوئي؟',
       answer: 'النبات'
@@ -232,14 +232,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'mathscience-e32',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'كم يساوي 2 + 3 × 4؟',
       answer: '14'
     },
     {
       id: 'mathscience-e33',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما أصغر عدد أولي؟',
       answer: '2'
@@ -253,21 +253,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'mathscience-e35',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما الغاز الذي تمتصه النباتات في عملية البناء الضوئي؟',
       answer: 'ثاني أكسيد الكربون'
     },
     {
       id: 'mathscience-e36',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما الكوكب الأقرب إلى الشمس؟',
       answer: 'عطارد'
     },
     {
       id: 'mathscience-e37',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما وحدة قياس القوة؟',
       answer: 'النيوتن'
@@ -288,14 +288,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'mathscience-e40',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'كم ضلعًا للشكل الخماسي؟',
       answer: '5'
     },
     {
       id: 'mathscience-e41',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما أكبر عظمة في جسم الإنسان؟',
       answer: 'عظم الفخذ'
@@ -323,7 +323,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'mathscience-e45',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'كم يساوي 1/2 + 1/4؟',
       answer: '3/4'
@@ -408,308 +408,308 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'mathscience-e57',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما قيمة س في المعادلة س − 9 = 5؟',
       answer: '14'
     },
     {
       id: 'mathscience-e58',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'كم مجموع زوايا الشكل الرباعي؟',
       answer: '360 درجة'
     },
     {
       id: 'mathscience-e59',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'كم يساوي 15% من 200؟',
       answer: '30'
     },
     {
       id: 'mathscience-e60',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'إذا كان الكيلوغرام 1000 جرام فكم جرامًا في 2.5 كيلوغرام؟',
       answer: '2500'
     },
     {
       id: 'mathscience-e61',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما مساحة مثلث قاعدته 14 وارتفاعه 5؟',
       answer: '35'
     },
     {
       id: 'mathscience-e62',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الصيغة الكيميائية للماء؟',
       answer: 'H2O'
     },
     {
       id: 'mathscience-e63',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الغاز الأكثر وفرة في الغلاف الجوي؟',
       answer: 'النيتروجين'
     },
     {
       id: 'mathscience-e64',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما العضو الذي يفرز الأنسولين؟',
       answer: 'البنكرياس'
     },
     {
       id: 'mathscience-e65',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'أي فيتامين يصنعه الجلد بمساعدة أشعة الشمس؟',
       answer: 'فيتامين د'
     },
     {
       id: 'mathscience-e66',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'كم يساوي 5² − 3²؟',
       answer: '16'
     },
     {
       id: 'mathscience-e67',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'كم يساوي 0.5 × 24؟',
       answer: '12'
     },
     {
       id: 'mathscience-e68',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الوحدة التي تقاس بها الطاقة؟',
       answer: 'الجول'
     },
     {
       id: 'mathscience-e69',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الظاهرة التي يحجب فيها القمر ضوء الشمس عن الأرض؟',
       answer: 'الكسوف'
     },
     {
       id: 'mathscience-e70',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم أقرب مجرة كبيرة إلى مجرتنا؟',
       answer: 'مجرة أندروميدا'
     },
     {
       id: 'mathscience-e71',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'كم عدد العظام في جسم الإنسان البالغ؟',
       answer: '206'
     },
     {
       id: 'mathscience-e72',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما العنصر الأكثر وفرة في القشرة الأرضية؟',
       answer: 'الأكسجين'
     },
     {
       id: 'mathscience-e73',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'كم يساوي 7 × 9؟',
       answer: '63'
     },
     {
       id: 'mathscience-e74',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'كم يساوي 121 ÷ 11؟',
       answer: '11'
     },
     {
       id: 'mathscience-e75',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'إذا كان احتمال هطول المطر 30% فما احتمال عدم هطوله؟',
       answer: '70%'
     },
     {
       id: 'mathscience-e76',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم القطعة المستقيمة التي تصل بين نقطتين على الدائرة وتمر بالمركز؟',
       answer: 'القطر'
     },
     {
       id: 'mathscience-e77',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الكوكب الذي يشبه الأرض في الحجم ويسمى توأمها؟',
       answer: 'الزهرة'
     },
     {
       id: 'mathscience-e78',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما وحدة قياس الضغط؟',
       answer: 'الباسكال'
     },
     {
       id: 'mathscience-e79',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الجهاز الذي ينسق جميع وظائف الجسم؟',
       answer: 'الجهاز العصبي'
     },
     {
       id: 'mathscience-e80',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'كم يساوي 2/5 من 100؟',
       answer: '40'
     },
     {
       id: 'mathscience-e81',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'كم يساوي 9 × 9 + 1؟',
       answer: '82'
     },
     {
       id: 'mathscience-e82',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما البروتين الذي يعطي الدم لونه الأحمر؟',
       answer: 'الهيموغلوبين'
     },
     {
       id: 'mathscience-e83',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'كم عدد كواكب المجموعة الشمسية؟',
       answer: 'ثمانية'
     },
     {
       id: 'mathscience-e84',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'إذا كان ثمن الكتاب 15 ريالًا فكم ثمن ثلاثة كتب؟',
       answer: '45 ريالًا'
     },
     {
       id: 'mathscience-e85',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما محيط دائرة قطرها 10 سم (اعتبر ط = 3.14)؟',
       answer: '31.4 سم'
     },
     {
       id: 'mathscience-e86',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الغاز الرئيسي المسبب للاحتباس الحراري الناتج عن نشاط الإنسان؟',
       answer: 'ثاني أكسيد الكربون'
     },
     {
       id: 'mathscience-e87',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما العضو المسؤول عن تنقية الدم وتكوين البول؟',
       answer: 'الكلى'
     },
     {
       id: 'mathscience-e88',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'كم يساوي 3 × (4 + 5)؟',
       answer: '27'
     },
     {
       id: 'mathscience-e89',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الظاهرة التي ينتج عنها تعاقب الليل والنهار؟',
       answer: 'دوران الأرض حول نفسها'
     },
     {
       id: 'mathscience-e90',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الجسيم ذو الشحنة السالبة في الذرة؟',
       answer: 'الإلكترون'
     },
     {
       id: 'mathscience-e91',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'كم يساوي 1/4 + 1/2؟',
       answer: '3/4'
     },
     {
       id: 'mathscience-e92',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'كم دقيقة في الساعة ونصف؟',
       answer: '90'
     },
     {
       id: 'mathscience-e93',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الفيتامين الموجود بكثرة في الحمضيات؟',
       answer: 'فيتامين ج'
     },
     {
       id: 'mathscience-e94',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما العنصر الذي رمزه الكيميائي Fe؟',
       answer: 'الحديد'
     },
     {
       id: 'mathscience-e95',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'كم يساوي 5! (مضروب العدد 5)؟',
       answer: '120'
     },
     {
       id: 'mathscience-e96',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الوسط الحسابي للأعداد 5 و8 و12 و19؟',
       answer: '11'
     },
     {
       id: 'mathscience-e97',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'كم سنتيمترًا في 2.5 متر؟',
       answer: '250'
     },
     {
       id: 'mathscience-e98',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما العضو الذي يتنفس به السمك؟',
       answer: 'الخياشيم'
     },
     {
       id: 'mathscience-e99',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'كم ضلعًا للشكل العشاري؟',
       answer: 'عشرة أضلاع'
     },
     {
       id: 'mathscience-e100',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'كم يساوي 100 ÷ 4؟',
       answer: '25'
@@ -724,14 +724,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'mathscience-e102',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما ناتج رفع العدد 2 إلى القوة الخامسة؟',
       answer: '32'
     },
     {
       id: 'mathscience-e103',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما الجذر التربيعي للعدد 225؟',
       answer: '15'
@@ -745,14 +745,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'mathscience-e105',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'كم يساوي 20% من 350؟',
       answer: '70'
     },
     {
       id: 'mathscience-e106',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما قيمة (س + 2)² عندما س = 3؟',
       answer: '25'
@@ -766,21 +766,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'mathscience-e108',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'من العالم الذي اكتشف قانون الجذب العام؟',
       answer: 'إسحاق نيوتن'
     },
     {
       id: 'mathscience-e109',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما وحدة قياس المقاومة الكهربائية؟',
       answer: 'الأوم'
     },
     {
       id: 'mathscience-e110',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الصيغة الكيميائية لملح الطعام؟',
       answer: 'NaCl'
@@ -801,7 +801,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'mathscience-e113',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما سرعة الضوء التقريبية في الفراغ؟',
       answer: '300 ألف كيلومتر في الثانية'
@@ -822,7 +822,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'mathscience-e116',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'كم يساوي 3/4 × 2/3؟',
       answer: '1/2'
@@ -836,7 +836,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'mathscience-e118',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما أقسى مادة طبيعية معروفة؟',
       answer: 'الألماس'
@@ -850,7 +850,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'mathscience-e120',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم التغير الذي يتحول فيه السائل إلى غاز؟',
       answer: 'التبخر'
@@ -871,42 +871,42 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'mathscience-e123',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'كم يساوي 2 × 3 × 5 × 7؟',
       answer: '210'
     },
     {
       id: 'mathscience-e124',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما وحدة قياس شدة التيار الكهربائي؟',
       answer: 'الأمبير'
     },
     {
       id: 'mathscience-e125',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم القوة التي تقاوم حركة الأجسام على الأسطح؟',
       answer: 'الاحتكاك'
     },
     {
       id: 'mathscience-e126',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'كم يساوي 0.25 × 0.4؟',
       answer: '0.1'
     },
     {
       id: 'mathscience-e127',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الصيغة الكيميائية لثاني أكسيد الكربون؟',
       answer: 'CO2'
     },
     {
       id: 'mathscience-e128',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الجزيء المسؤول عن نقل الصفات الوراثية؟',
       answer: 'الحمض النووي'
@@ -920,147 +920,147 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'mathscience-e130',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم القانون الذي ينص على أن لكل فعل رد فعل مساويًا له في المقدار ومعاكسًا في الاتجاه؟',
       answer: 'قانون نيوتن الثالث'
     },
     {
       id: 'mathscience-e131',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'كم يساوي 101 × 101؟',
       answer: '10201'
     },
     {
       id: 'mathscience-e132',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم الغدة التي تسمى سيدة الغدد الصماء؟',
       answer: 'الغدة النخامية'
     },
     {
       id: 'mathscience-e133',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'كم يساوي 15% من 420؟',
       answer: '63'
     },
     {
       id: 'mathscience-e134',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم الطبقة الجوية التي تحدث فيها معظم التغيرات الجوية؟',
       answer: 'التروبوسفير'
     },
     {
       id: 'mathscience-e135',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'كم حلًا للمعادلة س² = 9؟',
       answer: 'حلان'
     },
     {
       id: 'mathscience-e136',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم عملية تحويل الجلوكوز إلى طاقة داخل الخلية؟',
       answer: 'التنفس الخلوي'
     },
     {
       id: 'mathscience-e137',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'كم محيط مستطيل طوله 12 وعرضه 7؟',
       answer: '38'
     },
     {
       id: 'mathscience-e138',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'كم يساوي 7 × 0.5 + 6؟',
       answer: '9.5'
     },
     {
       id: 'mathscience-e139',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم العنصر الأخف في الجدول الدوري؟',
       answer: 'الهيدروجين'
     },
     {
       id: 'mathscience-e140',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما مقدار تسارع الجاذبية الأرضية تقريبًا؟',
       answer: '9.8 م/ث²'
     },
     {
       id: 'mathscience-e141',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما قياس الزاوية المستقيمة؟',
       answer: '180 درجة'
     },
     {
       id: 'mathscience-e142',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'كم يساوي (12 × 12) ÷ 4؟',
       answer: '36'
     },
     {
       id: 'mathscience-e143',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم أقرب نجم إلى الأرض بعد الشمس؟',
       answer: 'بروكسيما سنتوري'
     },
     {
       id: 'mathscience-e144',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما ناتج ضرب النصف في الربع؟',
       answer: '1/8'
     },
     {
       id: 'mathscience-e145',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم الجهاز الذي يقيس شدة التيار الكهربائي؟',
       answer: 'الأميتر'
     },
     {
       id: 'mathscience-e146',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'كم عدد الكروموسومات في الخلية البشرية الطبيعية؟',
       answer: '46'
     },
     {
       id: 'mathscience-e147',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما مساحة مربع طول قطره 10 سم؟',
       answer: '50 سم²'
     },
     {
       id: 'mathscience-e148',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'كم يساوي 4³ ÷ 4²؟',
       answer: '4'
     },
     {
       id: 'mathscience-e149',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'من العالم الذي صاغ نظرية النسبية؟',
       answer: 'ألبرت أينشتاين'
     },
     {
       id: 'mathscience-e150',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما ناتج تقريب العدد 3.14159 إلى منزلتين عشريتين؟',
       answer: '3.14'
@@ -1077,8 +1077,8 @@ window.JEEM_DOORS.push({
       id: 'mathscience-e152',
       difficulty: 4,
       type: 'text',
-      question: 'كم عدد أقطار الشكل الثماني؟',
-      answer: '20'
+      question: "كم عدد أقطار المضلع الثماني (المثمّن)؟",
+      answer: "20"
     },
     {
       id: 'mathscience-e153',
@@ -1110,7 +1110,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'mathscience-e157',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الجسيم المتعادل الشحنة داخل نواة الذرة؟',
       answer: 'النيوترون'
@@ -1180,7 +1180,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'mathscience-e167',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الكوكب الذي أُخرج من قائمة الكواكب عام 2006؟',
       answer: 'بلوتو'
@@ -1201,7 +1201,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'mathscience-e170',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الحمض الموجود في المعدة؟',
       answer: 'حمض الهيدروكلوريك'
@@ -1278,35 +1278,35 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'mathscience-e181',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'كم يساوي 7 × 8 × 9؟',
       answer: '504'
     },
     {
       id: 'mathscience-e182',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'كم يساوي 0.1 × 0.2؟',
       answer: '0.02'
     },
     {
       id: 'mathscience-e183',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'كم يساوي 12% من 150؟',
       answer: '18'
     },
     {
       id: 'mathscience-e184',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما وحدة قياس التردد؟',
       answer: 'الهرتز'
     },
     {
       id: 'mathscience-e185',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'كم يساوي مجموع الأعداد من 1 إلى 10؟',
       answer: '55'
@@ -1327,7 +1327,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'mathscience-e188',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من العالم الذي وضع قوانين الوراثة؟',
       answer: 'غريغور مندل'
@@ -1369,21 +1369,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'mathscience-e194',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'كم يساوي 1000 ÷ 8؟',
       answer: '125'
     },
     {
       id: 'mathscience-e195',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الخلية الأساسية في النسيج العصبي؟',
       answer: 'العصبون'
     },
     {
       id: 'mathscience-e196',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من العالم الذي اكتشف البنسلين؟',
       answer: 'ألكسندر فلمنج'
@@ -1411,7 +1411,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'mathscience-e200',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'كم يساوي 100 − (2 × 3)²؟',
       answer: '64'

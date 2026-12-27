@@ -43,35 +43,35 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'general-e5',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'كم لاعبًا يضم الفريق الواحد في كرة السلة؟',
       answer: '5 لاعبين'
     },
     {
       id: 'general-e6',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما الرياضة التي تُلعب بالمضرب والكرة الصفراء؟',
       answer: 'التنس'
     },
     {
       id: 'general-e7',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم المسابقة الأوروبية لأقوى أندية كرة القدم؟',
       answer: 'دوري أبطال أوروبا'
     },
     {
       id: 'general-e8',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'كم بيضة في الدرزن؟',
       answer: '12 بيضة'
     },
     {
       id: 'general-e9',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما المشروب الساخن المصنوع من البن المحمص؟',
       answer: 'القهوة'
@@ -358,7 +358,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'general-e50',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الشهر الأول في التقويم الميلادي؟',
       answer: 'يناير'
@@ -381,7 +381,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'general-e53',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما المدينة التي استضافت أول ألعاب أولمبية حديثة؟',
       answer: 'أثينا'
@@ -395,70 +395,70 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'general-e55',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الجائزة التي تُمنح لأفضل لاعب كرة قدم في العالم؟',
       answer: 'الكرة الذهبية'
     },
     {
       id: 'general-e56',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما النادي الإنجليزي الملقب بالشياطين الحمر؟',
       answer: 'مانشستر يونايتد'
     },
     {
       id: 'general-e57',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما النادي الإسباني الملقب بالبلوغرانا؟',
       answer: 'برشلونة'
     },
     {
       id: 'general-e58',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'كم لاعبًا في فريق الكرة الطائرة داخل الملعب؟',
       answer: '6 لاعبين'
     },
     {
       id: 'general-e59',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما أقصر مسافة في سباقات العدو الأولمبية؟',
       answer: '100 متر'
     },
     {
       id: 'general-e60',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'كم مربعًا في رقعة الشطرنج؟',
       answer: '64 مربعًا'
     },
     {
       id: 'general-e61',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما القطعة الأقوى في لعبة الشطرنج؟',
       answer: 'الوزير'
     },
     {
       id: 'general-e62',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الشركة الألمانية التي شعارها نجمة ثلاثية؟',
       answer: 'مرسيدس-بنز'
     },
     {
       id: 'general-e63',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الشركة الأمريكية التي أنتجت سيارة موستانج؟',
       answer: 'فورد'
     },
     {
       id: 'general-e64',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما طراز فولكسفاغن الشعبي الذي اكتسح العالم؟',
       answer: 'بيتل'
@@ -479,28 +479,28 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'general-e67',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الطبق الهندي الشهير من الأرز والتوابل؟',
       answer: 'البرياني'
     },
     {
       id: 'general-e68',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم السلطة الشامية الشهيرة المكونة من الخبز المحمص والخضار والسماق؟',
       answer: 'الفتوش'
     },
     {
       id: 'general-e69',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الحلوى التركية من العجين الرقيق والقطر؟',
       answer: 'البقلاوة'
     },
     {
       id: 'general-e70',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما البهار الأصفر الذي يعطي الكاري لونه؟',
       answer: 'الكركم'
@@ -514,7 +514,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'general-e72',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما الجهاز الذي يقيس سرعة السيارة؟',
       answer: 'عداد السرعة'
@@ -558,7 +558,7 @@ window.JEEM_DOORS.push({
       id: 'general-e78',
       difficulty: 2,
       type: 'text',
-      question: 'ما تطبيق المراسلة الذي اشترته فيسبوك عام 2014؟',
+      question: 'ما تطبيق المراسلة الذي اشتراه فيسبوك عام 2014؟',
       answer: 'واتساب'
     },
     {
@@ -584,7 +584,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'general-e82',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما المهرجان الأوروبي الذي يمنح السعفة الذهبية؟',
       answer: 'مهرجان كان'
@@ -598,14 +598,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'general-e84',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما المسابقة الغنائية الأوروبية السنوية؟',
       answer: 'يوروفيجن'
     },
     {
       id: 'general-e85',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما المسافة التقريبية لسباق الماراثون؟',
       answer: '42 كيلومترًا'
@@ -626,42 +626,42 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'general-e88',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما الطائر الذي يُقدم في عيد الشكر الأمريكي؟',
       answer: 'الديك الرومي'
     },
     {
       id: 'general-e89',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما الخبز الفرنسي الطويل؟',
       answer: 'الباغيت'
     },
     {
       id: 'general-e90',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما الجبن الإيطالي المستخدم في البيتزا؟',
       answer: 'الموزاريلا'
     },
     {
       id: 'general-e91',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما الفطر الأغلى في العالم؟',
       answer: 'الكمأة'
     },
     {
       id: 'general-e92',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما البهار الأغلى في العالم؟',
       answer: 'الزعفران'
     },
     {
       id: 'general-e93',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما القهوة الإيطالية القوية التي تُقدم في فنجان صغير؟',
       answer: 'الإسبريسو'
@@ -682,7 +682,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'general-e96',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما الشركة السويسرية الشهيرة في صناعة الشوكولاتة؟',
       answer: 'نستله'
@@ -696,14 +696,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'general-e98',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما الشركة السويدية الشهيرة في صناعة الأثاث؟',
       answer: 'إيكيا'
     },
     {
       id: 'general-e99',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما اللعبة التي تُلعب بكرات ثقيلة نحو أقماع؟',
       answer: 'البولينغ'
@@ -719,252 +719,252 @@ window.JEEM_DOORS.push({
     /* ===== المستوى 3: صعب (300) ===== */
     {
       id: 'general-e101',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما المنتخب الفائز بكأس العالم 2010؟',
       answer: 'إسبانيا'
     },
     {
       id: 'general-e102',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما المنتخب الفائز بكأس العالم 2006؟',
       answer: 'إيطاليا'
     },
     {
       id: 'general-e103',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما أول منتخب عربي يصل إلى المربع الذهبي في كأس العالم؟',
       answer: 'المغرب'
     },
     {
       id: 'general-e104',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'كم لاعبًا في فريق الرغبي؟',
       answer: '15 لاعبًا'
     },
     {
       id: 'general-e105',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'كم لاعبًا في فريق الكرة الطائرة الشاطئية؟',
-      answer: '2'
+      answer: "لاعبان"
     },
     {
       id: 'general-e106',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما النادي الأكثر تتويجًا بدوري أبطال أوروبا؟',
       answer: 'ريال مدريد'
     },
     {
       id: 'general-e107',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الملعب الذي أُقيم فيه نهائي كأس العالم 2022؟',
       answer: 'ملعب لوسيل'
     },
     {
       id: 'general-e108',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الرياضة التي يتنافس فيها الفرسان على قفز الحواجز؟',
       answer: 'الفروسية'
     },
     {
       id: 'general-e109',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما أكبر رقم في لعبة الروليت؟',
       answer: '36'
     },
     {
       id: 'general-e110',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما البطولة الكبرى للتنس التي تُلعب على العشب؟',
       answer: 'ويمبلدون'
     },
     {
       id: 'general-e111',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما البطولة الكبرى للتنس التي تُقام في أستراليا؟',
       answer: 'أستراليا المفتوحة'
     },
     {
       id: 'general-e112',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما الكأس الممنوحة لبطل أمم أوروبا؟',
       answer: 'كأس هنري ديلوناي'
     },
     {
       id: 'general-e113',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما أول سيارة أُنتجت بكميات كبيرة في العالم؟',
       answer: 'فورد موديل تي'
     },
     {
       id: 'general-e114',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما التقنية التي تحدد موقع السفن عبر الأقمار الصناعية؟',
       answer: 'نظام تحديد المواقع'
     },
     {
       id: 'general-e115',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الجهاز الذي استخدمه غاليليو لرصد الأجرام؟',
       answer: 'التلسكوب'
     },
     {
       id: 'general-e116',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الطبق المغربي الشهير من السميد واللحم والخضار؟',
       answer: 'الكسكس'
     },
     {
       id: 'general-e117',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الحلوى الشامية الشهيرة من السميد والفستق؟',
       answer: 'الكنافة'
     },
     {
       id: 'general-e118',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الحلوى المصرية من السميد والقطر؟',
       answer: 'البسبوسة'
     },
     {
       id: 'general-e119',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما المشروب الروسي المخمر من الخبز؟',
       answer: 'الكفاس'
     },
     {
       id: 'general-e120',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما المشروب الياباني المخمر من الأرز؟',
       answer: 'الساكي'
     },
     {
       id: 'general-e121',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما الفاكهة ذات الرائحة النفاذة في جنوب شرق آسيا؟',
       answer: 'الدوريان'
     },
     {
       id: 'general-e122',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما أكثر المشروبات استهلاكًا في العالم بعد الماء؟',
       answer: 'الشاي'
     },
     {
       id: 'general-e123',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'كم شوطًا في مباراة البيسبول؟',
       answer: '9 أشواط'
     },
     {
       id: 'general-e124',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'كم لاعبًا في فريق الهوكي على الجليد؟',
       answer: '6 لاعبين'
     },
     {
       id: 'general-e125',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما سباق الدراجات السنوي الأشهر في فرنسا؟',
       answer: 'طواف فرنسا'
     },
     {
       id: 'general-e126',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما سباق السيارات الأشهر في العالم؟',
       answer: 'الفورمولا 1'
     },
     {
       id: 'general-e127',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما سباق السيارات الفرنسي الذي يستمر 24 ساعة؟',
       answer: 'سباق لومان'
     },
     {
       id: 'general-e128',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما المهرجان الألماني السنوي للبيرة في ميونخ؟',
       answer: 'أكتوبرفست'
     },
     {
       id: 'general-e129',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
-      question: 'من أي دولة تشتهر رقصة السامبا؟',
-      answer: 'البرازيل'
+      question: "في أي دولة تشتهر رقصة السامبا؟",
+      answer: "البرازيل"
     },
     {
       id: 'general-e130',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'كم سعرة حرارية في غرام الدهن الواحد؟',
       answer: '9 سعرات'
     },
     {
       id: 'general-e131',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'كم حرفًا في الأبجدية اللاتينية؟',
       answer: '26 حرفًا'
     },
     {
       id: 'general-e132',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما نظام التشغيل مفتوح المصدر الأشهر؟',
       answer: 'لينكس'
     },
     {
       id: 'general-e133',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما العلامة البريطانية الفاخرة التي تُعد سياراتها رمزًا للترف؟',
       answer: 'رولز رويس'
     },
     {
       id: 'general-e134',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الشركة الأمريكية الشهيرة في صناعة الدراجات النارية؟',
       answer: 'هارلي ديفيدسون'
     },
     {
       id: 'general-e135',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما الشركة الألمانية الشهيرة في صناعة الكاميرات؟',
       answer: 'لايكا'
     },
     {
       id: 'general-e136',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما العلامة الرياضية ذات الخطوط الثلاثة؟',
       answer: 'أديداس'
@@ -1020,7 +1020,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'general-e144',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما المشروب الإسباني المثلج من الفواكه والخمر؟',
       answer: 'سانغريا'
@@ -1041,14 +1041,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'general-e147',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما المقبلات الصينية المطبوخة على البخار؟',
       answer: 'الديم سم'
     },
     {
       id: 'general-e148',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما الشركة التي تصنع برنامج فوتوشوب؟',
       answer: 'أدوبي'
@@ -1071,21 +1071,21 @@ window.JEEM_DOORS.push({
     /* ===== المستوى 4: الأصعب (400) ===== */
     {
       id: 'general-e151',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما المنتخب الفائز بكأس العالم 1998؟',
       answer: 'فرنسا'
     },
     {
       id: 'general-e152',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما المنتخب الفائز بكأس العالم 2002؟',
       answer: 'البرازيل'
     },
     {
       id: 'general-e153',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'كم مرة فازت البرازيل بكأس العالم؟',
       answer: '5 مرات'
@@ -1134,24 +1134,24 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'general-e160',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما الطبق اليمني من اللحم المدفون ساعات؟',
       answer: 'المندي'
     },
     {
       id: 'general-e161',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما الطبق المصري من العدس والأرز والمعكرونة؟',
       answer: 'الكشري'
     },
     {
       id: 'general-e162',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
-      question: 'ما الحلوى الإيطالية من الكريمة والمسك؟',
-      answer: 'التيراميسو'
+      question: "ما الحلوى الإيطالية المصنوعة من الماسكاربوني والقهوة؟",
+      answer: "التيراميسو"
     },
     {
       id: 'general-e163',
@@ -1169,28 +1169,28 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'general-e165',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما العلامة اليابانية التي شعارها ثلاثة ألماس؟',
       answer: 'ميتسوبيشي'
     },
     {
       id: 'general-e166',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما العلامة الإيطالية التي شعارها ثور؟',
       answer: 'لامبورغيني'
     },
     {
       id: 'general-e167',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما العلامة الألمانية التي شعارها أربع حلقات؟',
       answer: 'أودي'
     },
     {
       id: 'general-e168',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما العلامة الفرنسية التي شعارها أسد؟',
       answer: 'بيجو'
@@ -1204,14 +1204,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'general-e170',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'ما أكبر سلسلة مطاعم في العالم؟',
       answer: 'ماكدونالدز'
     },
     {
       id: 'general-e171',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما العيد الهندي المليء بالألوان؟',
       answer: 'هولي'
@@ -1232,7 +1232,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'general-e174',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما الاحتفال الأيرلندي الأخضر في مارس؟',
       answer: 'سان باتريك'
@@ -1253,7 +1253,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'general-e177',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما العملة الرسمية لتركيا؟',
       answer: 'الليرة التركية'
@@ -1295,7 +1295,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'general-e183',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما العملة الرسمية لسويسرا؟',
       answer: 'الفرنك السويسري'
@@ -1316,21 +1316,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'general-e186',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما العملة الرسمية لروسيا؟',
       answer: 'الروبل'
     },
     {
       id: 'general-e187',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما العملة الرسمية للصين؟',
       answer: 'اليوان'
     },
     {
       id: 'general-e188',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'ما العملة الرسمية لبريطانيا؟',
       answer: 'الجنيه الإسترليني'
@@ -1344,7 +1344,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'general-e190',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'كم بوصة في القدم؟',
       answer: '12 بوصة'
@@ -1365,7 +1365,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'general-e193',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'كم عدد الأشهر الحرم؟',
       answer: '4 أشهر'
@@ -1379,42 +1379,42 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'general-e195',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما وحدة قياس نقاء الذهب؟',
       answer: 'القيراط'
     },
     {
       id: 'general-e196',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما أنقى عيار للذهب؟',
       answer: '24 قيراطًا'
     },
     {
       id: 'general-e197',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما وحدة قياس المسافات البحرية؟',
       answer: 'الميل البحري'
     },
     {
       id: 'general-e198',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما المقياس الذي تُقاس به الحرارة في أمريكا؟',
       answer: 'فهرنهايت'
     },
     {
       id: 'general-e199',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما الشركة الأمريكية الشهيرة في صناعة طائرات الركاب؟',
       answer: 'بوينغ'
     },
     {
       id: 'general-e200',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما الشركة الأوروبية المنافسة لبوينغ في صناعة الطائرات؟',
       answer: 'إيرباص'

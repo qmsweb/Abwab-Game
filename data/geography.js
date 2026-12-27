@@ -161,28 +161,28 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e22',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما عاصمة باكستان؟',
       answer: 'إسلام أباد'
     },
     {
       id: 'geography-e23',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما عاصمة إندونيسيا؟',
       answer: 'جاكرتا'
     },
     {
       id: 'geography-e24',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما عاصمة تايلاند؟',
       answer: 'بانكوك'
     },
     {
       id: 'geography-e25',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما عاصمة كوريا الجنوبية؟',
       answer: 'سيول'
@@ -196,112 +196,112 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e27',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما عاصمة البرتغال؟',
       answer: 'لشبونة'
     },
     {
       id: 'geography-e28',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما عاصمة السويد؟',
       answer: 'ستوكهولم'
     },
     {
       id: 'geography-e29',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما عاصمة فنلندا؟',
       answer: 'هلسنكي'
     },
     {
       id: 'geography-e30',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما عاصمة بولندا؟',
       answer: 'وارسو'
     },
     {
       id: 'geography-e31',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما عاصمة النمسا؟',
       answer: 'فيينا'
     },
     {
       id: 'geography-e32',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما عاصمة سويسرا؟',
       answer: 'برن'
     },
     {
       id: 'geography-e33',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما عاصمة بلجيكا؟',
       answer: 'بروكسل'
     },
     {
       id: 'geography-e34',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما عاصمة هولندا؟',
       answer: 'أمستردام'
     },
     {
       id: 'geography-e35',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما عاصمة التشيك؟',
       answer: 'براغ'
     },
     {
       id: 'geography-e36',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما عاصمة المجر؟',
       answer: 'بودابست'
     },
     {
       id: 'geography-e37',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما عاصمة رومانيا؟',
       answer: 'بوخارست'
     },
     {
       id: 'geography-e38',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما عاصمة أوكرانيا؟',
       answer: 'كييف'
     },
     {
       id: 'geography-e39',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما عاصمة إثيوبيا؟',
       answer: 'أديس أبابا'
     },
     {
       id: 'geography-e40',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما عاصمة كينيا؟',
       answer: 'نيروبي'
     },
     {
       id: 'geography-e41',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما عاصمة السنغال؟',
       answer: 'داكار'
     },
     {
       id: 'geography-e42',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما أكبر صحراء في شبه الجزيرة العربية؟',
       answer: 'الربع الخالي'
@@ -392,7 +392,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e55',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما عاصمة منغوليا؟',
       answer: 'أولان باتور'
@@ -455,14 +455,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e64',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما عاصمة إستونيا؟',
       answer: 'تالين'
     },
     {
       id: 'geography-e65',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما عاصمة سلوفاكيا؟',
       answer: 'براتيسلافا'
@@ -497,28 +497,28 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e70',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما عاصمة تشاد؟',
       answer: 'نجامينا'
     },
     {
       id: 'geography-e71',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما عاصمة مالي؟',
       answer: 'باماكو'
     },
     {
       id: 'geography-e72',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما عاصمة النيجر؟',
       answer: 'نيامي'
     },
     {
       id: 'geography-e73',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما عاصمة تنزانيا؟',
       answer: 'دودوما'
@@ -546,14 +546,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e77',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما عاصمة مالطا؟',
       answer: 'فاليتا'
     },
     {
       id: 'geography-e78',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'ما عاصمة سنغافورة؟',
       answer: 'سنغافورة'
@@ -567,7 +567,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e80',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما النهر الذي يمر بمدينة نيويورك؟',
       answer: 'نهر هدسون'
@@ -602,21 +602,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e85',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما النهر الذي يمر بمدينة كييف؟',
       answer: 'نهر الدنيبر'
     },
     {
       id: 'geography-e86',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما النهر الذي يمر بمدينة حلب؟',
       answer: 'نهر قويق'
     },
     {
       id: 'geography-e87',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما أعلى قمة جبلية في أمريكا الشمالية؟',
       answer: 'جبل دينالي'
@@ -665,49 +665,49 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e94',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما السلسلة الجبلية الفاصلة بين فرنسا وإسبانيا؟',
       answer: 'جبال البرانس'
     },
     {
       id: 'geography-e95',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'ما الدولة التي يتوسط علمها قرص أحمر على خلفية بيضاء؟',
       answer: 'اليابان'
     },
     {
       id: 'geography-e96',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الدولة التي يتوسط علمها نجمة خماسية خضراء على خلفية حمراء؟',
       answer: 'المغرب'
     },
     {
       id: 'geography-e97',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الدولة التي يتوسط علمها هلال ونجمة بيضاء على أرضية خضراء؟',
       answer: 'باكستان'
     },
     {
       id: 'geography-e98',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الدولة التي يتكون علمها من صليب أزرق على خلفية بيضاء؟',
       answer: 'فنلندا'
     },
     {
       id: 'geography-e99',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الدولة التي يتكون علمها من أشرطة أفقية خضراء وبيضاء وحمراء يتوسطها شعار أحمر؟',
       answer: 'إيران'
     },
     {
       id: 'geography-e100',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'ما الدولة التي يتكون علمها من ثلاثة أشرطة رأسية زرقاء وبيضاء وحمراء؟',
       answer: 'فرنسا'
@@ -735,7 +735,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e104',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما أكبر دولة إفريقية من حيث المساحة؟',
       answer: 'الجزائر'
@@ -798,7 +798,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e113',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما عاصمة ناميبيا؟',
       answer: 'ويندهوك'
@@ -819,14 +819,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e116',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما عاصمة ساحل العاج؟',
       answer: 'ياموسوكرو'
     },
     {
       id: 'geography-e117',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما عاصمة غانا؟',
       answer: 'أكرا'
@@ -840,7 +840,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e119',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما عاصمة جمهورية الكونغو الديمقراطية؟',
       answer: 'كينشاسا'
@@ -889,7 +889,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e126',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما عاصمة بروناي؟',
       answer: 'بندر سري بكاوان'
@@ -903,14 +903,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e128',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما عاصمة نيوزيلندا؟',
       answer: 'ولينغتون'
     },
     {
       id: 'geography-e129',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما عاصمة أوروغواي؟',
       answer: 'مونتيفيديو'
@@ -931,7 +931,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e132',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما عاصمة سورينام؟',
       answer: 'باراماريبو'
@@ -966,14 +966,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e137',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما أعلى قمة في جبال الأنديز؟',
       answer: 'أكونكاغوا'
     },
     {
       id: 'geography-e138',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما أعلى قمة جبلية في أستراليا؟',
       answer: 'جبل كوسيوسكو'
@@ -1001,35 +1001,35 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e142',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما أكبر صحراء في أستراليا؟',
       answer: 'صحراء فيكتوريا الكبرى'
     },
     {
       id: 'geography-e143',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما الصحراء الواقعة في غرب الصين؟',
       answer: 'صحراء تكلامكان'
     },
     {
       id: 'geography-e144',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما الدولة التي ينبع منها نهرا دجلة والفرات؟',
       answer: 'تركيا'
     },
     {
       id: 'geography-e145',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما المضيق الذي يفصل جزيرة صقلية عن إيطاليا؟',
       answer: 'مضيق مسينة'
     },
     {
       id: 'geography-e146',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما المضيق الذي يربط بحر مرمرة بالبحر الأسود؟',
       answer: 'مضيق البوسفور'
@@ -1043,21 +1043,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e148',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما القناة التي تربط المحيط الأطلسي بالمحيط الهادئ؟',
       answer: 'قناة بنما'
     },
     {
       id: 'geography-e149',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما القناة التي تربط البحر المتوسط بالبحر الأحمر؟',
       answer: 'قناة السويس'
     },
     {
       id: 'geography-e150',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما القناة التي تربط بحر الشمال ببحر البلطيق؟',
       answer: 'قناة كيل'
@@ -1113,7 +1113,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e158',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما عاصمة فيجي؟',
       answer: 'سوفا'
@@ -1127,7 +1127,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e160',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما عاصمة جزر المالديف؟',
       answer: 'مالي'
@@ -1141,7 +1141,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e162',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما عاصمة موريشيوس؟',
       answer: 'بورت لويس'
@@ -1162,7 +1162,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e165',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما عاصمة جزر القمر؟',
       answer: 'موروني'
@@ -1183,14 +1183,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e168',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما عاصمة ليبيريا؟',
       answer: 'مونروفيا'
     },
     {
       id: 'geography-e169',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما عاصمة سيراليون؟',
       answer: 'فريتاون'
@@ -1211,28 +1211,28 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e172',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما عاصمة بوركينا فاسو؟',
       answer: 'واغادوغو'
     },
     {
       id: 'geography-e173',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما عاصمة جمهورية إفريقيا الوسطى؟',
       answer: 'بانغي'
     },
     {
       id: 'geography-e174',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما عاصمة جنوب السودان؟',
       answer: 'جوبا'
     },
     {
       id: 'geography-e175',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما عاصمة جيبوتي؟',
       answer: 'جيبوتي'
@@ -1246,14 +1246,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e177',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما عاصمة جامايكا؟',
       answer: 'كينغستون'
     },
     {
       id: 'geography-e178',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما عاصمة هايتي؟',
       answer: 'بورت أو برانس'
@@ -1267,21 +1267,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e180',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'ما عاصمة لوكسمبورغ؟',
       answer: 'لوكسمبورغ'
     },
     {
       id: 'geography-e181',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'ما عاصمة إمارة موناكو؟',
       answer: 'موناكو'
     },
     {
       id: 'geography-e182',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما عاصمة أندورا؟',
       answer: 'أندورا لا فيلا'
@@ -1295,7 +1295,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e184',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما عاصمة مقدونيا الشمالية؟',
       answer: 'سكوبيه'
@@ -1337,35 +1337,35 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'geography-e190',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'في أي قارة سُجّلت أدنى درجة حرارة على سطح الأرض؟',
       answer: 'أنتاركتيكا'
     },
     {
       id: 'geography-e191',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'ما الخط الوهمي الذي يقسم الكرة الأرضية إلى نصفين شمالي وجنوبي؟',
       answer: 'خط الاستواء'
     },
     {
       id: 'geography-e192',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم خط العرض الواقع عند 23.5 درجة شمال خط الاستواء؟',
       answer: 'مدار السرطان'
     },
     {
       id: 'geography-e193',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم خط العرض الواقع عند 23.5 درجة جنوب خط الاستواء؟',
       answer: 'مدار الجدي'
     },
     {
       id: 'geography-e194',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'ما أخفض نقطة على اليابسة في العالم؟',
       answer: 'البحر الميت'
@@ -1403,7 +1403,7 @@ window.JEEM_DOORS.push({
       difficulty: 4,
       type: 'text',
       question: 'ما أطول نهر في أستراليا؟',
-      answer: 'نهر مري'
+      answer: "نهر موراي"
     },
     {
       id: 'geography-e200',

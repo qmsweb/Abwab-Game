@@ -1,7 +1,7 @@
 /* ============================================================
    باب: اللغة العربية
    ------------------------------------------------------------
-   200 سؤال: 50 لكل مستوى (100/200/300/400).
+   200 سؤال: 50 لكل مستوى (25/50/75/100).
    ============================================================ */
 window.JEEM_DOORS = window.JEEM_DOORS || [];
 
@@ -10,7 +10,7 @@ window.JEEM_DOORS.push({
   name: 'اللغة العربية',
   desc: 'نحو وصرف وبلاغة',
   icon: 'arabic',
-  levels: [100, 200, 300, 400],
+  levels: [25, 50, 75, 100],
   bank: [
     {
       id: 'arabic-e1',
@@ -70,7 +70,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'arabic-e9',
-      difficulty: 1,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم الفاعل من الفعل «لعب»؟',
       answer: 'لاعب'
@@ -112,35 +112,35 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'arabic-e15',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما نوع كلمة «في» في جملة «الكتاب في الحقيبة»؟',
       answer: 'حرف جر'
     },
     {
       id: 'arabic-e16',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من قائل «قفا نبكِ من ذكرى حبيب ومنزل»؟',
       answer: 'امرؤ القيس'
     },
     {
       id: 'arabic-e17',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من الشاعر الملقب بأمير الشعراء؟',
       answer: 'أحمد شوقي'
     },
     {
       id: 'arabic-e18',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من الشاعر الملقب بشاعر النيل؟',
       answer: 'حافظ إبراهيم'
     },
     {
       id: 'arabic-e19',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'كم عدد بحور الشعر العربي؟',
       answer: 'ستة عشر'
@@ -196,14 +196,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'arabic-e27',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الفاعل من الفعل «سمع»؟',
       answer: 'سامع'
     },
     {
       id: 'arabic-e28',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم المفعول من الفعل «فتح»؟',
       answer: 'مفتوح'
@@ -238,21 +238,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'arabic-e33',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من مؤلف كتاب «كليلة ودمنة» بالعربية؟',
       answer: 'ابن المقفع'
     },
     {
       id: 'arabic-e34',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما نوع «لم» في جملة «لم يكتب»؟',
       answer: 'حرف جزم'
     },
     {
       id: 'arabic-e35',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما نوع «هل» في جملة «هل حضر الطالب»؟',
       answer: 'حرف استفهام'
@@ -301,14 +301,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'arabic-e42',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما إعراب الفاعل في جملة «كتب الطالبُ الدرس»؟',
       answer: 'مرفوع'
     },
     {
       id: 'arabic-e43',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما إعراب المفعول به في جملة «قرأ خالدٌ الدرسَ»؟',
       answer: 'منصوب'
@@ -329,14 +329,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'arabic-e46',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما نوع الجملة «الجوُّ جميل»؟',
       answer: 'جملة اسمية'
     },
     {
       id: 'arabic-e47',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما نوع الجملة «يقرأ محمدٌ الدرس»؟',
       answer: 'جملة فعلية'
@@ -392,7 +392,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'arabic-e55',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'ما جمع كلمة «امرأة»؟',
       answer: 'نساء'
@@ -406,7 +406,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'arabic-e57',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'ما ضد كلمة «الجهل»؟',
       answer: 'العلم'
@@ -427,14 +427,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'arabic-e60',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'ما مفرد كلمة «مياه»؟',
       answer: 'ماء'
     },
     {
       id: 'arabic-e61',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'ما مثنى كلمة «قلم»؟',
       answer: 'قلمان'
@@ -455,259 +455,259 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'arabic-e64',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما علامة إعراب جمع المؤنث السالم في حالة النصب؟',
       answer: 'الكسرة'
     },
     {
       id: 'arabic-e65',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما علامة إعراب المثنى في حالة الرفع؟',
       answer: 'الألف'
     },
     {
       id: 'arabic-e66',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الحرف الذي يجزم الفعل المضارع في «لم يكتب»؟',
       answer: 'لم'
     },
     {
       id: 'arabic-e67',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما نوع «إنّ» في النحو؟',
       answer: 'حرف ناسخ'
     },
     {
       id: 'arabic-e68',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم «إنّ» في جملة «إنّ محمدًا نشيط»؟',
       answer: 'محمدًا'
     },
     {
       id: 'arabic-e69',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما خبر «كان» في جملة «كان الجوُّ باردًا»؟',
       answer: 'باردًا'
     },
     {
       id: 'arabic-e70',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الصيغة الفعلية لكلمة «مُعلِّم»؟',
       answer: 'علّم'
     },
     {
       id: 'arabic-e71',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الصيغة الفعلية لكلمة «استغفار»؟',
       answer: 'استغفر'
     },
     {
       id: 'arabic-e72',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما وزن كلمة «مَكتَب»؟',
       answer: 'مَفعَل'
     },
     {
       id: 'arabic-e73',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما وزن كلمة «أفضل»؟',
       answer: 'أفعل'
     },
     {
       id: 'arabic-e74',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما مصدر الفعل «ذهب»؟',
       answer: 'ذهاب'
     },
     {
       id: 'arabic-e75',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما مصدر الفعل «ساعد»؟',
       answer: 'مساعدة'
     },
     {
       id: 'arabic-e76',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما مصدر الفعل «سمع»؟',
       answer: 'سماع'
     },
     {
       id: 'arabic-e77',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما مصدر الفعل «جلس»؟',
       answer: 'جلوس'
     },
     {
       id: 'arabic-e78',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم الكتاب الذي وضع فيه ابن خلدون أصول علم العمران؟',
       answer: 'المقدمة'
     },
     {
       id: 'arabic-e79',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من مؤلف «رسالة الغفران»؟',
       answer: 'أبو العلاء المعري'
     },
     {
       id: 'arabic-e80',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من مؤلف كتاب «البخلاء»؟',
       answer: 'الجاحظ'
     },
     {
       id: 'arabic-e81',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من مؤلف كتاب «الأغاني»؟',
       answer: 'الأصفهاني'
     },
     {
       id: 'arabic-e82',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من مؤلف «لسان العرب»؟',
       answer: 'ابن منظور'
     },
     {
       id: 'arabic-e83',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من صاحب المعلقة التي مطلعها «أمن أم أوفى دمنة لم تكلم»؟',
       answer: 'زهير بن أبي سلمى'
     },
     {
       id: 'arabic-e84',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من صاحب المعلقة التي مطلعها «عفت الديار محلها فمقامها»؟',
       answer: 'لبيد بن ربيعة'
     },
     {
       id: 'arabic-e85',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من صاحب القصيدة المعروفة بالبردة في مدح النبي؟',
       answer: 'البوصيري'
     },
     {
       id: 'arabic-e86',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من صاحب البيت «الخيل والليل والبيداء تعرفني»؟',
       answer: 'المتنبي'
     },
     {
       id: 'arabic-e87',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من صاحب البيت «ألا ليت الشباب يعود يومًا»؟',
       answer: 'أبو العتاهية'
     },
     {
       id: 'arabic-e88',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم الشاعر الذي اسمه همام بن غالب واشتهر بلقبه؟',
       answer: 'الفرزدق'
     },
     {
       id: 'arabic-e89',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما نوع التشبيه في قولنا «محمدٌ بحرٌ»؟',
       answer: 'تشبيه بليغ'
     },
     {
       id: 'arabic-e90',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما نوع «لا» في «لا تكتبْ»؟',
       answer: 'حرف نهي'
     },
     {
       id: 'arabic-e91',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما نوع «ما» في «ما أحسنَ الصدق»؟',
       answer: 'تعجبية'
     },
     {
       id: 'arabic-e92',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما جمع كلمة «أرض»؟',
       answer: 'أراضٍ'
     },
     {
       id: 'arabic-e93',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما جمع كلمة «سنة»؟',
       answer: 'سنوات'
     },
     {
       id: 'arabic-e94',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم المشتق الدال على من وقع عليه الفعل؟',
       answer: 'اسم المفعول'
     },
     {
       id: 'arabic-e95',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم المشتق الدال على من قام بالفعل؟',
       answer: 'اسم الفاعل'
     },
     {
       id: 'arabic-e96',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما نوع الهمزة في كلمة «أحمد»؟',
       answer: 'همزة قطع'
     },
     {
       id: 'arabic-e97',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما نوع الهمزة في كلمة «استغفر»؟',
       answer: 'همزة وصل'
     },
     {
       id: 'arabic-e98',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما نوع «كي» في «جئت كي أتعلم»؟',
       answer: 'حرف نصب'
     },
     {
       id: 'arabic-e99',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما الفعل المبني للمجهول من «فتح»؟',
       answer: 'فُتِح'
     },
     {
       id: 'arabic-e100',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'ما جمع كلمة «عين»؟',
       answer: 'عيون'
@@ -742,14 +742,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'arabic-e105',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما العلامة الأصلية للرفع في الأسماء؟',
       answer: 'الضمة'
     },
     {
       id: 'arabic-e106',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما العلامة الأصلية للجر في الأسماء؟',
       answer: 'الكسرة'
@@ -777,7 +777,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'arabic-e110',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما إعراب «الفتى» في جملة «جاء الفتى»؟',
       answer: 'فاعل'
@@ -805,7 +805,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'arabic-e114',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما جمع كلمة «قاضٍ»؟',
       answer: 'قضاة'
@@ -833,10 +833,10 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'arabic-e118',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
-      question: 'ما البحر الذي تفعيلته «مفاعيلن»؟',
-      answer: 'الهزج'
+      question: "ما البحر الذي تتكون تفعيلته من «مفاعيلن مفاعيلن»؟",
+      answer: "الهزج"
     },
     {
       id: 'arabic-e119',
@@ -861,7 +861,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'arabic-e122',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما إعراب «إلا» في «حضر الطلاب إلا خالدًا»؟',
       answer: 'أداة استثناء'
@@ -882,7 +882,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'arabic-e125',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما فعل الأمر من الفعل «استخرج»؟',
       answer: 'استخرجْ'
@@ -896,14 +896,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'arabic-e127',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما نائب الفاعل في جملة «فُتح الباب»؟',
       answer: 'الباب'
     },
     {
       id: 'arabic-e128',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما نوع الفعل «فُتح» من حيث البناء؟',
       answer: 'فعل ماض مبني للمجهول'
@@ -924,14 +924,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'arabic-e131',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما إعراب «إياك» في «إياك نعبد»؟',
       answer: 'مفعول به مقدم'
     },
     {
       id: 'arabic-e132',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما المفعول المطلق في «ضربتُ ضربًا شديدًا»؟',
       answer: 'ضربًا'
@@ -945,119 +945,119 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'arabic-e134',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما ظرف المكان في «جلس خالدٌ أمام المدرسة»؟',
       answer: 'أمام'
     },
     {
       id: 'arabic-e135',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما ظرف الزمان في «سافرت يوم الخميس»؟',
       answer: 'يوم'
     },
     {
       id: 'arabic-e136',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما الحال في «عاد القائد منتصرًا»؟',
       answer: 'منتصرًا'
     },
     {
       id: 'arabic-e137',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما التمييز في «طاب محمد نفسًا»؟',
       answer: 'نفسًا'
     },
     {
       id: 'arabic-e138',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما النعت في «رأيت رجلًا كريمًا»؟',
       answer: 'كريمًا'
     },
     {
       id: 'arabic-e139',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما التوكيد في «جاء القوم كلهم»؟',
       answer: 'كلهم'
     },
     {
       id: 'arabic-e140',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما المبتدأ في «في الدار رجل»؟',
       answer: 'رجل'
     },
     {
       id: 'arabic-e141',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما خبر «العلمُ نور»؟',
       answer: 'نور'
     },
     {
       id: 'arabic-e142',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما علامة جر «أحمد» في «مررت بأحمدَ»؟',
       answer: 'الفتحة'
     },
     {
       id: 'arabic-e143',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما سبب منع كلمة «أحمد» من الصرف؟',
       answer: 'العلمية ووزن الفعل'
     },
     {
       id: 'arabic-e144',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما جمع كلمة «حاجة»؟',
       answer: 'حوائج'
     },
     {
       id: 'arabic-e145',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما جمع كلمة «سوق»؟',
       answer: 'أسواق'
     },
     {
       id: 'arabic-e146',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما جمع كلمة «دواء»؟',
       answer: 'أدوية'
     },
     {
       id: 'arabic-e147',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما تصغير كلمة «كتاب»؟',
       answer: 'كتيّب'
     },
     {
       id: 'arabic-e148',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما النسب إلى كلمة «دمشق»؟',
       answer: 'دمشقي'
     },
     {
       id: 'arabic-e149',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما النسب إلى كلمة «اليمن»؟',
       answer: 'يمني'
     },
     {
       id: 'arabic-e150',
-      difficulty: 3,
+      difficulty: 4,
       type: 'text',
       question: 'ما الوزن الصرفي لكلمة «مستغفر»؟',
       answer: 'مستفعِل'
@@ -1185,12 +1185,12 @@ window.JEEM_DOORS.push({
       id: 'arabic-e168',
       difficulty: 4,
       type: 'text',
-      question: 'لمن تعود القصيدة الشهيرة المعروفة بالاعتذارية؟',
-      answer: 'النابغة الذبياني'
+      question: "لمن تعود قصيدة الاعتذارية التي قالها للنعمان بن المنذر؟",
+      answer: "النابغة الذبياني"
     },
     {
       id: 'arabic-e169',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم العلم الذي يدرس أوزان الشعر؟',
       answer: 'العروض'
@@ -1253,28 +1253,28 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'arabic-e178',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما جمع كلمة «سلاح»؟',
       answer: 'أسلحة'
     },
     {
       id: 'arabic-e179',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما جمع كلمة «رأي»؟',
       answer: 'آراء'
     },
     {
       id: 'arabic-e180',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'ما جمع كلمة «مكتبة»؟',
       answer: 'مكتبات'
     },
     {
       id: 'arabic-e181',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما أداة الشرط في «من يجتهد ينجح»؟',
       answer: 'من'
@@ -1288,14 +1288,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'arabic-e183',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما الأسلوب في «نعم القائد خالد»؟',
       answer: 'أسلوب مدح'
     },
     {
       id: 'arabic-e184',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما الأسلوب في «بئس الخلق الكذب»؟',
       answer: 'أسلوب ذم'
@@ -1316,35 +1316,35 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'arabic-e187',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما الحرف الناسخ الذي يفيد الترجي؟',
       answer: 'لعل'
     },
     {
       id: 'arabic-e188',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم «كأنّ» في «كأنّ القمرَ مصباح»؟',
       answer: 'القمر'
     },
     {
       id: 'arabic-e189',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'ما جمع كلمة «أب»؟',
       answer: 'آباء'
     },
     {
       id: 'arabic-e190',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'ما جمع كلمة «عالم»؟',
       answer: 'علماء'
     },
     {
       id: 'arabic-e191',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'ما جمع كلمة «شاعر»؟',
       answer: 'شعراء'
@@ -1358,21 +1358,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'arabic-e193',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما إعراب «الواو» في «جاء أحمد وعلي»؟',
       answer: 'حرف عطف'
     },
     {
       id: 'arabic-e194',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما إعراب «علي» في «جاء أحمد وعلي»؟',
       answer: 'معطوف'
     },
     {
       id: 'arabic-e195',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما أداة التمني؟',
       answer: 'ليت'
@@ -1400,7 +1400,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'arabic-e199',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما جنس الأدب الذي اشتهر فيه الحريري؟',
       answer: 'المقامات'

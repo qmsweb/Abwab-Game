@@ -1492,7 +1492,7 @@
         grid.appendChild(chip);
       });
       doorsCard.appendChild(grid);
-      doorsCard.appendChild(el('p', 'live-note', 'اختر من 2 إلى 8 أبواب (الافتراضي 8). تُوزَّع الأسئلة لكل لاعب على 4 مستويات (100/200/300/400).'));
+      doorsCard.appendChild(el('p', 'live-note', 'اختر من 2 إلى 8 أبواب (الافتراضي 8). تُوزَّع الأسئلة لكل لاعب على أربعة مستويات متدرجة النقاط.'));
       wrap.appendChild(doorsCard);
 
       const startBox = el('div', 'live-start');

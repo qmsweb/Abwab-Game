@@ -81,7 +81,7 @@ window.JEEM_DOORS.push({
       difficulty: 1,
       type: 'text',
       question: 'من الممثل الذي جسد شخصية الزعيم أبي صالح في باب الحارة؟',
-      answer: 'عبد الرحمن آل الرشي'
+      answer: "عبد الرحمن آل رشي"
     },
     {
       id: 'shami-e11',
@@ -162,7 +162,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e22',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم المسلسل السوري الذي يحكي قصص خيانة في ست خماسيات؟',
       answer: 'صرخة روح'
@@ -197,7 +197,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e27',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم المسلسل السوري الذي تدور أحداثه في حارة العياش بين عامي 1915 و1926؟',
       answer: 'زمن البرغوت'
@@ -211,7 +211,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e29',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من المخرج الذي أخرج مسلسل طاحون الشر؟',
       answer: 'ناجي طعمي'
@@ -232,7 +232,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e32',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم المسلسل السوري الذي تدور أحداثه بين عامي 1743 و1749 في دمشق؟',
       answer: 'الحصرم الشامي'
@@ -253,28 +253,28 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e35',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم المسلسل السوري الكوميدي الذي بطلته فتاة تغادر قريتها لتعمل خادمة في دمشق؟',
       answer: 'دنيا'
     },
     {
       id: 'shami-e36',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم المسلسل السوري الذي أخرجه نجدة أنزور عام 2010 ويتناول قضايا اجتماعية جريئة؟',
       answer: 'ما ملكت أيمانكم'
     },
     {
       id: 'shami-e37',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'في أي عام عُرض مسلسل «الظاهر بيبرس» لأول مرة؟',
       answer: '2005'
     },
     {
       id: 'shami-e38',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما جنسية المسلسل الذي يروي سيرة الحجاج بن يوسف الثقفي؟',
       answer: 'أردني'
@@ -295,14 +295,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e41',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما جنسية المسلسل التاريخي الذي يحكي سيرة خالد بن الوليد؟',
       answer: 'سوري'
     },
     {
       id: 'shami-e42',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'من الممثل الذي جسد شخصية خالد بن الوليد في الجزء الأول؟',
       answer: 'باسم ياخور'
@@ -316,7 +316,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e44',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم المسلسل السوري الذي يجسد فيه سلوم حداد شخصية أبي نزيه الدهبجي؟',
       answer: 'طالع الفضة'
@@ -337,21 +337,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e47',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم المسلسل اللبناني الكوميدي الذي جمع أحمد فهمي وماغي بو غصن عام 2019؟',
       answer: 'بروفا'
     },
     {
       id: 'shami-e48',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم المسلسل السوري التاريخي الذي يحكي قصة عبد الرحمن الداخل مؤسس الدولة الأموية في الأندلس؟',
       answer: 'صقر قريش'
     },
     {
       id: 'shami-e49',
-      difficulty: 1,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم المسلسل اللبناني الذي يعرض قصة إنصاف في زيارة لمنزل ملعون؟',
       answer: 'الزيارة'
@@ -422,294 +422,294 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e59',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من الممثل الذي جسد شخصية أبي خاطر في باب الحارة؟',
       answer: 'سليم كلاس'
     },
     {
       id: 'shami-e60',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من الممثل الذي جسد شخصية أبي إبراهيم تاجر القماش؟',
       answer: 'عصام عبجي'
     },
     {
       id: 'shami-e61',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من الممثلة التي أدت دور فوزية في الجزأين الأول والثاني من باب الحارة؟',
       answer: 'ليلى سمور'
     },
     {
       id: 'shami-e62',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من الممثلة التي أدت دور فوزية في بقية أجزاء باب الحارة؟',
       answer: 'شكران مرتجى'
     },
     {
       id: 'shami-e63',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من الممثل الذي أدى دور معتز في الجزأين الثامن والتاسع من باب الحارة؟',
       answer: 'مصطفى سعد الدين'
     },
     {
       id: 'shami-e64',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من الممثلة التي لعبت دور الساحرة أم عبد الله في الجزء الثاني من باب الحارة؟',
       answer: 'منى واصف'
     },
     {
       id: 'shami-e65',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'في أي عام عاد مسلسل باب الحارة للعرض بالجزء السادس بعد انقطاع؟',
       answer: '2014'
     },
     {
       id: 'shami-e66',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من مخرج الجزء السابع من مسلسل باب الحارة؟',
       answer: 'عزام فوق العادة'
     },
     {
       id: 'shami-e67',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من مخرج الجزء التاسع من مسلسل باب الحارة؟',
       answer: 'ناجي طعمي'
     },
     {
       id: 'shami-e68',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من مخرج الجزء العاشر من مسلسل باب الحارة؟',
       answer: 'محمد زهير رجب'
     },
     {
       id: 'shami-e69',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من كتب الجزء الأول من باب الحارة إلى جانب مروان قاووق؟',
       answer: 'كمال مرة'
     },
     {
       id: 'shami-e70',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'في أي عام بُثّ مسلسل التغريبة الفلسطينية أول مرة؟',
       answer: '2004'
     },
     {
       id: 'shami-e71',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من كتب مسلسل التغريبة الفلسطينية؟',
       answer: 'وليد سيف'
     },
     {
       id: 'shami-e72',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'كم عدد حلقات مسلسل التغريبة الفلسطينية؟',
       answer: '31'
     },
     {
       id: 'shami-e73',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم الشركة المنتجة لمسلسل التغريبة الفلسطينية؟',
       answer: 'سوريا الدولية للإنتاج الفني'
     },
     {
       id: 'shami-e74',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'بأي لهجة قُدّم مسلسل التغريبة الفلسطينية إلى جانب العربية الفصحى؟',
       answer: 'الفلسطينية'
     },
     {
       id: 'shami-e75',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من مخرج مسلسل أهل الغرام؟',
       answer: 'الليث حجو'
     },
     {
       id: 'shami-e76',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من كتب سيناريو مسلسل أهل الغرام؟',
       answer: 'لبنى الحداد'
     },
     {
       id: 'shami-e77',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'كم عدد حلقات مسلسل أهل الغرام؟',
       answer: '28'
     },
     {
       id: 'shami-e78',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'في أي عام أُنتج مسلسل الخربة؟',
       answer: '2011'
     },
     {
       id: 'shami-e79',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم الشخصية التي يلعبها باسم ياخور في الخربة؟',
       answer: 'أبو عاطف'
     },
     {
       id: 'shami-e80',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم الشخصية التي تلعبها شكران مرتجى في الخربة؟',
       answer: 'عطرشان'
     },
     {
       id: 'shami-e81',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'في أي محافظة سورية تقع قرية ذكير في مسلسل الخربة؟',
       answer: 'السويداء'
     },
     {
       id: 'shami-e82',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من كتب مسلسل ما ملكت أيمانكم؟',
       answer: 'هالة دياب'
     },
     {
       id: 'shami-e83',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'من الممثلة التي قامت ببطولة ما ملكت أيمانكم إلى جانب مصطفى الخاني؟',
       answer: 'سلافة معمار'
     },
     {
       id: 'shami-e84',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم الشخصية التي تلعبها شكران مرتجى في مسلسل دنيا؟',
       answer: 'طرفة'
     },
     {
       id: 'shami-e85',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'في أي عام عُرض الجزء الثاني من مسلسل دنيا؟',
       answer: '2015'
     },
     {
       id: 'shami-e86',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم المهنة التي عملتها دنيا في دمشق؟',
       answer: 'الخادمة'
     },
     {
       id: 'shami-e87',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من مخرج مسلسل ليالي الصالحية؟',
       answer: 'بسام الملا'
     },
     {
       id: 'shami-e88',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من كتبت مسلسل ليالي الصالحية مع أحمد حامد؟',
       answer: 'سلمى اللحام'
     },
     {
       id: 'shami-e89',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من كتب مسلسل أهل الراية؟',
       answer: 'أحمد حامد'
     },
     {
       id: 'shami-e90',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من مخرج مسلسل أهل الراية؟',
       answer: 'علاء الدين كوكش'
     },
     {
       id: 'shami-e91',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم الشخصية التي يلعبها جمال سليمان في أهل الراية؟',
       answer: 'الزعيم أبو الحسن'
     },
     {
       id: 'shami-e92',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم الشخصية التي يلعبها قصي خولي في أهل الراية؟',
       answer: 'رضا الحر'
     },
     {
       id: 'shami-e93',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'ما اسم الشخصية التي يلعبها أيمن رضا في أهل الراية؟',
       answer: 'زكريا'
     },
     {
       id: 'shami-e94',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من كتب مسلسل الحصرم الشامي؟',
       answer: 'فؤاد حميرة'
     },
     {
       id: 'shami-e95',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من مخرج مسلسل الحصرم الشامي؟',
       answer: 'سيف الدين سبيعي'
     },
     {
       id: 'shami-e96',
-      difficulty: 2,
+      difficulty: 4,
       type: 'text',
       question: 'من كتب مسلسل الولادة من الخاصرة؟',
       answer: 'سامر رضوان'
     },
     {
       id: 'shami-e97',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'من أخرجت الجزء الأول من مسلسل الولادة من الخاصرة؟',
       answer: 'رشا شربتجي'
     },
     {
       id: 'shami-e98',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما العنوان الفرعي للجزء الثاني من مسلسل الولادة من الخاصرة؟',
       answer: 'ساعات الجمر'
     },
     {
       id: 'shami-e99',
-      difficulty: 2,
+      difficulty: 3,
       type: 'text',
       question: 'ما العنوان الفرعي للجزء الثالث من مسلسل الولادة من الخاصرة؟',
       answer: 'منبر الموتى'
     },
     {
       id: 'shami-e100',
-      difficulty: 2,
+      difficulty: 1,
       type: 'text',
       question: 'من أحد بطلي مسلسل زمن البرغوت إلى جانب رشيد عساف؟',
       answer: 'أيمن زيدان'
@@ -731,7 +731,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e103',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم الممثل الذي جسد شخصية أبي أدهم في زمن البرغوت؟',
       answer: 'رشيد عساف'
@@ -773,14 +773,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e109',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم الشخصية التي تلعبها ديمة بياعة في صبايا؟',
       answer: 'نور'
     },
     {
       id: 'shami-e110',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم الشخصية التي تلعبها نسرين طافش في صبايا؟',
       answer: 'ليلى'
@@ -801,7 +801,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e113',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'في أي عام انطلق مسلسل صبايا؟',
       answer: '2009'
@@ -829,14 +829,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e117',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'في أي عام بدأ بث الجزء الأول من مسلسل بقعة ضوء؟',
       answer: '2001'
     },
     {
       id: 'shami-e118',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'في أي عام عُرض مسلسل ضيعة ضايعة أول مرة؟',
       answer: '2008'
@@ -871,7 +871,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e123',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'كم عدد الخماسيات في الجزء الأول من مسلسل صرخة روح؟',
       answer: 'ستة'
@@ -899,21 +899,21 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e127',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'من الممثل الذي لعب دور البطولة في خماسية عقاب أزلي؟',
       answer: 'بسام كوسا'
     },
     {
       id: 'shami-e128',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'من الممثلة التي لعبت دور البطولة في خماسية عقاب أزلي مع بسام كوسا؟',
       answer: 'ديمة قندلفت'
     },
     {
       id: 'shami-e129',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'في أي عام أُنتج مسلسل الهيبة؟',
       answer: '2017'
@@ -941,49 +941,49 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e133',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الشخصية التي تلعبها نادين نسيب نجيم في الهيبة؟',
       answer: 'عليا'
     },
     {
       id: 'shami-e134',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'من الممثلة التي جسدت شخصية نور رحمة في الجزء الثالث من الهيبة؟',
       answer: 'سيرين عبد النور'
     },
     {
       id: 'shami-e135',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم أغنية شارة مسلسل الهيبة؟',
       answer: 'مجبور'
     },
     {
       id: 'shami-e136',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'من غنى شارة مسلسل الهيبة؟',
       answer: 'ناصيف زيتون'
     },
     {
       id: 'shami-e137',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الجزء الثاني من مسلسل الهيبة؟',
       answer: 'الهيبة العودة'
     },
     {
       id: 'shami-e138',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'في أي عام عُرض الجزء الثاني من مسلسل الهيبة؟',
       answer: '2018'
     },
     {
       id: 'shami-e139',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'على أي قناة رئيسية عُرض مسلسل الهيبة؟',
       answer: 'إم بي سي دراما'
@@ -997,7 +997,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e141',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'من مخرج مسلسل الحجاج؟',
       answer: 'محمد عزيزية'
@@ -1025,17 +1025,17 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e145',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'من بطل مسلسل نمر بن عدوان؟',
       answer: 'ياسر المصري'
     },
     {
       id: 'shami-e146',
-      difficulty: 3,
+      difficulty: 1,
       type: 'text',
       question: 'ما اسم زوجة نمر بن عدوان في المسلسل؟',
-      answer: 'وضحا'
+      answer: "وضحى"
     },
     {
       id: 'shami-e147',
@@ -1053,7 +1053,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e149',
-      difficulty: 3,
+      difficulty: 2,
       type: 'text',
       question: 'كم عدد أجزاء مسلسل الولادة من الخاصرة؟',
       answer: 'ثلاثة'
@@ -1068,35 +1068,35 @@ window.JEEM_DOORS.push({
     /* ===== المستوى الرابع: الأصعب (400) ===== */
     {
       id: 'shami-e151',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما التاريخ الدقيق لأول عرض لمسلسل التغريبة الفلسطينية؟',
       answer: '15 أكتوبر 2004'
     },
     {
       id: 'shami-e152',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'في أي منطقة بريف دمشق صُوّرت الأجزاء الخمسة الأولى من باب الحارة؟',
       answer: 'يعفور'
     },
     {
       id: 'shami-e153',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم مجموعة البيوت الشامية التي صُوّرت فيها الأجزاء الأولى من باب الحارة؟',
       answer: 'القرية الشامية'
     },
     {
       id: 'shami-e154',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم الخماسية الثانية في الجزء الأول من صرخة روح؟',
       answer: 'خيانة خرساء'
     },
     {
       id: 'shami-e155',
-      difficulty: 4,
+      difficulty: 3,
       type: 'text',
       question: 'ما اسم الشخصية التي أدتها منى واصف في الجزأين الرابع والخامس من باب الحارة؟',
       answer: 'أم جوزيف'
@@ -1159,14 +1159,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e164',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من كتب ثلاثية الأندلس: صقر قريش وربيع قرطبة وملوك الطوائف؟',
       answer: 'وليد سيف'
     },
     {
       id: 'shami-e165',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من أخرج ثلاثية الأندلس: صقر قريش وربيع قرطبة وملوك الطوائف؟',
       answer: 'حاتم علي'
@@ -1257,28 +1257,28 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e178',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'في أي عام عُرض مسلسل بروفا؟',
       answer: '2019'
     },
     {
       id: 'shami-e179',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من الممثلة التي جسدت شخصية ليال في بروفا؟',
       answer: 'ماغي بو غصن'
     },
     {
       id: 'shami-e180',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من الممثل الذي جسد شخصية ماجد في بروفا؟',
       answer: 'أحمد فهمي'
     },
     {
       id: 'shami-e181',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من الفنانة التي غنّت تتر مسلسل بروفا؟',
       answer: 'نوال الزغبي'
@@ -1292,7 +1292,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e183',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من الممثلة التي جسدت شخصية إنصاف في مسلسل الزيارة؟',
       answer: 'دينا الشربيني'
@@ -1313,14 +1313,14 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e186',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من الممثلة التي جسدت شخصية ثريا في عروس بيروت؟',
       answer: 'كارمن بصيبص'
     },
     {
       id: 'shami-e187',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم المسلسل التركي الذي اقتبس منه عروس بيروت؟',
       answer: 'عروس إسطنبول'
@@ -1334,56 +1334,56 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e189',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'من الممثلة التي جسدت شخصية سمرا؟',
       answer: 'نادين نسيب نجيم'
     },
     {
       id: 'shami-e190',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'في أي عام أُنتج مسلسل سمرا؟',
       answer: '2016'
     },
     {
       id: 'shami-e191',
-      difficulty: 4,
+      difficulty: 1,
       type: 'text',
       question: 'ما الفئة الاجتماعية التي يسلط مسلسل سمرا الضوء عليها؟',
       answer: 'الغجر'
     },
     {
       id: 'shami-e192',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الشخصية التي يلعبها وائل شرف في مسلسل هوا أصفر؟',
       answer: 'سوار'
     },
     {
       id: 'shami-e193',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الشخصية التي تلعبها سلاف فواخرجي في هوا أصفر؟',
       answer: 'شغف'
     },
     {
       id: 'shami-e194',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'ما اسم الممثل الذي يلعب شخصية كريم في هوا أصفر؟',
       answer: 'يوسف الخال'
     },
     {
       id: 'shami-e195',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من الممثلة التي تقوم ببطولة مسلسل دقيقة صمت مع عابد فهد؟',
       answer: 'ستيفاني صليبا'
     },
     {
       id: 'shami-e196',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'من الممثلة التي جسدت شخصية ليلى في صبايا؟',
       answer: 'نسرين طافش'
@@ -1397,7 +1397,7 @@ window.JEEM_DOORS.push({
     },
     {
       id: 'shami-e198',
-      difficulty: 4,
+      difficulty: 2,
       type: 'text',
       question: 'كم عدد أجزاء مسلسل الهيبة؟',
       answer: 'خمسة'
