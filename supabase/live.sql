@@ -121,6 +121,7 @@ declare
   v_tries int := 0;
 begin
   if v_uid is null then raise exception 'AUTH_REQUIRED'; end if;
+  if not public.abwab_can_host() then raise exception 'ACCOUNT_REQUIRED'; end if;
   p_name := left(btrim(coalesce(p_name, '')), 24);
   if char_length(p_name) < 1 then raise exception 'NAME_REQUIRED'; end if;
 
@@ -236,6 +237,7 @@ begin
 
   select * into v_me from public.abwab_players where room_id = p_room and user_id = v_uid;
   if not found or v_me.id <> v_room.host_player then raise exception 'HOST_ONLY'; end if;
+  if not public.abwab_can_host() then raise exception 'ACCOUNT_REQUIRED'; end if;
   if v_room.status <> 'lobby' then raise exception 'ALREADY_STARTED'; end if;
 
   select count(*) into v_players from public.abwab_players where room_id = p_room;

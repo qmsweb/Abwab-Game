@@ -40,7 +40,9 @@
     ALREADY_SCORED: 'تم احتساب هذه الجولة بالفعل.',
     NOT_PLAYING: 'اللعبة ليست قيد التشغيل الآن.',
     SLOT_NOT_FOUND: 'الخانة غير موجودة.',
-    CODE_FAILED: 'تعذّر إنشاء رمز الغرفة. أعد المحاولة.'
+    CODE_FAILED: 'تعذّر إنشاء رمز الغرفة. أعد المحاولة.',
+    ACCOUNT_REQUIRED: 'إنشاء الغرفة يتطلب الدخول بحساب مخوَّل.',
+    LOGIN_FAILED: 'اسم المستخدم أو كلمة المرور غير صحيحة.'
   };
 
   const STATE_LABELS = {
@@ -52,6 +54,11 @@
   let client = null;
   let user = null;
   let authPromise = null;
+
+  let hostAccount = null;
+  let accountUser = '';
+  let accountBusy = false;
+  let accountReadyPromise = null;
 
   let session = null; /* { roomId, playerId, code } */
   let room = null;
@@ -79,6 +86,9 @@
   let dismissedResults = new Set();
   let lastSeenOpenId = null;
   let recordedOpenSlotId = null;
+  let roomQuestionsRequested = new Set();
+  let roomDoorsRequested = new Set();
+  const remoteDoors = new Map();
 
   let overlayViewKey = null;
 
@@ -290,6 +300,52 @@
     return authPromise;
   }
 
+  /* ===== حساب المضيف ===== */
+  function syncAccount() {
+    const api = window.JEEM_ACCOUNT;
+    hostAccount = api && typeof api.me === 'function' ? api.me() : null;
+    return hostAccount;
+  }
+
+  function canHostAccount() {
+    return !!(hostAccount && hostAccount.can_host);
+  }
+
+  function setupAccount() {
+    const api = window.JEEM_ACCOUNT;
+    hostAccount = api && typeof api.me === 'function' ? api.me() : null;
+    if (!api || !api.ready || typeof api.ready.then !== 'function') {
+      return;
+    }
+    accountReadyPromise = Promise.resolve(api.ready).then(
+      function () {
+        syncAccount();
+        if (inLive && !enterInFlight) renderApp();
+        return hostAccount;
+      },
+      function (err) {
+        console.warn('[أبواب] تعذّر تجهيز حساب المضيف:', err);
+        syncAccount();
+        if (inLive && !enterInFlight) renderApp();
+        return hostAccount;
+      }
+    );
+  }
+
+  function waitAccountReady() {
+    if (!accountReadyPromise) {
+      syncAccount();
+      return Promise.resolve(hostAccount);
+    }
+    return accountReadyPromise.then(function (account) {
+      syncAccount();
+      return account;
+    }, function () {
+      syncAccount();
+      return hostAccount;
+    });
+  }
+
   /* ===== الأخطاء ===== */
   function errorCode(err) {
     const raw = String(err && (err.message || err.error_description || err) || '');
@@ -350,7 +406,10 @@
 
   function doorMeta(id) {
     const found = doorsList().find(function (door) { return door.id === id; });
-    return found || { id: id, name: id || 'باب', desc: '', icon: 'general', levels: [100, 200, 300, 400] };
+    if (found) return found;
+    const remote = remoteDoors.get(id);
+    if (remote) return remote;
+    return { id: id, name: id || 'باب', desc: '', icon: 'general', levels: [100, 200, 300, 400] };
   }
 
   function getQuestionSafe(id) {
@@ -422,6 +481,62 @@
       players: playersRes.data || [],
       board: boardRes.data || []
     };
+  }
+
+  async function ensureRoomQuestions(roomId, slots) {
+    if (!client || !roomId || !Array.isArray(slots) || !slots.length) return;
+    if (!window.JEEM_CORE ||
+        typeof window.JEEM_CORE.getQuestion !== 'function' ||
+        typeof window.JEEM_CORE.registerQuestions !== 'function') return;
+    const missing = slots.some(function (slot) {
+      if (!slot || !slot.question_id) return false;
+      try {
+        return !window.JEEM_CORE.getQuestion(slot.question_id);
+      } catch (err) {
+        return false;
+      }
+    });
+    if (!missing || roomQuestionsRequested.has(roomId)) return;
+    roomQuestionsRequested.add(roomId);
+    try {
+      const result = await client.rpc('abwab_room_questions', { p_room: roomId });
+      if (result.error) throw result.error;
+      if (Array.isArray(result.data)) {
+        window.JEEM_CORE.registerQuestions(result.data);
+      }
+      if (inLive && session && session.roomId === roomId) {
+        overlayViewKey = null;
+        renderApp();
+      }
+    } catch (err) {
+      console.warn('[أبواب] تعذّر جلب أسئلة الغرفة:', err);
+    }
+  }
+
+  async function ensureRoomDoors(roomId, doorIds) {
+    if (!client || !roomId || !Array.isArray(doorIds)) return;
+    const missing = doorIds.some(function (id) {
+      return id && !remoteDoors.has(id);
+    });
+    if (!missing || roomDoorsRequested.has(roomId)) return;
+    roomDoorsRequested.add(roomId);
+    try {
+      const result = await client.rpc('abwab_room_doors', { p_room: roomId });
+      if (result.error) throw result.error;
+      if (Array.isArray(result.data)) {
+        result.data.forEach(function (door) {
+          if (door && door.id && !remoteDoors.has(door.id)) {
+            remoteDoors.set(door.id, door);
+          }
+        });
+      }
+      if (inLive && session && session.roomId === roomId) {
+        overlayViewKey = null;
+        renderApp();
+      }
+    } catch (err) {
+      console.warn('[أبواب] تعذّر جلب أبواب الغرفة:', err);
+    }
   }
 
   function scheduleReload() {
@@ -576,6 +691,8 @@
     loginNotice = '';
 
     renderApp();
+    ensureRoomQuestions(roomId, board);
+    ensureRoomDoors(roomId, board.map(function (s) { return s.door_id; }));
   }
 
   /* ===== الدخول والخروج من شاشة الغرف ===== */
@@ -590,6 +707,8 @@
     }
     if (enterInFlight) return;
     if (session && room && me) {
+      await waitAccountReady();
+      if (!inLive) return;
       await reloadRoom(true);
       return;
     }
@@ -597,6 +716,8 @@
     const token = ++enterToken;
     renderLoading();
     try {
+      await waitAccountReady();
+      if (!inLive || token !== enterToken) return;
       await ensureAuth();
       if (!inLive || token !== enterToken) return;
 
@@ -674,8 +795,52 @@
     renderApp();
   }
 
+  async function accountLogin() {
+    if (rpcBusy || accountBusy) return;
+    const userInput = $('#liveAccountUser');
+    const passInput = $('#liveAccountPass');
+    const username = String(userInput ? userInput.value : accountUser).trim();
+    const password = String(passInput ? passInput.value : '');
+    accountUser = username;
+    const api = window.JEEM_ACCOUNT;
+    if (!api || typeof api.login !== 'function') {
+      loginNotice = arabicError(new Error('NO_CLIENT'));
+      renderApp();
+      return;
+    }
+    accountBusy = true;
+    loginNotice = '';
+    renderApp();
+    try {
+      const account = await api.login(username, password);
+      hostAccount = account || (typeof api.me === 'function' ? api.me() : null);
+      accountUser = '';
+      accountBusy = false;
+      loginNotice = '';
+      renderApp();
+      showToast('تم تسجيل الدخول');
+    } catch (err) {
+      accountBusy = false;
+      loginNotice = arabicError(err);
+      renderApp();
+      const freshPass = $('#liveAccountPass');
+      if (freshPass) freshPass.value = '';
+    }
+  }
+
+  function accountLogout() {
+    const api = window.JEEM_ACCOUNT;
+    if (api && typeof api.logout === 'function') api.logout();
+  }
+
   async function createRoom() {
     if (rpcBusy || !client) return;
+    if (!canHostAccount()) {
+      loginNotice = ERROR_MESSAGES.ACCOUNT_REQUIRED;
+      renderApp();
+      showToast(loginNotice);
+      return;
+    }
     const input = $('#liveNameInput');
     const rawName = input ? input.value : playerName;
     const name = String(rawName || '').replace(/\s+/g, ' ').trim().slice(0, 24);
@@ -1337,6 +1502,67 @@
       card.appendChild(alert);
     }
 
+    const accountBox = el('div', 'live-account');
+    if (hostAccount && hostAccount.can_host) {
+      accountBox.classList.add('live-account--on');
+      const accountLine = el('p', 'live-account__line');
+      accountLine.appendChild(el('span', 'live-account__label', 'الحساب: '));
+      const accountName = el('strong', 'live-account__user', String(hostAccount.username || ''));
+      accountName.dir = 'auto';
+      accountLine.appendChild(accountName);
+      accountBox.appendChild(accountLine);
+      const logoutBtn = el('button', 'btn btn--ghost live-account__logout');
+      logoutBtn.type = 'button';
+      logoutBtn.id = 'liveAccountLogoutBtn';
+      logoutBtn.textContent = 'تسجيل الخروج';
+      accountBox.appendChild(logoutBtn);
+    } else {
+      accountBox.appendChild(el('h3', 'live-account__title', 'حساب المضيف'));
+      const accountFields = el('div', 'live-account__fields');
+
+      const userField = el('div', 'live-field');
+      const userLabel = el('label', 'live-label', 'اسم المستخدم');
+      userLabel.setAttribute('for', 'liveAccountUser');
+      const userInput = document.createElement('input');
+      userInput.className = 'live-input';
+      userInput.id = 'liveAccountUser';
+      userInput.type = 'text';
+      userInput.autocomplete = 'username';
+      userInput.spellcheck = false;
+      userInput.dir = 'ltr';
+      userInput.placeholder = 'اسم المستخدم';
+      userInput.value = accountUser;
+      userField.appendChild(userLabel);
+      userField.appendChild(userInput);
+      accountFields.appendChild(userField);
+
+      const passField = el('div', 'live-field');
+      const passLabel = el('label', 'live-label', 'كلمة المرور');
+      passLabel.setAttribute('for', 'liveAccountPass');
+      const passInput = document.createElement('input');
+      passInput.className = 'live-input';
+      passInput.id = 'liveAccountPass';
+      passInput.type = 'password';
+      passInput.autocomplete = 'current-password';
+      passInput.dir = 'ltr';
+      passInput.placeholder = 'كلمة المرور';
+      passInput.value = '';
+      passField.appendChild(passLabel);
+      passField.appendChild(passInput);
+      accountFields.appendChild(passField);
+      accountBox.appendChild(accountFields);
+
+      const loginBtn = el('button', 'btn btn--ghost live-account__login');
+      loginBtn.type = 'button';
+      loginBtn.id = 'liveAccountLoginBtn';
+      loginBtn.disabled = rpcBusy || accountBusy;
+      loginBtn.appendChild(el('span', '', accountBusy ? 'جارٍ الدخول…' : 'دخول'));
+      accountBox.appendChild(loginBtn);
+
+      accountBox.appendChild(el('p', 'live-note live-account__note', 'إنشاء غرفة ودعوة اللاعبين يتطلب حسابًا مخوَّلًا.'));
+    }
+    card.appendChild(accountBox);
+
     const nameField = el('div', 'live-field');
     const nameLabel = el('label', 'live-label', 'اسمك');
     nameLabel.setAttribute('for', 'liveNameInput');
@@ -1356,7 +1582,7 @@
     const createBtn = el('button', 'btn btn--primary btn--lg live-btn-full');
     createBtn.type = 'button';
     createBtn.id = 'liveCreateBtn';
-    createBtn.disabled = rpcBusy;
+    createBtn.disabled = rpcBusy || !canHostAccount();
     createBtn.appendChild(makeIcon('users'));
     createBtn.appendChild(el('span', '', rpcBusy ? 'جارٍ الإنشاء…' : 'إنشاء غرفة'));
     card.appendChild(createBtn);
@@ -2086,6 +2312,14 @@
       closeRoomHost();
       return;
     }
+    if (target.id === 'liveAccountLoginBtn') {
+      accountLogin();
+      return;
+    }
+    if (target.id === 'liveAccountLogoutBtn') {
+      accountLogout();
+      return;
+    }
     if (target.id === 'liveCreateBtn') {
       createRoom();
       return;
@@ -2142,6 +2376,10 @@
   function handleLiveInput(event) {
     const target = event.target;
     if (!target) return;
+    if (target.id === 'liveAccountUser') {
+      accountUser = String(target.value || '').slice(0, 64);
+      return;
+    }
     if (target.id === 'liveNameInput') {
       playerName = String(target.value || '').slice(0, 24);
       writeStoredName(playerName.trim() ? playerName : null);
@@ -2159,9 +2397,12 @@
     if (event.key !== 'Enter') return;
     const target = event.target;
     if (!target) return;
-    if (target.id === 'liveNameInput') {
+    if (target.id === 'liveAccountPass') {
       event.preventDefault();
-      createRoom();
+      accountLogin();
+    } else if (target.id === 'liveNameInput') {
+      event.preventDefault();
+      if (canHostAccount()) createRoom();
     } else if (target.id === 'liveCodeInput') {
       event.preventDefault();
       joinRoom();
@@ -2188,6 +2429,7 @@
     lobbyDoors = readStoredLobbyDoors();
 
     client = getClient();
+    setupAccount();
 
     const btnLive = $('#btnLive');
     if (btnLive) {

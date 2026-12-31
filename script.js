@@ -94,7 +94,7 @@
     return 1;
   }
 
-  DOORS.forEach(function (door) {
+  function ingestDoor(door) {
     const levels = (Array.isArray(door.levels) ? door.levels : [100, 200, 300, 400])
       .map(Number)
       .filter(function (value) { return value > 0; });
@@ -149,7 +149,69 @@
 
     door.bank = accepted;
     door.questions = accepted;
-  });
+  }
+
+  DOORS.forEach(ingestDoor);
+
+  /* تسجيل باب جديد في وقت التشغيل (مثل الأبواب الشخصية من Supabase) */
+  function registerDoor(door) {
+    if (!door || typeof door !== 'object') return false;
+    const id = String(door.id == null ? '' : door.id).trim();
+    if (!id) return false;
+    if (DOORS.some(function (existing) { return existing && existing.id === id; })) return false;
+
+    door.id = id;
+    door.name = String(door.name == null ? '' : door.name).trim() || id;
+    door.desc = String(door.desc != null ? door.desc : (door.description != null ? door.description : ''));
+    door.icon = String(door.icon == null ? '' : door.icon).trim() || 'general';
+    ingestDoor(door);
+    DOORS.push(door);
+
+    if (state && Array.isArray(state.selectedDoors)) {
+      state.selectedDoors = cleanDoorSelection(state.selectedDoors);
+    }
+    renderDoorChips();
+    return true;
+  }
+
+  /* إضافة أسئلة إلى البنك (مثل أسئلة الغرفة الشخصية لغير مالك الباب) */
+  function registerQuestions(list) {
+    if (!Array.isArray(list)) return 0;
+    let added = 0;
+    list.forEach(function (raw) {
+      if (!raw || typeof raw !== 'object') return;
+      const id = String(raw.id == null ? '' : raw.id).trim();
+      if (!id || bankMap.has(id)) return;
+
+      const doorId = String(raw.door_id != null ? raw.door_id
+        : (raw.doorId != null ? raw.doorId : '')).trim();
+      const door = DOORS.find(function (item) { return item.id === doorId; }) || null;
+      const levels = door && Array.isArray(door.levels) && door.levels.length
+        ? door.levels
+        : [100, 200, 300, 400];
+      const difficulty = resolveDifficulty(raw, levels);
+
+      const q = Object.assign({}, raw);
+      q.id = id;
+      q.difficulty = difficulty;
+      q.points = levels[difficulty - 1] != null ? levels[difficulty - 1] : levels[0];
+      q.doorId = doorId;
+      q.doorName = door ? door.name : doorId;
+      q.type = normalizeQuestionType(q.type);
+      q.question = String(q.question == null ? '' : q.question).trim();
+      q.answer = String(q.answer == null ? '' : q.answer).trim();
+      if (!q.question || !q.answer) return;
+
+      const signature = questionKey(q);
+      if (seenQuestionKeys.has(signature)) return;
+
+      seenQuestionKeys.add(signature);
+      bankMap.set(q.id, q);
+      bankQuestions.push(q);
+      added += 1;
+    });
+    return added;
+  }
 
   const allQuestions = [];
   const questionMap = new Map();
@@ -2184,8 +2246,20 @@
       return q ? Object.assign({}, q) : null;
     },
     pickSlots: pickSlots,
-    recordShown: recordShown
+    recordShown: recordShown,
+    registerDoor: registerDoor,
+    registerQuestions: registerQuestions
   };
+
+  window.addEventListener('jeem:doors-updated', function () {
+    const list = Array.isArray(window.JEEM_DOORS) ? window.JEEM_DOORS : [];
+    list.forEach(function (door) {
+      if (!door || !door.id) return;
+      const id = String(door.id);
+      const exists = DOORS.some(function (item) { return item && item.id === id; });
+      if (!exists) registerDoor(door);
+    });
+  });
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', init);

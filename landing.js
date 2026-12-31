@@ -222,6 +222,7 @@
   }
 
   renderDoors();
+  window.addEventListener('jeem:doors-updated', renderDoors);
 
   /* ===== الظهور عند التمرير ===== */
   var revealItems = Array.prototype.slice.call(doc.querySelectorAll('[data-reveal]'));

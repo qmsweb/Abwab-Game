@@ -244,6 +244,56 @@
   line-height: 1.6;
 }
 
+/* ===== حساب المضيف ===== */
+.live-account {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--line);
+  border-radius: 11px;
+}
+.live-account--on {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.live-account__title {
+  margin: 0;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--text);
+}
+.live-account__line {
+  margin: 0;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+.live-account__user {
+  color: var(--text);
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+.live-account__fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.live-account__login,
+.live-account__logout {
+  min-height: 44px;
+}
+.live-account__login { width: 100%; }
+.live-account__logout { flex: 0 0 auto; }
+.live-account__note { margin: 0; }
+
 /* ===== اللوبي ===== */
 .live-lobby {
   width: 100%;
@@ -1023,6 +1073,7 @@
 @media (max-width: 560px) {
   .live-join-row { flex-direction: column; align-items: stretch; }
   .live-join-btn { width: 100%; }
+  .live-account__fields { grid-template-columns: 1fr; }
   .live-doors { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .live-code-line { gap: 8px; }
   .live-code { padding: 5px 12px; }
